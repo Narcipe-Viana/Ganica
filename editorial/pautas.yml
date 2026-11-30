@@ -158,7 +158,10 @@ pautas:
     links_com: [4, 9]
 
   - id: 7
-    status: fila
+    status: publicada
+    publicado_em: 2026-11-30
+    slug: cupom-primeira-compra-perdeu-valor
+    revisao: "Publicado em 30/11/2026 após 3 rodadas de revisão independente. Corrigidos: ressalva da Klaviyo (custo do desconto só na conta de receita; país e setor não informados), leitura do estudo de Lalwani, Wang e Silvera (três estudos, ansiedade com contas como exceção), link para o estudo de canal sem atribuir conclusão de cliente, C6 sem detalhe novo, dimensão Order coupon preenchida pelos eventos de venda, base do 50% do Google/Offerwise, fonte primária da Serasa Experian, exemplo hipotético com cupom que substitui a promoção."
     titulo_provisorio: "Seu cupom de boas-vindas perdeu o valor e você nem percebeu"
     tese: >-
       Quando a promoção aberta a todos é igual ou melhor que o cupom "exclusivo" de primeira compra,
