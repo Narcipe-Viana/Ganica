@@ -526,7 +526,10 @@ pautas:
     slug_sugerido: gravacao-de-sessao-lgpd-ecommerce
   - id: 26
     tipo: tecnico
-    status: fila
+    status: publicada
+    publicado_em: 2026-12-01
+    slug: looker-studio-campos-calculados-cro
+    revisao: "Publicado em 01/12/2026 após 3 rodadas de revisão independente (a última sem bloqueantes). Corrigidos: tipo do campo Hora antes do CAST (texto, número ou data e hora), objetivo do caso T3 sem detalhe novo, transferência dos relatórios para o Data Studio como anúncio, regra do campo do gráfico, limites de dados do GA4 como cuidado e não como fato; acrescentados grupo personalizado, caminho de cliques, compras por sessão (não % de sessões com compra) e total nulo com filtro."
     titulo_provisorio: "Looker Studio para CRO: campos calculados que mostram o que o relatório padrão esconde"
     caso: T3
     palavra_chave: "looker studio campos calculados GA4 / dashboard CRO"
