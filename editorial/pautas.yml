@@ -755,3 +755,25 @@ pautas:
     palavra_chave: "IA no CRO / teste A/B com IA"
     campo: [C11, C9]
     revisao: "Publicado em 27/11/2026 após 3 rodadas de revisão independente (a última sem bloqueantes). Corrigidos: o que a CXL diz sobre tráfego (ela reconhece o limite, não faz a conta), 70,2% como velocidade de experimentação e não número de testes, paráfrases próximas do original reescritas, comparação TIC x PINTEC retirada, rótulo de mensagens da TIC, efeito do WhatsApp no teste, correção de Bonferroni acrescentada."
+
+  - id: 46
+    tipo: tendencia
+    status: publicada
+    publicado_em: 2026-12-02
+    slug: nome-no-pix-e-na-fatura-ecommerce
+    revisao: "Publicado em 02/12/2026 após 3 rodadas de revisão independente. Corrigidos: medição no GA4 (payment_type só no add_payment_info, como dimensão personalizada; purchase pode disparar ao gerar o QR Code), comprovante do Pix com instituição obrigatória, base da variação do Trends (em relação ao período anterior), campo do Mercado Pago no Checkout Pro, causa e efeito no Natal e na desistência tratados como hipótese, C14 com a redação do arquivo de campo. Retirada a afirmação sobre a versão 7.4 dos requisitos do Banco Central."
+    titulo_provisorio: "Nome no Pix e na fatura: por que o cliente desconfia da loja na hora de pagar"
+    sinal:
+      termo: "maree instituição de pagamento ltda é da shopee (consulta em ascensão do termo-semente shopee)"
+      valor: "Mais 800% entre as consultas em ascensão ligadas a shopee, em 90 dias"
+      janela: "últimos 90 dias, coleta de 2026-12-02"
+      link: "https://trends.google.com/trends/explore?date=today+3-m&geo=BR&q=shopee&hl=pt-BR"
+    causa: "A ShopeePay virou Maree (Maree Instituição de Pagamento Ltda., marca de serviços financeiros do grupo Sea, ex-ShopeePay); o consumidor encontra um nome que não reconhece e pesquisa se é mesmo da Shopee."
+    tese: >-
+      No pagamento, o cliente confere quem vai receber. Quando o nome que o banco mostra no Pix ou na fatura
+      do cartão não é o nome que a loja mostrou, a loja honesta parece golpe no momento mais sensível. A
+      correção é barata: alinhar nome fantasia e descritor, avisar na tela de pagamento e medir por meio de pagamento.
+    campo: [C14, C5]
+    palavra_chave: "nome no Pix / nome na fatura do cartão e-commerce"
+    slug_sugerido: nome-no-pix-e-na-fatura-ecommerce
+    links_com: [35, 6]
