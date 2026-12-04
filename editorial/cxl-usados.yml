@@ -24,12 +24,13 @@ usados:
     data_original: 2025-03-11
     estudo_ganica: /ia-cro-testes-ab-ecommerce.html
     publicado_em: 2026-11-27
-
-candidatos:
   - url: https://cxl.com/blog/chatgpt-reddit-citations/
     titulo_original: "ChatGPT is citing Reddit less. What does it mean for marketers?"
     data_original: 2026-08-27
-    angulo_brasil: "Fontes que as IAs citam para compras no Brasil (Reclame Aqui, fóruns, marketplaces, sites de marca) e o que isso muda para a página de produto. GEO."
+    estudo_ganica: /aparecer-no-chatgpt-loja-virtual.html
+    publicado_em: 2026-12-04
+
+candidatos:
   - url: https://cxl.com/blog/ai-aeo-geo-research-engine/
     titulo_original: "How to build an AI-powered research engine for AEO and GEO"
     data_original: 2026-08-05

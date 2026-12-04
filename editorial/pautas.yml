@@ -777,3 +777,23 @@ pautas:
     palavra_chave: "nome no Pix / nome na fatura do cartão e-commerce"
     slug_sugerido: nome-no-pix-e-na-fatura-ecommerce
     links_com: [35, 6]
+
+  - id: 47
+    tipo: cxl
+    status: publicada
+    publicado_em: 2026-12-04
+    slug: aparecer-no-chatgpt-loja-virtual
+    revisao: "Publicado em 04/12/2026 após 3 rodadas de revisão independente (a última sem bloqueantes). Corrigidos: o que a CXL diz sobre sites de avaliação, prazo de cinco dias do Decreto 7.962 restrito ao atendimento da própria loja, OAI-SearchBot como condição para resumo e citação (não para aparecer), afirmações sobre comportamento da IA e da conversão marcadas como hipótese, tese da Ganica distinta da recomendação da CXL, dados da Promptwatch conferidos na Semrush e na CXL, frequência mensal das perguntas fixas como recomendação da Ganica, anúncios do ChatGPT na FAQ."
+    origem:
+      titulo: "ChatGPT is citing Reddit less. What does it mean for marketers? (Tarek Reslan, CXL, 27/08/2026, atualizado em 09/11/2026)"
+      url: https://cxl.com/blog/chatgpt-reddit-citations/
+    titulo: "Como aparecer no ChatGPT com a sua loja quando as fontes que ele cita mudam sem aviso?"
+    tese: >-
+      As fontes que o ChatGPT cita mudam sem aviso (o Reddit caiu de 3,8% para 0,5% das citações em poucos dias,
+      segundo a Promptwatch). A loja não controla quem a IA cita, mas controla ser a fonte dos próprios fatos
+      (preço, frete, prazo, troca, CNPJ e contato, que o Decreto 7.962/2013 já exige), conquistar a experiência
+      contada por terceiros com atendimento, e medir: perguntas fixas todo mês e visitas com utm_source=chatgpt.com no GA4.
+    palavra_chave: "aparecer no ChatGPT / ChatGPT para e-commerce"
+    campo: [C14]
+    slug_sugerido: aparecer-no-chatgpt-loja-virtual
+    links_com: [42, 46]
