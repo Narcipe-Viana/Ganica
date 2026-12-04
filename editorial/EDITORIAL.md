@@ -89,6 +89,16 @@ descartar o trabalho. O processo é:
      em palavras simples na primeira vez.
   5. **O ritmo varia.** Frases curtas e longas se alternam; nada de uma sequência de frases todas
      cortadas do mesmo tamanho.
+  6. **Nunca comece um assunto do zero, sem contexto (pedido do Narcipe, 04/12/2026).** Antes de
+     afirmar, perguntar ou corrigir algo, apresente o cenário que torna aquilo relevante: o que está
+     acontecendo, com quem e por que importa para o leitor. Vale para a abertura do estudo e para a
+     primeira frase de cada seção, que pode ser lida sozinha (por IA ou por quem cai no meio da
+     página). Erro: abrir com "Basta ser citado em muitos sites para aparecer no ChatGPT?" sem antes
+     dizer como o ChatGPT monta as respostas. Também não atribuir ao leitor uma crença sem base
+     ("a maioria acha que..."): apresente como raciocínio ("a conclusão mais intuitiva seria...").
+  7. **Todo sujeito é identificável.** Nunca "a loja", "ela", "isso" sem que o leitor saiba de qual
+     loja ou de que coisa se fala. Erro: "essa incerteza importa para a loja" (que loja?). Certo:
+     "para quem tem uma loja virtual" ou "para a sua loja".
   Título, linha fina, resposta direta, resumo e seções formam uma história só, e cada item do resumo
   puxa o próximo (crença comum, evidência, o que a loja controla, como fazer, conclusão). Nada de
   lista de dados soltos nem título com frases penduradas: o título é curto e afirma a tese.
