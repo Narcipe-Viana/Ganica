@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03T10:10:21+00:00",
+ "gerado_em": "2026-12-04T16:56:19+00:00",
  "geo": "BR",
  "janela_explore": "últimos 90 dias",
  "aviso": "Índices do Google Trends são relativos (0 a 100) e variações percentuais; não são volume de buscas.",
@@ -7,1044 +7,306 @@
   {
    "data": "2026-12-25",
    "evento": "Natal",
-   "dias_ate": 22
+   "dias_ate": 21
   }
  ],
  "em_alta_hoje": [
   {
-   "pesquisa": "humberto morais",
-   "trafego_aprox": "200+",
-   "publicado": "Thu, 3 Dec 2026 01:50:00 -0800",
+   "pesquisa": "al-nassr x al quadisiya",
+   "trafego_aprox": "2000+",
+   "publicado": "Fri, 4 Dec 2026 08:40:00 -0800",
    "relevante_ecommerce": false,
    "noticias": [
     {
-     "titulo": "Por Você: Aroldo descobre que Ítalo trocou judô por balé, e Peixe enfrenta o pai",
-     "url": "https://noticiasdatv.uol.com.br/noticia/novelas/por-voce-aroldo-descobre-que-italo-trocou-judo-por-bale-e-peixe-enfrenta-o-pai-160179",
-     "fonte": "Notícias da TV"
+     "titulo": "Al Nassr-Al Qadsiah: vencer para não deixar fugir o Al HIlal",
+     "url": "https://www.abola.pt/futebol/jogo/al-nassr-al-qadisiya-11284059/liveblog",
+     "fonte": "A Bola"
     },
     {
-     "titulo": "Por Você: Aroldo descobre que Ítalo faz balé, sofre com preconceito e Peixe defende o irmão",
-     "url": "https://resumodasnovelas.ig.com.br/por-voce-aroldo-descobre-que-italo-faz-bale-sofre-com-preconceito-e-peixe-defende-o-irmao/",
-     "fonte": "Portal iG"
+     "titulo": "Sem o oitavo estrangeiro, Cristiano Ronaldo lidera a escalação do Al-Nassr no confronto direto contra o Al-Qadsiah",
+     "url": "https://www.goal.com/br/not%C3%ADcias/sem-o-oitavo-estrangeiro-cristiano-ronaldo-lidera-a-escalacao-do-al-nassr-no-confronto-direto-contra-o-al-qadsiah/blt403a48bf66b7a905",
+     "fonte": "Goal.com"
     },
     {
-     "titulo": "Por Você: resumo de 7 a 12 de dezembro tem audiência entre Bela e Aroldo pela guarda das crianças",
-     "url": "https://gshow.globo.com/novelas/por-voce/resumo/resumo/20261207-a-20261213-64473af5b64a41b58ca8c4cf22a16efb.ghtml",
-     "fonte": "Gshow"
+     "titulo": "Palpite para Al-Nassr x Al-Qadisiyah FC: A disputa pela liderança está acirrada.",
+     "url": "https://www.vietnam.vn/pt/nhan-dinh-al-nassr-vs-al-qadisiyah-fc-cuoc-dua-ngoi-dau-nong-len",
+     "fonte": "Vietnam.vn"
     }
    ]
   },
   {
-   "pesquisa": "bitcoin dolar",
-   "trafego_aprox": "100+",
-   "publicado": "Thu, 3 Dec 2026 01:50:00 -0800",
+   "pesquisa": "pernambuco",
+   "trafego_aprox": "200+",
+   "publicado": "Fri, 4 Dec 2026 08:40:00 -0800",
    "relevante_ecommerce": false,
    "noticias": [
     {
-     "titulo": "Dólar à vista fecha em alta, em linha com ambiente externo adverso",
-     "url": "https://valor.globo.com/financas/noticia/2026/12/01/dolar-a-vista-fecha-em-alta-em-linha-com-ambiente-externo-adverso.ghtml",
-     "fonte": "Valor Econômico"
+     "titulo": "Entrevista: políticas públicas ajudam a ampliar longevidade no Brasil | Repórter Brasil Tarde | TV Brasil | Notícias",
+     "url": "https://tvbrasil.ebc.com.br/reporter-brasil-tarde/2026/12/entrevista-politicas-publicas-ajudam-ampliar-longevidade-no-brasil",
+     "fonte": "TV Brasil |"
     },
     {
-     "titulo": "Moedas Globais: dólar sobe e encosta em 161 ienes com aposta em alta de juros nos EUA",
-     "url": "https://www.infomoney.com.br/mercados/moedas-globais-dolar-sobe-e-encosta-em-161-ienes-com-aposta-em-alta-de-juros-nos-eua/",
-     "fonte": "InfoMoney"
+     "titulo": "DF tem a maior expectativa de vida do país, diz IBGE",
+     "url": "https://www.poder360.com.br/poder-economia/brasilia-tem-a-maior-expectativa-de-vida-do-pais-diz-ibge/",
+     "fonte": "Poder360"
     },
     {
-     "titulo": "Dólar recua após forte alta com recuperação das ações de IA",
-     "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/dolar-recua-apos-forte-alta-com-recuperacao-das-acoes-de-ia/",
-     "fonte": "Estadão"
+     "titulo": "g1 em 1 minuto: Amapá ocupa a última posição em expectativa de vida no país",
+     "url": "https://g1.globo.com/ap/amapa/video/g1-em-1-minuto-amapa-ocupa-a-ultima-posicao-em-expectativa-de-vida-no-pais-15302004.ghtml",
+     "fonte": "G1"
     }
    ]
   },
   {
-   "pesquisa": "btc",
+   "pesquisa": "shakhtar donetsk",
    "trafego_aprox": "200+",
-   "publicado": "Thu, 3 Dec 2026 01:40:00 -0800",
+   "publicado": "Fri, 4 Dec 2026 08:30:00 -0800",
    "relevante_ecommerce": false,
    "noticias": [
     {
-     "titulo": "Bitcoin recua 10% em movimento de baixa",
-     "url": "https://br.investing.com/news/cryptocurrency-news/bitcoin-recua-10-em-movimento-de-baixa-2143967",
-     "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos"
+     "titulo": "Slovan Bratislava vs Shakhtar Donetsk | Analysis and Odds | 09/12/2026",
+     "url": "https://dailystar.com.lb/slovan-bratislava-vs-shakhtar-donetsk-prediction-09-12-2026/",
+     "fonte": "The Daily Star Lebanon"
     },
     {
-     "titulo": "IA vai levar o mundo à recessão, mas isso será bom para o bitcoin, diz Arthur Hayes",
-     "url": "https://exame.com/future-of-money/ia-vai-levar-o-mundo-a-recessao-mas-isso-sera-bom-para-o-bitcoin-diz-arthur-hayes/",
-     "fonte": "Exame"
+     "titulo": "Shakhtar Donetsk vs. Slovan Bratislava Live",
+     "url": "https://www.cbssports.com/watch/champions-league/LET-211535415",
+     "fonte": "CBS Sports"
     },
     {
-     "titulo": "Cripto cai abaixo de US$2 tri após pesquisa da Anthropic reacender temor quântico",
-     "url": "https://invezz.com/pt/noticias/2026/12/03/cripto-cai-abaixo-de-usdollar2-tri-apos-pesquisa-da-anthropic-reacender-temor-quantico/",
-     "fonte": "Invezz"
+     "titulo": "Hull vs Nottingham Forest Confirmed Lineups",
+     "url": "https://www.whoscored.com/news/8H0-TpGGAU6VFCTZ48lbLg/show/cng112-20261202-hull-vs-nottingham-forest-confirmed-lineup-1796235993",
+     "fonte": "WhoScored.com"
     }
    ]
   },
   {
-   "pesquisa": "bitcoin hoje",
+   "pesquisa": "sony",
    "trafego_aprox": "200+",
-   "publicado": "Thu, 3 Dec 2026 01:40:00 -0800",
+   "publicado": "Fri, 4 Dec 2026 08:30:00 -0800",
    "relevante_ecommerce": false,
    "noticias": [
     {
-     "titulo": "Bitcoin cai para US$ 59 mil com ETFs sob pressão; altcoins também recuam",
-     "url": "https://valor.globo.com/financas/criptomoedas/noticia/2026/12/02/bitcoin-cai-para-us-59-mil-com-etfs-sob-pressao-altcoins-tambem-recuam.ghtml",
-     "fonte": "Valor Econômico"
-    },
-    {
-     "titulo": "Bitcoin devolve ganhos após depoimento de Huang reduzir apetite por risco",
-     "url": "https://www.estadao.com.br/einvestidor/cripto/bitcoin-devolve-ganhos-apos-depoimento-de-huang-reduzir-apetite-por-risco/",
+     "titulo": "Sony inicia pré-venda de PS5 usados com suporte oficial e preços mais baratos",
+     "url": "https://www.estadao.com.br/tecmundo/voxel/sony-inicia-pre-venda-de-ps5-usados-com-suporte-oficial-e-precos-mais-baratos/",
      "fonte": "Estadão"
     },
     {
-     "titulo": "Bitcoin tem pior novembro desde 2018; veja o que esperar da criptomoeda em 2027",
-     "url": "https://veja.abril.com.br/economia/bitcoin-tem-pior-novembro-desde-2018-o-que-esperar-da-criptomoeda-em-2027/",
-     "fonte": "VEJA"
+     "titulo": "Situação insólita no PlayStation Direct: há filas de espera para comprar PS5 usadas",
+     "url": "https://www.eurogamer.pt/situacao-insolita-no-playstation-direct-ha-filas-de-espera-para-comprar-ps5-usadas",
+     "fonte": "Eurogamer.pt"
+    },
+    {
+     "titulo": "GTA 6 'obriga' a Sony a vender PlayStation 5 recondicionadas",
+     "url": "https://pt.ign.com/grand-theft-auto-vi/165030/gta-6-obriga-a-sony-a-vender-playstation-5-recondicionadas",
+     "fonte": "IGN Portugal"
     }
    ]
   },
   {
-   "pesquisa": "rayman legends retold",
+   "pesquisa": "pism",
    "trafego_aprox": "100+",
-   "publicado": "Thu, 3 Dec 2026 01:40:00 -0800",
+   "publicado": "Fri, 4 Dec 2026 08:30:00 -0800",
    "relevante_ecommerce": false,
    "noticias": [
     {
-     "titulo": "Rayman Legends Retold review – where else are you going to find an ogre doing the Macarena?",
-     "url": "https://www.theguardian.com/games/2026/dec/03/rayman-legends-retold-review",
-     "fonte": "The Guardian"
+     "titulo": "UFJF altera um local de prova em Juiz de Fora e atualiza endereço em Petrópolis",
+     "url": "https://www2.ufjf.br/noticias/2026/12/01/ufjf-altera-local-de-prova-em-juiz-de-fora-e-atualiza-endereco-em-petropolis/",
+     "fonte": "UFJF - Universidade Federal de Juiz de Fora"
     },
     {
-     "titulo": "Rayman Legends Retold Review: Unjustified Retelling",
-     "url": "https://gameinformer.com/review/rayman-legends-retold/unjustified-retelling",
-     "fonte": "Game Informer"
-    },
-    {
-     "titulo": "Rayman Legends Retold Is Exactly What We Don’t Want From Remakes",
-     "url": "https://www.polygon.com/rayman-legends-retold-review/",
-     "fonte": "Polygon.com"
-    }
-   ]
-  },
-  {
-   "pesquisa": "mega sena 3094",
-   "trafego_aprox": "500+",
-   "publicado": "Thu, 3 Dec 2026 01:30:00 -0800",
-   "relevante_ecommerce": false,
-   "noticias": [
-    {
-     "titulo": "Mega-Sena pode pagar R$ 96 milhões nesta quinta-feira; g1 transmite ao vivo",
-     "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/03/mega-sena-pode-pagar-r-96-milhoes-nesta-quinta-feira-g1-transmite-ao-vivo.ghtml",
+     "titulo": "Local de prova do Pism 2027 é alterado em Juiz de Fora por causa das chuvas; veja novo endereço",
+     "url": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/02/local-de-prova-do-pism-2027-e-alterado-em-juiz-de-fora-por-causa-das-chuvas-veja-novo-endereco.ghtml",
      "fonte": "G1"
     },
     {
-     "titulo": "Mega-Sena acumula, mas distribui R$ 55 mil a 46 apostas de MS",
-     "url": "https://www.campograndenews.com.br/economia/loterias/mega-sena-acumula-mas-distribui-r-55-mil-a-46-apostas-de-ms",
-     "fonte": "Campo Grande News"
+     "titulo": "Provas do PISM 2027 serão aplicadas neste fim de semana em Petrópolis",
+     "url": "https://diariodepetropolis.com.br/integra/provas-do-pism-2027-serao-aplicadas-neste-fim-de-semana-em-petropolis-52620",
+     "fonte": "Diário de Petrópolis"
+    }
+   ]
+  },
+  {
+   "pesquisa": "idoso",
+   "trafego_aprox": "2000+",
+   "publicado": "Fri, 4 Dec 2026 08:20:00 -0800",
+   "relevante_ecommerce": false,
+   "noticias": [
+    {
+     "titulo": "Por que o idoso não deve ser muito magro? Estudos mostram que estar acima do peso pode aumentar a longevidade das pessoas mais velhas",
+     "url": "https://oglobo.globo.com/saude/noticia/2026/12/04/por-que-o-idoso-nao-deve-ser-muito-magro-estudos-mostram-que-estar-acima-do-peso-pode-aumentar-a-longevidade-das-pessoas-mais-velhas.ghtml",
+     "fonte": "O GLOBO"
     },
     {
-     "titulo": "Mega-Sena encosta nos R$ 100 milhões e deixa 68 apostas a uma dezena da bolada",
-     "url": "https://www.estadao.com.br/einvestidor/loterias/mega-sena-encosta-nos-r-100-milhoes-e-deixa-68-apostas-a-uma-dezena-da-bolada/",
-     "fonte": "Estadão"
+     "titulo": "Idosos com sobrepeso podem viver mais, aponta estudo",
+     "url": "https://correiodopovo-al.com.br/noticia/2026/12/04/idosos-com-sobrepeso-podem-viver-mais-aponta-estudo",
+     "fonte": "Correio do Povo Penedo"
+    },
+    {
+     "titulo": "Estudos indicam que idosos muito magros podem ter maior risco de morte",
+     "url": "https://www.diariodocentrodomundo.com.br/essencial/idosos-sobrepeso-longevidade-estudos/",
+     "fonte": "Diário do Centro do Mundo"
     }
    ]
   },
   {
    "pesquisa": "rockstar games gta vi pc",
-   "trafego_aprox": "100+",
-   "publicado": "Thu, 3 Dec 2026 01:30:00 -0800",
+   "trafego_aprox": "2000+",
+   "publicado": "Fri, 4 Dec 2026 08:10:00 -0800",
    "relevante_ecommerce": false,
    "noticias": [
+    {
+     "titulo": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
+     "fonte": "PC Gamer"
+    },
     {
      "titulo": "Gamers use AI and leaked Xbox files to build unofficial PC version of GTA VI",
      "url": "https://www.plataformamedia.com/en/2026/12/02/gamers-use-ai-and-leaked-xbox-files-to-build-unofficial-pc-version-of-gta-vi/",
      "fonte": "Plataforma Media"
     },
     {
-     "titulo": "Rockstar Games and Take-Two Crack Down on Unofficial Grand Theft Auto VI PC Ports, Taking Down Victory-NVIDIA and Its 3,400-Fork Network",
-     "url": "https://wccftech.com/rockstar-games-take-two-crack-down-unofficial-grand-theft-auto-vi-pc-ports/",
-     "fonte": "Wccftech"
-    },
-    {
-     "titulo": "Major piracy group releases GTA 6 PC port with smaller size, in new threat to Rockstar",
-     "url": "https://www.notebookcheck.net/Major-piracy-group-releases-GTA-6-PC-port-with-smaller-size-in-new-threat-to-Rockstar.1465793.0.html",
-     "fonte": "Notebookcheck"
+     "titulo": "GTA VI PC Port Mentioned by Take-Two In Legal Filing",
+     "url": "https://rockstarintel.com/gta-vi-pc-port-mentioned-by-take-two-in-legal-filing/",
+     "fonte": "RockstarINTEL"
     }
    ]
   },
   {
-   "pesquisa": "chris martin",
+   "pesquisa": "arthur",
    "trafego_aprox": "200+",
-   "publicado": "Thu, 3 Dec 2026 01:30:00 -0800",
+   "publicado": "Fri, 4 Dec 2026 08:10:00 -0800",
    "relevante_ecommerce": false,
    "noticias": [
     {
-     "titulo": "Chris Martin, do Coldplay, fará show beneficente em Belém - 02/12/2026 - Música",
-     "url": "https://f5.folha.uol.com.br/musica/2026/12/chris-martin-do-coldplay-fara-show-beneficente-em-belem.shtml",
-     "fonte": "UOL"
+     "titulo": "Arthur no Grêmio: conversa com Renato abre caminho para retorno do ídolo",
+     "url": "https://gauchazh.clicrbs.com.br/esportes/gremio/noticia/2026/12/arthur-no-gremio-conversa-com-renato-abre-caminho-para-retorno-do-idolo-cmx8wqsg200j201fa575paslt.html",
+     "fonte": "GZH"
     },
     {
-     "titulo": "Chris Martin em Belém: cantor se apresenta com Amazônia Jazz Band, e integrante detalha preparativos",
-     "url": "https://g1.globo.com/pa/para/noticia/2026/12/02/chris-martin-em-belem-cantor-se-apresenta-com-amazonia-jazz-band-e-integrante-detalha-preparativos.ghtml",
-     "fonte": "G1"
+     "titulo": "Renato inicia conversas com Arthur para retorno ao Grêmio em 2027",
+     "url": "https://www.gremionews.com.br/bastidores/5223-renato-inicia-conversas-com-arthur-para-retorno-ao-gremio-em-2027",
+     "fonte": "Grêmio News"
     },
     {
-     "titulo": "Vocalista do Coldplay faz show beneficente em Belém",
-     "url": "https://clubedecriacao.com.br/ultimas/apoio-aos-indigenas/",
-     "fonte": "Clube de Criação"
+     "titulo": "Alvo do Grêmio, Arthur define preferência para 2027",
+     "url": "https://www.terra.com.br/esportes/santos/alvo-do-gremio-arthur-define-preferencia-para-2027,78f973703d4f0c6c3f5e263d99c5c9f0ebmgppkq.html",
+     "fonte": "Terra"
     }
    ]
   },
   {
-   "pesquisa": "btc usd",
+   "pesquisa": "primavera sound 2026",
    "trafego_aprox": "200+",
-   "publicado": "Thu, 3 Dec 2026 01:00:00 -0800",
+   "publicado": "Fri, 4 Dec 2026 08:10:00 -0800",
    "relevante_ecommerce": false,
    "noticias": [
     {
-     "titulo": "Bitcoin Falls Toward $56,000 as Crypto Remains Under Pressure",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-03/bitcoin-falls-toward-56-000-as-crypto-remains-under-pressure",
-     "fonte": "Bloomberg.com"
+     "titulo": "Metrô e trens de São Paulo terão operação especial para o Primavera Sound",
+     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/04/metro-e-trivia-trens-terao-operacao-especial-para-o-primavera-sound.ghtm",
+     "fonte": "UOL Notícias"
     },
     {
-     "titulo": "BTC at $57,451.00 Stands Near a Recorded 90-Session Extreme on Record",
-     "url": "https://coinmarketcap.com/top-stories/6b10ff0c6694f91ea58caf20/",
-     "fonte": "CoinMarketCap"
+     "titulo": "The Strokes no Brasil: veja a provável setlist da banda para o show do Primavera Sound, em São Paulo",
+     "url": "https://cbn.globo.com/cultura/noticia/2026/12/03/the-strokes-no-brasil-veja-a-provavel-setlist-da-banda-para-o-show-do-primavera-sound-em-sao-paulo.ghtml",
+     "fonte": "CBN"
     },
     {
-     "titulo": "#btcfallsbelow57kamidcryptoselloff Community Insights & Market Sentiment | Binance Square",
-     "url": "https://www.binance.com/en/square/hashtag/BTCFallsBelow57KAmidCryptoSelloff",
-     "fonte": "Binance"
+     "titulo": "Quem é o Primavera Sound na fila dos festivais?",
+     "url": "https://www.estadao.com.br/cultura/musica/quem-e-o-primavera-sound-na-fila-dos-festivais/",
+     "fonte": "Estadão"
     }
    ]
   },
   {
-   "pesquisa": "aviação",
-   "trafego_aprox": "1000+",
-   "publicado": "Thu, 3 Dec 2026 00:40:00 -0800",
-   "relevante_ecommerce": true,
+   "pesquisa": "população",
+   "trafego_aprox": "200+",
+   "publicado": "Fri, 4 Dec 2026 08:00:00 -0800",
+   "relevante_ecommerce": false,
    "noticias": [
     {
-     "titulo": "Petrobras eleva preço médio do querosene de aviação para distribuidoras em 0,8% em dezembro",
-     "url": "https://www1.folha.uol.com.br/mercado/2026/12/petrobras-eleva-preco-medio-do-querosene-de-aviacao-para-distribuidoras-em-08-em-dezembro.shtml",
+     "titulo": "Em dez anos, população do país se tornou mais feminina, urbana e idosa",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/em-dez-anos-brasil-se-tornou-mais-feminino-urbano-e-envelhecido",
+     "fonte": "Agência Brasil"
+    },
+    {
+     "titulo": "Fecundidade cai 16% em uma década e acelera ritmo de baixa no Brasil, diz IBGE",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/fecundidade-cai-16-em-uma-decada-e-acelera-ritmo-de-baixa-no-brasil-diz-ibge.shtml",
      "fonte": "Folha de S.Paulo"
     },
     {
-     "titulo": "Petrobras aumenta preço do querosene de aviação a partir desta terça",
-     "url": "https://valor.globo.com/brasil/noticia/2026/12/01/petrobras-aumenta-preco-do-querosene-de-aviacao-a-partir-desta-terca.ghtml",
-     "fonte": "Valor Econômico"
-    },
-    {
-     "titulo": "Petrobras reajusta preço médio do querosene de aviação em 0,8%",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/petrobras-reajusta-preco-medio-do-querosene-de-aviacao-em-08",
-     "fonte": "Agência Brasil"
+     "titulo": "Qual é o perfil mais comum de brasileiro, segundo o IBGE?",
+     "url": "https://www.estadao.com.br/brasil/qual-e-o-perfil-mais-comum-de-brasileiro-segundo-o-ibge/",
+     "fonte": "Estadão"
     }
    ]
   }
  ],
  "categoria_compras": {
-  "variacao_90d_pct": 5,
-  "indice_atual": 45,
-  "base_baixa": false,
-  "principais": [
-   {
-    "consulta": "tenis",
-    "valor": "100"
-   },
-   {
-    "consulta": "canva",
-    "valor": "70"
-   },
-   {
-    "consulta": "nike",
-    "valor": "60"
-   },
-   {
-    "consulta": "netflix",
-    "valor": "57"
-   },
-   {
-    "consulta": "amazon",
-    "valor": "56"
-   },
-   {
-    "consulta": "adidas",
-    "valor": "53"
-   },
-   {
-    "consulta": "caixa",
-    "valor": "43"
-   },
-   {
-    "consulta": "relogio",
-    "valor": "35"
-   },
-   {
-    "consulta": "pje",
-    "valor": "32"
-   },
-   {
-    "consulta": "renner",
-    "valor": "30"
-   },
-   {
-    "consulta": "paraguai",
-    "valor": "28"
-   },
-   {
-    "consulta": "google",
-    "valor": "27"
-   },
-   {
-    "consulta": "chuva",
-    "valor": "27"
-   },
-   {
-    "consulta": "xbox",
-    "valor": "26"
-   },
-   {
-    "consulta": "mercado livre",
-    "valor": "25"
-   }
-  ],
-  "em_ascensao": [
-   {
-    "consulta": "semana mundial do espaço de 2026",
-    "valor": "Aumento repentino"
-   },
-   {
-    "consulta": "black friday",
-    "valor": "Mais 1.350%"
-   },
-   {
-    "consulta": "felca",
-    "valor": "Mais 400%"
-   },
-   {
-    "consulta": "mercado li",
-    "valor": "Mais 400%"
-   },
-   {
-    "consulta": "tiktok coins",
-    "valor": "Mais 150%"
-   },
-   {
-    "consulta": "playstation 5",
-    "valor": "Mais 120%"
-   },
-   {
-    "consulta": "product",
-    "valor": "Mais 110%"
-   },
-   {
-    "consulta": "chuva",
-    "valor": "Mais 80%"
-   },
-   {
-    "consulta": "ri happy",
-    "valor": "Mais 80%"
-   },
-   {
-    "consulta": "dolar hoje",
-    "valor": "Mais 80%"
-   },
-   {
-    "consulta": "xbox series s",
-    "valor": "Mais 70%"
-   },
-   {
-    "consulta": "ps5",
-    "valor": "Mais 60%"
-   },
-   {
-    "consulta": "ps5 slim",
-    "valor": "Mais 60%"
-   },
-   {
-    "consulta": "nintendo switch 2",
-    "valor": "Mais 60%"
-   },
-   {
-    "consulta": "playstation",
-    "valor": "Mais 50%"
-   }
-  ],
   "link": "https://trends.google.com/trends/explore?date=today+3-m&geo=BR&cat=18&hl=pt-BR"
  },
  "sementes": {
   "e-commerce": {
-   "variacao_90d_pct": -35,
-   "indice_atual": 7,
+   "variacao_90d_pct": -26,
+   "indice_atual": 10,
    "base_baixa": false,
-   "principais": [
-    {
-     "consulta": "logística para e-commerce",
-     "valor": "100"
-    }
-   ],
-   "em_ascensao": [
-    {
-     "consulta": "logística para e-commerce",
-     "valor": "Mais 60%"
-    }
-   ],
    "link": "https://trends.google.com/trends/explore?date=today+3-m&geo=BR&q=e-commerce&hl=pt-BR"
   },
   "loja virtual": {
-   "variacao_90d_pct": 58,
-   "indice_atual": 54,
-   "base_baixa": false,
-   "principais": [
-    {
-     "consulta": "criar loja virtual",
-     "valor": "100"
-    },
-    {
-     "consulta": "uol host loja virtual",
-     "valor": "79"
-    },
-    {
-     "consulta": "chip virtual",
-     "valor": "48"
-    },
-    {
-     "consulta": "loja virtual grátis",
-     "valor": "41"
-    },
-    {
-     "consulta": "loja tim",
-     "valor": "38"
-    },
-    {
-     "consulta": "loja tim virtual",
-     "valor": "38"
-    },
-    {
-     "consulta": "sptrans",
-     "valor": "33"
-    },
-    {
-     "consulta": "como criar uma loja virtual",
-     "valor": "32"
-    },
-    {
-     "consulta": "sptrans loja virtual",
-     "valor": "32"
-    },
-    {
-     "consulta": "plataforma de loja virtual",
-     "valor": "32"
-    },
-    {
-     "consulta": "juntos somos mais loja virtual",
-     "valor": "30"
-    },
-    {
-     "consulta": "peter paiva loja virtual",
-     "valor": "29"
-    },
-    {
-     "consulta": "site para loja virtual",
-     "valor": "29"
-    },
-    {
-     "consulta": "juntos somos mais",
-     "valor": "28"
-    },
-    {
-     "consulta": "como fazer uma loja virtual",
-     "valor": "26"
-    }
-   ],
-   "em_ascensao": [
-    {
-     "consulta": "eletrokasa loja virtual",
-     "valor": "Aumento repentino"
-    },
-    {
-     "consulta": "petz loja virtual",
-     "valor": "Aumento repentino"
-    },
-    {
-     "consulta": "donna dolce loja virtual",
-     "valor": "Aumento repentino"
-    },
-    {
-     "consulta": "melhor site para criar loja virtual grátis",
-     "valor": "Aumento repentino"
-    },
-    {
-     "consulta": "tevah loja virtual",
-     "valor": "Aumento repentino"
-    },
-    {
-     "consulta": "art stilo loja virtual",
-     "valor": "Aumento repentino"
-    },
-    {
-     "consulta": "loja virtual editora do brasil",
-     "valor": "Mais 4.650%"
-    },
-    {
-     "consulta": "pagseguro loja virtual",
-     "valor": "Mais 900%"
-    },
-    {
-     "consulta": "getnet loja virtual",
-     "valor": "Mais 350%"
-    },
-    {
-     "consulta": "loja virtual grátis",
-     "valor": "Mais 250%"
-    },
-    {
-     "consulta": "loja virtual pronta",
-     "valor": "Mais 250%"
-    },
-    {
-     "consulta": "plataforma de loja virtual",
-     "valor": "Mais 80%"
-    },
-    {
-     "consulta": "uol host loja virtual",
-     "valor": "Mais 70%"
-    },
-    {
-     "consulta": "peter paiva loja virtual",
-     "valor": "Mais 70%"
-    }
-   ],
    "link": "https://trends.google.com/trends/explore?date=today+3-m&geo=BR&q=loja+virtual&hl=pt-BR"
   },
   "marketplace": {
-   "variacao_90d_pct": -41,
-   "indice_atual": 10,
-   "base_baixa": false,
-   "principais": [
-    {
-     "consulta": "marketplace facebook",
-     "valor": "100"
-    },
-    {
-     "consulta": "marketplace no facebook",
-     "valor": "18"
-    },
-    {
-     "consulta": "marketplace do facebook",
-     "valor": "15"
-    },
-    {
-     "consulta": "marketplace o que é",
-     "valor": "7"
-    },
-    {
-     "consulta": "mercado livre marketplace",
-     "valor": "7"
-    },
-    {
-     "consulta": "marketplace minecraft",
-     "valor": "7"
-    },
-    {
-     "consulta": "amazon marketplace",
-     "valor": "5"
-    },
-    {
-     "consulta": "marketplace shopee",
-     "valor": "4"
-    },
-    {
-     "consulta": "magalu marketplace",
-     "valor": "4"
-    },
-    {
-     "consulta": "marketplace carros",
-     "valor": "4"
-    },
-    {
-     "consulta": "marketplace site",
-     "valor": "4"
-    },
-    {
-     "consulta": "pix marketplace",
-     "valor": "3"
-    },
-    {
-     "consulta": "marketplace shopping",
-     "valor": "3"
-    },
-    {
-     "consulta": "marketplace roblox",
-     "valor": "3"
-    },
-    {
-     "consulta": "marketplace curitiba",
-     "valor": "3"
-    }
-   ],
-   "em_ascensao": [
-    {
-     "consulta": "ngc marketplace ltda",
-     "valor": "Aumento repentino"
-    },
-    {
-     "consulta": "xbox series s marketplace",
-     "valor": "Mais 120%"
-    },
-    {
-     "consulta": "facebook marketplace xbox series s",
-     "valor": "Mais 90%"
-    },
-    {
-     "consulta": "outlet marketplace orlando",
-     "valor": "Mais 90%"
-    },
-    {
-     "consulta": "vr marketplace",
-     "valor": "Mais 70%"
-    },
-    {
-     "consulta": "webcontinental marketplace",
-     "valor": "Mais 50%"
-    },
-    {
-     "consulta": "marketplace bh",
-     "valor": "Mais 50%"
-    }
-   ],
    "link": "https://trends.google.com/trends/explore?date=today+3-m&geo=BR&q=marketplace&hl=pt-BR"
   },
   "mercado livre": {
-   "variacao_90d_pct": 31,
-   "indice_atual": 38,
-   "base_baixa": false,
-   "principais": [
-    {
-     "consulta": "cupom mercado livre",
-     "valor": "100"
-    },
-    {
-     "consulta": "shopee",
-     "valor": "70"
-    },
-    {
-     "consulta": "mercado livre brasil",
-     "valor": "40"
-    },
-    {
-     "consulta": "mercado livre entrar",
-     "valor": "24"
-    },
-    {
-     "consulta": "cupom mercado livre hoje",
-     "valor": "24"
-    },
-    {
-     "consulta": "cupom desconto mercado livre",
-     "valor": "20"
-    },
-    {
-     "consulta": "mercado pago",
-     "valor": "18"
-    },
-    {
-     "consulta": "mercado livre site",
-     "valor": "17"
-    },
-    {
-     "consulta": "mercado livre entregador",
-     "valor": "15"
-    },
-    {
-     "consulta": "mercado livre afiliado",
-     "valor": "14"
-    },
-    {
-     "consulta": "mercado livre login",
-     "valor": "14"
-    },
-    {
-     "consulta": "cupom de desconto mercado livre",
-     "valor": "13"
-    },
-    {
-     "consulta": "agencia mercado livre",
-     "valor": "13"
-    },
-    {
-     "consulta": "mercado livre vendedor",
-     "valor": "12"
-    },
-    {
-     "consulta": "vender no mercado livre",
-     "valor": "12"
-    }
-   ],
-   "em_ascensao": [
-    {
-     "consulta": "fornecedor mercado livre",
-     "valor": "Mais 170%"
-    },
-    {
-     "consulta": "playstation 5 mercado livre",
-     "valor": "Mais 90%"
-    },
-    {
-     "consulta": "ps5 mercado livre",
-     "valor": "Mais 70%"
-    },
-    {
-     "consulta": "shopee seller",
-     "valor": "Mais 50%"
-    }
-   ],
    "link": "https://trends.google.com/trends/explore?date=today+3-m&geo=BR&q=mercado+livre&hl=pt-BR"
   },
   "shopee": {
-   "variacao_90d_pct": -5,
-   "indice_atual": 41,
-   "base_baixa": false,
-   "principais": [
-    {
-     "consulta": "na shopee",
-     "valor": "100"
-    },
-    {
-     "consulta": "mercado livre",
-     "valor": "19"
-    },
-    {
-     "consulta": "entrega shopee",
-     "valor": "8"
-    },
-    {
-     "consulta": "shopee brasil",
-     "valor": "8"
-    },
-    {
-     "consulta": "shopee afiliado",
-     "valor": "7"
-    },
-    {
-     "consulta": "shopee seller",
-     "valor": "7"
-    },
-    {
-     "consulta": "shopee entregador",
-     "valor": "5"
-    },
-    {
-     "consulta": "shopee vendedor",
-     "valor": "5"
-    },
-    {
-     "consulta": "cupom shopee",
-     "valor": "5"
-    },
-    {
-     "consulta": "shoppe",
-     "valor": "4"
-    },
-    {
-     "consulta": "afiliados shopee",
-     "valor": "4"
-    },
-    {
-     "consulta": "ponto de coleta shopee",
-     "valor": "3"
-    },
-    {
-     "consulta": "shopee site",
-     "valor": "3"
-    },
-    {
-     "consulta": "rastreio shopee",
-     "valor": "3"
-    },
-    {
-     "consulta": "devolução shopee",
-     "valor": "2"
-    }
-   ],
-   "em_ascensao": [
-    {
-     "consulta": "maree instituição de pagamento ltda é da shopee",
-     "valor": "Mais 850%"
-    },
-    {
-     "consulta": "mercado li",
-     "valor": "Mais 400%"
-    },
-    {
-     "consulta": "wedrop",
-     "valor": "Mais 170%"
-    },
-    {
-     "consulta": "bolsonaro da shopee",
-     "valor": "Mais 130%"
-    },
-    {
-     "consulta": "shopee com br entrar",
-     "valor": "Mais 110%"
-    },
-    {
-     "consulta": "shopee seller login",
-     "valor": "Mais 70%"
-    },
-    {
-     "consulta": "tiktok seller",
-     "valor": "Mais 50%"
-    }
-   ],
    "link": "https://trends.google.com/trends/explore?date=today+3-m&geo=BR&q=shopee&hl=pt-BR"
   },
   "amazon": {
-   "variacao_90d_pct": 19,
-   "indice_atual": 39,
-   "base_baixa": false,
-   "principais": [
-    {
-     "consulta": "amazon prime",
-     "valor": "100"
-    },
-    {
-     "consulta": "prime",
-     "valor": "94"
-    },
-    {
-     "consulta": "amazon video",
-     "valor": "32"
-    },
-    {
-     "consulta": "amazon prime video",
-     "valor": "28"
-    },
-    {
-     "consulta": "prime video",
-     "valor": "27"
-    },
-    {
-     "consulta": "cupom amazon",
-     "valor": "24"
-    },
-    {
-     "consulta": "amazon brasil",
-     "valor": "23"
-    },
-    {
-     "consulta": "amazon kindle",
-     "valor": "18"
-    },
-    {
-     "consulta": "kindle",
-     "valor": "17"
-    },
-    {
-     "consulta": "amazon music",
-     "valor": "9"
-    },
-    {
-     "consulta": "amazon site",
-     "valor": "9"
-    },
-    {
-     "consulta": "amazon livros",
-     "valor": "9"
-    },
-    {
-     "consulta": "cartao amazon",
-     "valor": "9"
-    },
-    {
-     "consulta": "amazon usa",
-     "valor": "8"
-    },
-    {
-     "consulta": "cartão amazon",
-     "valor": "7"
-    }
-   ],
-   "em_ascensao": [
-    {
-     "consulta": "black friday amazon",
-     "valor": "Mais 1.300%"
-    },
-    {
-     "consulta": "mercado li",
-     "valor": "Mais 300%"
-    },
-    {
-     "consulta": "ps5 amazon",
-     "valor": "Mais 70%"
-    },
-    {
-     "consulta": "iphone 17 amazon",
-     "valor": "Mais 50%"
-    }
-   ],
    "link": "https://trends.google.com/trends/explore?date=today+3-m&geo=BR&q=amazon&hl=pt-BR"
   },
   "frete grátis": {
-   "variacao_90d_pct": -1,
-   "indice_atual": 43,
-   "base_baixa": false,
    "link": "https://trends.google.com/trends/explore?date=today+3-m&geo=BR&q=frete+gr%C3%A1tis&hl=pt-BR"
   },
   "pix": {
-   "variacao_90d_pct": -11,
-   "indice_atual": 22,
-   "base_baixa": false,
    "link": "https://trends.google.com/trends/explore?date=today+3-m&geo=BR&q=pix&hl=pt-BR"
   },
   "cupom de desconto": {
-   "variacao_90d_pct": 28,
-   "indice_atual": 36,
-   "base_baixa": false,
-   "principais": [
-    {
-     "consulta": "cupom de desconto mercado livre",
-     "valor": "100"
-    },
-    {
-     "consulta": "cupom desconto mercado livre",
-     "valor": "100"
-    },
-    {
-     "consulta": "cupom mercado livre",
-     "valor": "100"
-    },
-    {
-     "consulta": "cupom de desconto amazon",
-     "valor": "65"
-    },
-    {
-     "consulta": "cupom desconto amazon",
-     "valor": "65"
-    },
-    {
-     "consulta": "cupom amazon",
-     "valor": "65"
-    },
-    {
-     "consulta": "cupom de desconto shopee",
-     "valor": "21"
-    },
-    {
-     "consulta": "cupom de desconto mercado livre hoje",
-     "valor": "18"
-    },
-    {
-     "consulta": "cupom mercado livre hoje",
-     "valor": "18"
-    },
-    {
-     "consulta": "cupom de desconto netshoes",
-     "valor": "18"
-    },
-    {
-     "consulta": "cupom de desconto magalu",
-     "valor": "16"
-    },
-    {
-     "consulta": "cupom de desconto centauro",
-     "valor": "15"
-    },
-    {
-     "consulta": "cupom de desconto shein",
-     "valor": "14"
-    },
-    {
-     "consulta": "cupom de desconto renner",
-     "valor": "14"
-    },
-    {
-     "consulta": "cupom de desconto 99",
-     "valor": "13"
-    }
-   ],
-   "em_ascensao": [
-    {
-     "consulta": "cupom de desconto serasa",
-     "valor": "Mais 130%"
-    },
-    {
-     "consulta": "cupom de desconto brae",
-     "valor": "Mais 120%"
-    },
-    {
-     "consulta": "cupom de desconto sephora",
-     "valor": "Mais 110%"
-    },
-    {
-     "consulta": "cupom de desconto ri happy",
-     "valor": "Mais 110%"
-    },
-    {
-     "consulta": "cupom de desconto stanley",
-     "valor": "Mais 80%"
-    },
-    {
-     "consulta": "cupom de desconto ferreira costa",
-     "valor": "Mais 60%"
-    },
-    {
-     "consulta": "cupom de desconto pneustore",
-     "valor": "Mais 60%"
-    },
-    {
-     "consulta": "cupom de desconto havaianas",
-     "valor": "Mais 60%"
-    },
-    {
-     "consulta": "cupom de desconto 99 food hoje",
-     "valor": "Mais 50%"
-    },
-    {
-     "consulta": "cupom de desconto cacau show",
-     "valor": "Mais 40%"
-    },
-    {
-     "consulta": "cupom de desconto gocase",
-     "valor": "Mais 40%"
-    }
-   ],
    "link": "https://trends.google.com/trends/explore?date=today+3-m&geo=BR&q=cupom+de+desconto&hl=pt-BR"
   },
   "black friday": {
-   "variacao_90d_pct": 620,
-   "indice_atual": 4,
-   "base_baixa": false,
    "link": "https://trends.google.com/trends/explore?date=today+3-m&geo=BR&q=black+friday&hl=pt-BR"
   },
   "checkout": {
-   "variacao_90d_pct": -40,
-   "indice_atual": 13,
+   "variacao_90d_pct": -37,
+   "indice_atual": 16,
    "base_baixa": false,
    "principais": [
     {
-     "consulta": "checkin checkout",
+     "consulta": "checkout hotel",
      "valor": "100"
     },
     {
-     "consulta": "checkout hotel",
-     "valor": "98"
+     "consulta": "self checkout",
+     "valor": "100"
     },
     {
-     "consulta": "self checkout",
-     "valor": "96"
+     "consulta": "checkin checkout",
+     "valor": "99"
     },
     {
      "consulta": "git checkout",
-     "valor": "94"
+     "valor": "92"
+    },
+    {
+     "consulta": "o que é checkout",
+     "valor": "81"
     },
     {
      "consulta": "checkin e checkout",
-     "valor": "82"
-    },
-    {
-     "consulta": "checkout o que é",
-     "valor": "80"
+     "valor": "79"
     },
     {
      "consulta": "mercado pago checkout",
@@ -1052,34 +314,34 @@
     },
     {
      "consulta": "checkout de pagamento",
-     "valor": "48"
+     "valor": "45"
     },
     {
      "consulta": "checkout transparente",
      "valor": "40"
     },
     {
+     "consulta": "checkout pro",
+     "valor": "38"
+    },
+    {
      "consulta": "late checkout",
-     "valor": "37"
-    },
-    {
-     "consulta": "samsung checkout",
      "valor": "33"
     },
     {
-     "consulta": "checkout stripe",
-     "valor": "33"
+     "consulta": "stripe checkout",
+     "valor": "31"
     },
     {
      "consulta": "checkout supermercado",
-     "valor": "27"
+     "valor": "28"
+    },
+    {
+     "consulta": "samsung checkout",
+     "valor": "28"
     },
     {
      "consulta": "checkout kiwify",
-     "valor": "20"
-    },
-    {
-     "consulta": "checkout rh",
      "valor": "20"
     }
    ],
@@ -1089,15 +351,19 @@
      "valor": "Aumento repentino"
     },
     {
-     "consulta": "o'que é checkout",
-     "valor": "Aumento repentino"
+     "consulta": "vivo checkout express",
+     "valor": "Mais 200%"
     },
     {
-     "consulta": "git checkout b",
+     "consulta": "3s checkout",
+     "valor": "Mais 90%"
+    },
+    {
+     "consulta": "check out ou checkout",
      "valor": "Mais 80%"
     },
     {
-     "consulta": "checkout significado",
+     "consulta": "self checkout",
      "valor": "Mais 70%"
     },
     {
@@ -1109,15 +375,15 @@
      "valor": "Mais 50%"
     },
     {
-     "consulta": "self checkout",
-     "valor": "Mais 50%"
+     "consulta": "o que é checkout",
+     "valor": "Mais 40%"
     }
    ],
    "link": "https://trends.google.com/trends/explore?date=today+3-m&geo=BR&q=checkout&hl=pt-BR"
   },
   "taxa de conversão": {
-   "variacao_90d_pct": 168,
-   "indice_atual": 22,
+   "variacao_90d_pct": 850,
+   "indice_atual": 8,
    "base_baixa": true,
    "principais": [
     {
@@ -1126,11 +392,11 @@
     },
     {
      "consulta": "conversão de taxa anual para mensal",
-     "valor": "10"
+     "valor": "9"
     },
     {
      "consulta": "como calcular taxa de conversão",
-     "valor": "10"
+     "valor": "7"
     }
    ],
    "em_ascensao": [
@@ -1142,20 +408,20 @@
    "link": "https://trends.google.com/trends/explore?date=today+3-m&geo=BR&q=taxa+de+convers%C3%A3o&hl=pt-BR"
   },
   "tiktok shop": {
-   "variacao_90d_pct": 1,
-   "indice_atual": 43,
+   "variacao_90d_pct": 2,
+   "indice_atual": 47,
    "base_baixa": false,
    "principais": [
     {
-     "consulta": "tiktok shop seller",
-     "valor": "100"
-    },
-    {
-     "consulta": "seller tiktok",
-     "valor": "100"
-    },
-    {
      "consulta": "tiktok seller",
+     "valor": "100"
+    },
+    {
+     "consulta": "seller tiktok shop",
+     "valor": "100"
+    },
+    {
+     "consulta": "tiktok shop seller",
      "valor": "99"
     },
     {
@@ -1164,35 +430,31 @@
     },
     {
      "consulta": "vender no tiktok shop",
-     "valor": "61"
+     "valor": "62"
     },
     {
      "consulta": "tiktok shop brasil",
-     "valor": "53"
+     "valor": "52"
     },
     {
      "consulta": "tiktok shop live",
-     "valor": "46"
-    },
-    {
-     "consulta": "tik tok shop",
-     "valor": "44"
+     "valor": "47"
     },
     {
      "consulta": "tik tok",
-     "valor": "44"
+     "valor": "45"
     },
     {
-     "consulta": "cupom tiktok shop",
-     "valor": "42"
+     "consulta": "tik tok shop",
+     "valor": "45"
     },
     {
      "consulta": "afiliado tiktok shop",
-     "valor": "41"
+     "valor": "42"
     },
     {
      "consulta": "tiktok shop vendedor",
-     "valor": "38"
+     "valor": "39"
     },
     {
      "consulta": "como vender no tiktok shop",
@@ -1203,53 +465,45 @@
      "valor": "35"
     },
     {
-     "consulta": "seller center tiktok shop",
+     "consulta": "tiktok shop seller center",
+     "valor": "32"
+    },
+    {
+     "consulta": "tiktok seller center",
      "valor": "32"
     }
    ],
    "em_ascensao": [
     {
      "consulta": "código promocional tiktok shop hoje",
-     "valor": "Mais 180%"
-    },
-    {
-     "consulta": "cupom frete gratis tiktok shop",
      "valor": "Mais 110%"
     },
     {
-     "consulta": "rastrear pedido tiktok shop j&t express",
+     "consulta": "cupom frete gratis tiktok shop",
+     "valor": "Mais 80%"
+    },
+    {
+     "consulta": "cupom primeira compra tiktok shop",
      "valor": "Mais 60%"
     },
     {
-     "consulta": "kalodata",
-     "valor": "Mais 50%"
+     "consulta": "como entrar no tiktok shop",
+     "valor": "Mais 40%"
     },
     {
-     "consulta": "tiktok shop streamer desktop",
-     "valor": "Mais 50%"
+     "consulta": "kalodata",
+     "valor": "Mais 40%"
     },
     {
      "consulta": "kalodata tiktok shop",
-     "valor": "Mais 40%"
-    },
-    {
-     "consulta": "comprar conta tiktok shop",
-     "valor": "Mais 40%"
-    },
-    {
-     "consulta": "cupom tiktok shop",
-     "valor": "Mais 40%"
-    },
-    {
-     "consulta": "cupom tiktok shop primeira compra",
      "valor": "Mais 40%"
     }
    ],
    "link": "https://trends.google.com/trends/explore?date=today+3-m&geo=BR&q=tiktok+shop&hl=pt-BR"
   },
   "vender online": {
-   "variacao_90d_pct": 0,
-   "indice_atual": 58,
+   "variacao_90d_pct": 5,
+   "indice_atual": 54,
    "base_baixa": false,
    "principais": [
     {
@@ -1258,27 +512,39 @@
     },
     {
      "consulta": "como vender drogas online",
-     "valor": "23"
+     "valor": "21"
+    },
+    {
+     "consulta": "loja online",
+     "valor": "19"
     },
     {
      "consulta": "vender produtos online",
      "valor": "19"
     },
     {
-     "consulta": "vender carro online",
-     "valor": "6"
+     "consulta": "vender curso online",
+     "valor": "9"
     },
     {
      "consulta": "vender cursos online",
      "valor": "6"
     },
     {
-     "consulta": "vender online sem estoque",
+     "consulta": "vender carro online",
      "valor": "6"
     },
     {
-     "consulta": "vender fotos online",
+     "consulta": "vender online sem estoque",
      "valor": "5"
+    },
+    {
+     "consulta": "vender fotos online",
+     "valor": "4"
+    },
+    {
+     "consulta": "vender no mercado livre",
+     "valor": "4"
     },
     {
      "consulta": "como vender drogas online serie",
@@ -1294,29 +560,43 @@
     },
     {
      "consulta": "como vender cursos online",
-     "valor": "2"
+     "valor": "3"
     },
     {
-     "consulta": "elenco como vender drogas online",
-     "valor": "2"
-    },
-    {
-     "consulta": "como vender deogas online",
-     "valor": "<1"
+     "consulta": "como vender no mercado livre",
+     "valor": "3"
     }
    ],
    "em_ascensao": [
     {
-     "consulta": "como vender deogas online",
-     "valor": "Mais 2.350%"
+     "consulta": "como vender drogas online serie elenco",
+     "valor": "Mais 2.500%"
     }
    ],
    "link": "https://trends.google.com/trends/explore?date=today+3-m&geo=BR&q=vender+online&hl=pt-BR"
   }
  },
  "erros": [
+  "falhou após 4 tentativas: https://trends.google.com/trends/api/widgetdata/multiline?hl=pt-BR&tz=180&req=%7B%22time%2",
   "falhou após 4 tentativas: https://trends.google.com/trends/api/widgetdata/relatedsearches?hl=pt-BR&tz=180&req=%7B%22",
   "falhou após 4 tentativas: https://trends.google.com/trends/api/widgetdata/relatedsearches?hl=pt-BR&tz=180&req=%7B%22",
+  "falhou após 4 tentativas: https://trends.google.com/trends/api/widgetdata/multiline?hl=pt-BR&tz=180&req=%7B%22time%2",
+  "falhou após 4 tentativas: https://trends.google.com/trends/api/widgetdata/relatedsearches?hl=pt-BR&tz=180&req=%7B%22",
+  "falhou após 4 tentativas: https://trends.google.com/trends/api/widgetdata/multiline?hl=pt-BR&tz=180&req=%7B%22time%2",
+  "falhou após 4 tentativas: https://trends.google.com/trends/api/widgetdata/relatedsearches?hl=pt-BR&tz=180&req=%7B%22",
+  "falhou após 4 tentativas: https://trends.google.com/trends/api/widgetdata/multiline?hl=pt-BR&tz=180&req=%7B%22time%2",
+  "falhou após 4 tentativas: https://trends.google.com/trends/api/widgetdata/relatedsearches?hl=pt-BR&tz=180&req=%7B%22",
+  "falhou após 4 tentativas: https://trends.google.com/trends/api/widgetdata/multiline?hl=pt-BR&tz=180&req=%7B%22time%2",
+  "falhou após 4 tentativas: https://trends.google.com/trends/api/widgetdata/relatedsearches?hl=pt-BR&tz=180&req=%7B%22",
+  "falhou após 4 tentativas: https://trends.google.com/trends/api/widgetdata/multiline?hl=pt-BR&tz=180&req=%7B%22time%2",
+  "falhou após 4 tentativas: https://trends.google.com/trends/api/widgetdata/relatedsearches?hl=pt-BR&tz=180&req=%7B%22",
+  "falhou após 4 tentativas: https://trends.google.com/trends/api/widgetdata/multiline?hl=pt-BR&tz=180&req=%7B%22time%2",
+  "falhou após 4 tentativas: https://trends.google.com/trends/api/widgetdata/relatedsearches?hl=pt-BR&tz=180&req=%7B%22",
+  "falhou após 4 tentativas: https://trends.google.com/trends/api/widgetdata/multiline?hl=pt-BR&tz=180&req=%7B%22time%2",
+  "falhou após 4 tentativas: https://trends.google.com/trends/api/widgetdata/relatedsearches?hl=pt-BR&tz=180&req=%7B%22",
+  "falhou após 4 tentativas: https://trends.google.com/trends/api/widgetdata/multiline?hl=pt-BR&tz=180&req=%7B%22time%2",
+  "falhou após 4 tentativas: https://trends.google.com/trends/api/widgetdata/relatedsearches?hl=pt-BR&tz=180&req=%7B%22",
+  "falhou após 4 tentativas: https://trends.google.com/trends/api/widgetdata/multiline?hl=pt-BR&tz=180&req=%7B%22time%2",
   "falhou após 4 tentativas: https://trends.google.com/trends/api/widgetdata/relatedsearches?hl=pt-BR&tz=180&req=%7B%22"
  ]
 }
