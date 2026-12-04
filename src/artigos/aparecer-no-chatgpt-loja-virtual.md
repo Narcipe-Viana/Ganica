@@ -1,7 +1,7 @@
 ---
-title: "Como aparecer no ChatGPT com a sua loja quando as fontes que ele cita mudam sem aviso?"
+title: "Como aparecer no ChatGPT com a sua loja: seja a fonte dos seus próprios fatos"
 seo_title: "Aparecer no ChatGPT com a sua loja: o que você controla"
-og_title: "Aparecer no ChatGPT: a lei já exige boa parte dos fatos que a IA busca"
+og_title: "Aparecer no ChatGPT: a sua loja precisa ser a fonte dos próprios fatos"
 description: "Como aparecer no ChatGPT com a sua loja: por que as fontes citadas mudam, o que a loja controla, o que as regras exigem e como medir no GA4."
 twitter_description: "Em poucos dias, a fatia do Reddit nas citações do ChatGPT caiu 86%. Para a loja, a lição é ser a fonte dos próprios fatos, conquistar a experiência contada por terceiros e medir todo mês."
 slug: aparecer-no-chatgpt-loja-virtual
@@ -13,7 +13,7 @@ breadcrumb: Aparecer no ChatGPT
 secao: E-commerce
 card_kicker: "IA · Busca com IA"
 card_destaque: "Reddit: de 3,8% para 0,5% das citações do ChatGPT em poucos dias"
-card_titulo: "Como aparecer no ChatGPT com a sua loja quando as fontes que ele cita mudam sem aviso?"
+card_titulo: "Como aparecer no ChatGPT com a sua loja: seja a fonte dos seus próprios fatos"
 card_resumo: "Partimos de uma análise da CXL sobre a queda do Reddit nas citações do ChatGPT e de dados do Brasil para separar o que a loja controla do que não controla, e mostrar como medir."
 tags_artigo:
   - inteligência artificial
@@ -32,14 +32,14 @@ sobre:
   - Otimização para mecanismos de busca (SEO)
   - Comércio eletrônico
 imagem_og: ''
-resposta_curta: "Para aparecer no ChatGPT com resumo e citação, a loja deixa entrar o robô de busca da OpenAI (OAI-SearchBot) e é a melhor fonte dos próprios fatos: preço, frete, prazo, troca, CNPJ e contato, escritos na página e iguais em todo lugar. O que outros sites dizem ela não controla, só conquista com atendimento. E mede todo mês: perguntas fixas e visitas marcadas com chatgpt.com no GA4."
-deck: "A CXL analisou a queda repentina do Reddit nas citações do ChatGPT. Este estudo parte dessa análise, confronta com dados do Brasil e traduz a lição para uma loja virtual: o que ela controla, o que as regras já exigem e como medir."
+resposta_curta: "Para aparecer no ChatGPT, a sua loja precisa ser a fonte mais clara sobre ela mesma. Isso começa por liberar o robô de busca da OpenAI, o OAI-SearchBot, e continua com preço, frete, prazo, troca e contato escritos na página e iguais em todo lugar. O que os clientes contam em outros sites a loja não controla: conquista com bom atendimento e acompanha todo mês."
+deck: "O ChatGPT troca as fontes que cita sem avisar. Este estudo parte de uma análise da CXL sobre esse movimento, cruza com dados do Brasil e mostra o que a sua loja controla, o que a lei já pede e como medir o resultado."
 resumo:
-  - "Segundo dados da Promptwatch divulgados pela Semrush e pela CXL, o Reddit tinha **3,8%** das citações da busca do ChatGPT entre 18 de julho e 7 de agosto de 2026 e caiu para **0,5%** entre 14 e 17 de agosto, sem causa confirmada."
-  - "Segundo a TIC Domicílios 2025, do Cetic.br, **57%** dos usuários de internet no Brasil procuraram informações sobre produtos e serviços na internet, e **32%** usaram IA generativa."
-  - "O uso de IA generativa vai de **69%** na classe A a **16%** nas classes D e E (TIC Domicílios 2025). Na leitura da Ganica, isso pede atenção maior de lojas que vendem ao público de maior renda."
-  - "A OpenAI informa que qualquer site público pode aparecer na busca do ChatGPT e, para ter as páginas resumidas e citadas, não pode bloquear o **OAI-SearchBot**, e que os links levam a marcação **utm_source=chatgpt.com**."
-  - "A leitura da Ganica: no Brasil, boa parte dos fatos que a loja precisa mostrar já é exigência do **Decreto 7.962/2013**, e a venda depende de a página de chegada confirmar o que a IA resumiu."
+  - "As fontes que o ChatGPT cita mudam sem aviso: segundo a Promptwatch, a fatia do Reddit nas citações caiu de **3,8%** para **0,5%** em poucos dias de agosto de 2026, sem causa confirmada."
+  - "Por isso, depender de ser citado por outros sites é frágil. O que fica nas mãos da loja são os próprios fatos (preço, frete, prazo, troca e contato), e boa parte deles o **Decreto 7.962/2013** já obriga a mostrar."
+  - "O tema pesa no Brasil: **57%** dos usuários de internet pesquisam produtos e serviços on-line e **32%** já usam IA generativa, número que chega a **69%** na classe A (TIC Domicílios 2025, Cetic.br)."
+  - "Para ser lida, a loja precisa liberar o robô de busca da OpenAI (**OAI-SearchBot**). Para medir, basta filtrar no GA4 as visitas que chegam marcadas com **chatgpt.com**."
+  - "Quem chega pela IA já leu um resumo da loja. Na leitura da Ganica, a venda depende de a página confirmar o que a resposta prometeu."
 faq:
   - pergunta: "Bloquear o GPTBot tira a minha loja do ChatGPT?"
     resposta: "Não. Segundo a OpenAI, o GPTBot é o robô ligado ao treinamento dos modelos, e o OAI-SearchBot é o que alimenta a busca do ChatGPT. Uma loja que não quer o conteúdo usado em treinamento pode bloquear o GPTBot, mas precisa deixar o OAI-SearchBot entrar para ter as páginas resumidas e citadas na busca."
