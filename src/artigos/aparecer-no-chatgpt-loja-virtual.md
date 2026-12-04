@@ -32,13 +32,13 @@ sobre:
   - Otimização para mecanismos de busca (SEO)
   - Comércio eletrônico
 imagem_og: ''
-resposta_curta: "Para aparecer no ChatGPT, a sua loja precisa ser a fonte mais clara sobre ela mesma. Isso começa por liberar o robô de busca da OpenAI, o OAI-SearchBot, e continua com preço, frete, prazo, troca e contato escritos na página e iguais em todo lugar. O que os clientes contam em outros sites a loja não controla: conquista com bom atendimento e acompanha todo mês."
+resposta_curta: "Para aparecer no ChatGPT, a loja precisa ser a fonte mais clara sobre ela mesma. O primeiro passo é conferir, no arquivo robots.txt, se o robô que a OpenAI usa para ler sites (OAI-SearchBot) tem acesso à loja. O segundo é escrever na página preço, frete, prazo, troca e contato, iguais em todos os canais. A opinião dos clientes em outros sites se conquista com bom atendimento."
 deck: "O ChatGPT troca as fontes que cita sem avisar. Este estudo parte de uma análise da CXL sobre esse movimento, cruza com dados do Brasil e mostra o que a sua loja controla, o que a lei já pede e como medir o resultado."
 resumo:
   - "As fontes que o ChatGPT cita mudam sem aviso: segundo a Promptwatch, a fatia do Reddit nas citações caiu de **3,8%** para **0,5%** em poucos dias de agosto de 2026, sem causa confirmada."
   - "Por isso, depender de ser citado por outros sites é frágil. O que fica nas mãos da loja são os próprios fatos (preço, frete, prazo, troca e contato), e boa parte deles o **Decreto 7.962/2013** já obriga a mostrar."
   - "O tema pesa no Brasil: **57%** dos usuários de internet pesquisam produtos e serviços on-line e **32%** já usam IA generativa, número que chega a **69%** na classe A (TIC Domicílios 2025, Cetic.br)."
-  - "Para ser lida, a loja precisa liberar o robô de busca da OpenAI (**OAI-SearchBot**). Para medir, basta filtrar no GA4 as visitas que chegam marcadas com **chatgpt.com**."
+  - "Para a IA ler a loja, o arquivo robots.txt do site precisa permitir a entrada do robô de leitura da OpenAI (**OAI-SearchBot**). Para medir, basta filtrar no GA4 as visitas que chegam marcadas com **chatgpt.com**."
   - "Quem chega pela IA já leu um resumo da loja. Na leitura da Ganica, a venda depende de a página confirmar o que a resposta prometeu."
 faq:
   - pergunta: "Bloquear o GPTBot tira a minha loja do ChatGPT?"
@@ -105,7 +105,7 @@ Para a loja que vende ao público de maior renda, a hipótese da Ganica é que a
 
 ## Como aparecer no ChatGPT com a sua loja?
 
-Para aparecer no ChatGPT, a loja precisa primeiro estar aberta ao robô de busca da OpenAI e depois ser a melhor fonte dos próprios fatos. A [página de perguntas para sites da OpenAI](https://help.openai.com/en/articles/12627856-publishers-and-developers-faq) diz que qualquer site público pode aparecer na busca do ChatGPT e que, para entrar nos resumos e trechos das respostas, o site não pode bloquear o OAI-SearchBot, o robô que lê as páginas para a busca. O GPTBot é outro robô, ligado ao treinamento dos modelos, e pode ser bloqueado à parte. A mesma página não explica como o ChatGPT escolhe quais fontes citar.
+Para aparecer no ChatGPT, a loja precisa, primeiro, permitir que o robô de leitura da OpenAI entre no site e, depois, ser a melhor fonte dos próprios fatos. A [página de perguntas para sites da OpenAI](https://help.openai.com/en/articles/12627856-publishers-and-developers-faq) diz que qualquer site público pode aparecer na busca do ChatGPT e que, para entrar nos resumos e trechos das respostas, o site não pode bloquear o OAI-SearchBot, o robô que lê as páginas para a busca. O GPTBot é outro robô, ligado ao treinamento dos modelos, e pode ser bloqueado à parte. A mesma página não explica como o ChatGPT escolhe quais fontes citar.
 
 A CXL separa o que alguém pergunta à IA sobre uma marca em dois tipos de informação, e a divisão serve bem a uma loja. O primeiro é o fato: preço, frete, prazo, troca, quem é a empresa. Esse a loja controla, e a hipótese da Ganica é que a IA tem mais chance de repetir certo quando a página diz o fato com clareza, em texto, e ele aparece igual em todo lugar. O segundo é a experiência: se a entrega atrasou, se a troca foi fácil. Essa vem de quem comprou e aparece em outros sites; a loja não controla, só conquista.
 
@@ -129,7 +129,7 @@ Em diagnósticos, encontramos com frequência o padrão da marca nova em canal n
 
 O caminho que a Ganica recomenda tem sete passos, do acesso do robô à medição no GA4:
 
-1. **Confira o robots.txt.** O arquivo que orienta os robôs não pode bloquear o OAI-SearchBot. Para evitar uso em treinamento, bloqueie só o GPTBot.
+1. **Confira o robots.txt.** É o arquivo que diz quais robôs podem ler o site. Ele precisa permitir o OAI-SearchBot. Se a loja não quiser o conteúdo usado para treinar a IA, bloqueie só o GPTBot, que é outro robô.
 2. **Liste os fatos da loja.** Preço final, frete e prazo, troca e arrependimento, pagamento, CNPJ, endereço e atendimento, cada um em texto na página, não só em banner.
 3. **Iguale os fatos em todo lugar.** Página, rodapé, marketplace, redes sociais e atendimento precisam dizer a mesma coisa. Na leitura da Ganica, fato que muda de um lugar para outro abre espaço para a IA repetir a versão errada.
 4. **Monte um conjunto fixo de perguntas.** Escreva de 10 a 20 perguntas que um cliente faria, como "a loja tal é confiável?" ou "quanto tempo a loja tal leva para entregar?". Repita todo mês no ChatGPT, no Gemini e no Perplexity, exemplos citados pela CXL, e anote se a loja aparece, quais fontes são citadas e se os fatos estão certos.

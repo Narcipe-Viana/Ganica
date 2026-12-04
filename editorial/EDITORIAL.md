@@ -66,6 +66,16 @@ descartar o trabalho. O processo é:
   primeira leitura: frases curtas, palavras do dia a dia, nenhum malabarismo gramatical. Todo termo
   técnico (CRO, ticket médio, SEO, GA4) é explicado em palavras simples na primeira vez que aparece.
   Profundidade vem do conteúdo, não do vocabulário.
+- **Clareza sem ambiguidade e coesão (pedido do Narcipe, 04/12/2026).** O leitor precisa ler e
+  entender o que está lendo, sem espaço para dupla interpretação. Antes de publicar, reler cada frase
+  perguntando: "dá para entender isso de outro jeito?". Exemplo do erro: "isso começa por liberar o
+  robô de busca" sugere que o robô está preso; o certo é dizer exatamente o que fazer ("conferir, no
+  arquivo robots.txt, se o robô que a OpenAI usa para ler sites tem acesso à loja"). Verbo que
+  pressupõe uma situação (liberar, destravar, corrigir) só quando essa situação existe de fato.
+- **Coesão entre orações e tópicos.** Título, linha fina, resposta direta, resumo e seções formam uma
+  história só: cada frase se liga à anterior (causa, consequência, contraste, passo seguinte) e cada
+  item do resumo puxa o próximo (problema, evidência, o que a loja controla, como fazer, conclusão).
+  Nada de lista de dados soltos nem título com frases penduradas: o título é curto e afirma a tese.
 - **Pauta com concorrentes citados pela IA.** Quando a pauta trouxer as páginas que a IA do Google
   cita para a consulta, ler todas, registrar formato, dados e lacunas em `editorial/concorrentes/`
   e escrever para preencher as lacunas (ordem, conta, dado brasileiro verificado, medição), nunca
