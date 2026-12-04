@@ -51,7 +51,7 @@ descartar o trabalho. O processo é:
 
 ## 2. Voz e estilo
 
-- Português do Brasil, direto, frases curtas a médias. Tom de consultor sênior explicando para um
+- Português do Brasil, direto, frases de tamanho razoável e ritmo variado (ver legibilidade abaixo). Tom de consultor sênior explicando para um
   decisor inteligente, não de professor nem de vendedor.
 - **Proibido travessão (—)** em qualquer texto visível. Reescrever com ponto, vírgula, dois-pontos
   ou parênteses. O hífen de palavras compostas (e-commerce) é normal.
@@ -63,7 +63,7 @@ descartar o trabalho. O processo é:
   um cliente só ou dado indireto.
 
 - **Linguagem simples (pedido do Narcipe, 04/11/2026).** Qualquer pessoa precisa entender na
-  primeira leitura: frases curtas, palavras do dia a dia, nenhum malabarismo gramatical. Todo termo
+  primeira leitura: frases de tamanho razoável, palavras do dia a dia, nenhum malabarismo gramatical. Todo termo
   técnico (CRO, ticket médio, SEO, GA4) é explicado em palavras simples na primeira vez que aparece.
   Profundidade vem do conteúdo, não do vocabulário.
 - **Clareza sem ambiguidade e coesão (pedido do Narcipe, 04/12/2026).** O leitor precisa ler e
@@ -72,10 +72,26 @@ descartar o trabalho. O processo é:
   robô de busca" sugere que o robô está preso; o certo é dizer exatamente o que fazer ("conferir, no
   arquivo robots.txt, se o robô que a OpenAI usa para ler sites tem acesso à loja"). Verbo que
   pressupõe uma situação (liberar, destravar, corrigir) só quando essa situação existe de fato.
-- **Coesão entre orações e tópicos.** Título, linha fina, resposta direta, resumo e seções formam uma
-  história só: cada frase se liga à anterior (causa, consequência, contraste, passo seguinte) e cada
-  item do resumo puxa o próximo (problema, evidência, o que a loja controla, como fazer, conclusão).
-  Nada de lista de dados soltos nem título com frases penduradas: o título é curto e afirma a tese.
+- **Legibilidade: regra de todo conteúdo (pedido do Narcipe, 04/12/2026).** Todo texto da Ganica
+  (estudo, resumo, resposta direta, FAQ, card, página) precisa ser fácil de ler e de entender por
+  causa da forma como está escrito: frases de tamanho razoável, palavras conhecidas, ordem direta
+  (sujeito, verbo, complemento) e ideias encadeadas. Na prática:
+  1. **Cada frase nasce da anterior.** A frase seguinte retoma o que acabou de ser dito (por
+     exemplo, "é isso que...", "nesse caminho...") e leva a ideia adiante. Nenhuma frase cai do céu.
+  2. **Os conectivos mostram a lógica.** "Só que" marca a virada, "por isso" a consequência, "pelo
+     mesmo motivo" o paralelo, "ainda assim" a ressalva. O leitor nunca precisa deduzir sozinho a
+     relação entre duas frases: é aí que entra o esforço.
+  3. **Parta do que o leitor já pensa.** Comece pela crença comum e só depois corrija ou aprofunde
+     (progressão temática: do conhecido para o novo). Vale para a seção, para o resumo e para a
+     resposta direta.
+  4. **Vocabulário técnico só quando é necessário.** Se o termo não faz falta para entender ou
+     para agir, ele sai. Se faz falta (um nome de arquivo, de robô, de dimensão do GA4), é explicado
+     em palavras simples na primeira vez.
+  5. **O ritmo varia.** Frases curtas e longas se alternam; nada de uma sequência de frases todas
+     cortadas do mesmo tamanho.
+  Título, linha fina, resposta direta, resumo e seções formam uma história só, e cada item do resumo
+  puxa o próximo (crença comum, evidência, o que a loja controla, como fazer, conclusão). Nada de
+  lista de dados soltos nem título com frases penduradas: o título é curto e afirma a tese.
 - **Pauta com concorrentes citados pela IA.** Quando a pauta trouxer as páginas que a IA do Google
   cita para a consulta, ler todas, registrar formato, dados e lacunas em `editorial/concorrentes/`
   e escrever para preencher as lacunas (ordem, conta, dado brasileiro verificado, medição), nunca
