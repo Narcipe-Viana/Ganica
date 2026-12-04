@@ -2,8 +2,8 @@
 title: "Como aparecer no ChatGPT com a sua loja: seja a fonte dos seus próprios fatos"
 seo_title: "Aparecer no ChatGPT com a sua loja: o que você controla"
 og_title: "Aparecer no ChatGPT: a sua loja precisa ser a fonte dos próprios fatos"
-description: "Como aparecer no ChatGPT com a sua loja: por que as fontes citadas mudam, o que a loja controla, o que as regras exigem e como medir no GA4."
-twitter_description: "Em poucos dias, a fatia do Reddit nas citações do ChatGPT caiu 86%. Para a loja, a lição é ser a fonte dos próprios fatos, conquistar a experiência contada por terceiros e medir todo mês."
+description: "Como aparecer no ChatGPT com a sua loja: por que os sites citados mudam, quais fatos a loja controla, o que a lei exige e como medir no GA4."
+twitter_description: "Em poucos dias, a participação do Reddit nas citações do ChatGPT caiu 86%. A lição para a loja: deixar os próprios fatos claros no site, conquistar bons relatos de clientes e medir todo mês."
 slug: aparecer-no-chatgpt-loja-virtual
 date: '2026-12-04'
 hora: "07:25"
@@ -14,7 +14,7 @@ secao: E-commerce
 card_kicker: "IA · Busca com IA"
 card_destaque: "Reddit: de 3,8% para 0,5% das citações do ChatGPT em poucos dias"
 card_titulo: "Como aparecer no ChatGPT com a sua loja: seja a fonte dos seus próprios fatos"
-card_resumo: "Partimos de uma análise da CXL sobre a queda do Reddit nas citações do ChatGPT e de dados do Brasil para separar o que a loja controla do que não controla, e mostrar como medir."
+card_resumo: "A partir de uma análise da CXL sobre a queda do Reddit nas citações do ChatGPT e de dados do Brasil, mostramos o que a loja controla, o que não controla e como medir."
 tags_artigo:
   - inteligência artificial
   - ChatGPT
@@ -33,12 +33,12 @@ sobre:
   - Comércio eletrônico
 imagem_og: ''
 resposta_curta: "Para aparecer no ChatGPT, a loja precisa ser a fonte mais clara sobre ela mesma. O primeiro passo é conferir, no arquivo robots.txt, se o robô que a OpenAI usa para ler sites (OAI-SearchBot) tem acesso à loja. O segundo é escrever na página preço, frete, prazo, troca e contato, iguais em todos os canais. A opinião dos clientes em outros sites se conquista com bom atendimento."
-deck: "O ChatGPT troca as fontes que cita sem avisar. Este estudo parte de uma análise da CXL sobre esse movimento, cruza com dados do Brasil e mostra o que a sua loja controla, o que a lei já pede e como medir o resultado."
+deck: "O ChatGPT pode trocar os sites que cita sem avisar. Este estudo parte de uma análise da CXL sobre isso, cruza com dados do Brasil e mostra o que a sua loja controla, o que a lei já exige e como medir o resultado."
 resumo:
-  - "As fontes que o ChatGPT cita mudam sem aviso: segundo a Promptwatch, a fatia do Reddit nas citações caiu de **3,8%** para **0,5%** em poucos dias de agosto de 2026, sem causa confirmada."
-  - "Por isso, depender de ser citado por outros sites é frágil. O que fica nas mãos da loja são os próprios fatos (preço, frete, prazo, troca e contato), e boa parte deles o **Decreto 7.962/2013** já obriga a mostrar."
+  - "Os sites que o ChatGPT cita mudam sem aviso: segundo a Promptwatch, a participação do Reddit nas citações caiu de **3,8%** para **0,5%** em poucos dias de agosto de 2026, sem causa confirmada."
+  - "Por isso, depender de ser citado em outros sites é arriscado. O que fica nas mãos da loja são os próprios fatos (preço, frete, prazo, troca e contato), e boa parte deles o **Decreto 7.962/2013** já obriga a mostrar."
   - "O tema pesa no Brasil: **57%** dos usuários de internet pesquisam produtos e serviços on-line e **32%** já usam IA generativa, número que chega a **69%** na classe A (TIC Domicílios 2025, Cetic.br)."
-  - "Para a IA ler a loja, o arquivo robots.txt do site precisa permitir a entrada do robô de leitura da OpenAI (**OAI-SearchBot**). Para medir, basta filtrar no GA4 as visitas que chegam marcadas com **chatgpt.com**."
+  - "Para o ChatGPT ler a loja, o arquivo robots.txt do site precisa permitir o robô de busca da OpenAI (**OAI-SearchBot**). Para medir, basta filtrar no GA4 as visitas que chegam marcadas com **chatgpt.com**."
   - "Quem chega pela IA já leu um resumo da loja. Na leitura da Ganica, a venda depende de a página confirmar o que a resposta prometeu."
 faq:
   - pergunta: "Bloquear o GPTBot tira a minha loja do ChatGPT?"
@@ -61,86 +61,82 @@ fontes_urls:
   - "Decreto nº 7.962, de 15 de março de 2013 (Presidência da República) | https://www.planalto.gov.br/CCivil_03/_Ato2011-2014/2013/Decreto/D7962.htm"
   - "Traffic-source dimensions, manual tagging, and auto-tagging (Ajuda do Google Analytics) | https://support.google.com/analytics/answer/11242870?hl=en"
 cta_titulo: "O que a IA encontra quando o cliente pergunta sobre a sua loja?"
-cta_texto: "Um diagnóstico de CRO confere se os fatos da sua loja estão claros e iguais em todo lugar, se a página de chegada confirma o que a IA prometeu e se a medição separa o que vem das respostas de IA."
+cta_texto: "Um diagnóstico de CRO confere se os fatos da sua loja estão claros e iguais em todos os canais, se a página em que o cliente chega confirma o que a IA disse e se a medição separa as visitas que vêm das respostas de IA."
 autor_texto: "Sou consultor de CRO focado em e-commerce, com trabalho direto em estrutura de analytics (GTM, GA4, Looker Studio) e auditoria comportamental. Com IA no meio do caminho, minha regra continua a mesma: primeiro o fato certo e a medição, depois a otimização."
 ---
 
-## O que a CXL observou sobre o Reddit no ChatGPT?
+## O que aconteceu com o Reddit nas citações do ChatGPT?
 
-Quem quer aparecer no ChatGPT com a sua loja precisa saber que a lista de fontes muda: a CXL analisou dados da Promptwatch em que um dos sites mais citados pelo ChatGPT perdeu cerca de 86% da sua fatia de citações em poucos dias, e usou o caso para discutir em que tipo de fonte uma marca deve apostar. A CXL é uma escola on-line de marketing e CRO (otimização da taxa de conversão, o trabalho de fazer mais visitas virarem venda). No [artigo de Tarek Reslan na CXL](https://cxl.com/blog/chatgpt-reddit-citations/), publicado em 27 de agosto de 2026 e atualizado em 9 de novembro, o ponto de partida é o Reddit, um grande fórum de discussão, quase todo em inglês, cuja fatia das citações caiu de forma brusca em agosto.
+Em agosto de 2026, a participação do Reddit nas citações do ChatGPT caiu de 3,8% para 0,5% em poucos dias, e o caso mostra a quem quer aparecer no ChatGPT que os sites citados mudam sem aviso. O Reddit é um grande fórum de discussão, quase todo em inglês. Os números são da Promptwatch, plataforma que acompanha quais sites as IAs citam, divulgados pela [Semrush em 26 de agosto de 2026](https://www.semrush.com/blog/reddits-citations-in-chatgpt-fall/): média de 3,8% entre 18 de julho e 7 de agosto e de 0,5% entre 14 e 17 de agosto, queda de 86%.
 
-Para o autor, a queda pode refletir uma mudança na forma como o ChatGPT escolhe fontes, e não um julgamento sobre o fórum; a causa não foi confirmada. O artigo separa dois papéis: o fórum serve para relato de uso, mas é fraco como autoridade sobre fatos. A recomendação central é que a marca seja a fonte dos fatos sobre ela mesma e não aposte numa única fonte de citação.
+Ninguém explicou a queda por completo. Segundo a Semrush, a Promptwatch notou em 8 de agosto uma mudança na forma como o ChatGPT divide a pergunta em buscas menores, mas não explicou a queda brusca do dia 14 e não descarta erro na própria coleta. A OpenAI, dona do ChatGPT, disse ao site Yahoo Tech, também segundo a Semrush, que não reserva espaço fixo para nenhum site nas respostas e que continua citando o Reddit.
 
-## Quanto mudou o Reddit nas citações do ChatGPT?
+O caso é o tema de um [artigo de Tarek Reslan na CXL](https://cxl.com/blog/chatgpt-reddit-citations/), publicado em 27 de agosto de 2026 e atualizado em 9 de novembro. A CXL é uma escola on-line de marketing e de CRO (otimização da taxa de conversão, o trabalho de fazer mais visitas virarem venda). O autor divide a informação sobre uma marca em dois tipos: o relato de quem usou o produto, que fóruns trazem bem, e os fatos sobre a marca, que devem vir do próprio site. A recomendação central da CXL é que a marca seja a principal fonte dos seus fatos e não dependa de um único site para ser citada.
 
-A mudança foi grande e rápida. Segundo dados da Promptwatch, plataforma que monitora citações em respostas de IA, divulgados pela [Semrush em 26 de agosto de 2026](https://www.semrush.com/blog/reddits-citations-in-chatgpt-fall/), o Reddit tinha 3,8% das citações da busca do ChatGPT entre 18 de julho e 7 de agosto de 2026. Entre 14 e 17 de agosto, a média caiu para 0,5%, uma queda de 86%.
-
-Segundo a Semrush, a Promptwatch registrou em 8 de agosto uma mudança na forma como o ChatGPT desdobra a pergunta em várias buscas menores, mas não explicou a queda do dia 14 nem descarta erro na própria coleta. Ao Yahoo Tech, citado pela Semrush, a OpenAI disse que não define um nível fixo de visibilidade por site e que continua citando o Reddit.
-
-> A lição para a loja não é sobre o Reddit: é que a lista de fontes que a IA consulta pode mudar de uma semana para a outra, sem aviso.
+> A lição para a loja: a lista de sites que a IA consulta pode mudar de uma semana para a outra, sem aviso.
 
 ## O que o artigo da CXL não responde para uma loja brasileira?
 
-O artigo da CXL fala com equipes de marketing em geral, com dados dos Estados Unidos, e deixa três perguntas de uma loja brasileira sem resposta. A primeira é de contexto: o Reddit é um fórum quase todo em inglês, e no Brasil a experiência de quem comprou também aparece em avaliações de marketplace, em sites de reclamação, como o Reclame AQUI, e nas redes sociais, fontes que o artigo não trata em detalhe.
+O artigo da CXL fala com equipes de marketing em geral, usa dados dos Estados Unidos e deixa três perguntas de uma loja brasileira sem resposta. A primeira é onde o cliente brasileiro conta a própria experiência: no Brasil, o relato de quem comprou aparece em avaliações de marketplace, em sites de reclamação, como o Reclame AQUI, e nas redes sociais. O artigo não trata dessas fontes em detalhe.
 
-A segunda lacuna é o fato de produto: preço final, frete, prazo, troca e pagamento mudam toda semana, e o artigo não trata do risco de a IA repetir um fato velho ou errado sobre a loja. A terceira é a medição: o artigo não mostra como separar o tráfego vindo das IAs no GA4 (Google Analytics 4, a ferramenta gratuita do Google que mede visitas e vendas).
+A segunda é o que acontece quando o fato muda: numa loja, preço, frete, prazo e regras de troca mudam com frequência, e a IA pode repetir uma informação antiga. A terceira é como medir: o artigo não mostra como separar as visitas que vêm das IAs no GA4 (Google Analytics 4, a ferramenta gratuita do Google que mede visitas e vendas de um site).
 
 ## Como o brasileiro pesquisa antes de comprar, e onde a IA entra?
 
-O brasileiro já pesquisa muito antes de comprar, e a IA generativa entrou nesse hábito de forma desigual entre as classes. Segundo o [indicador de busca de informação da TIC Domicílios 2025, do Cetic.br](https://cetic.br/en/tics/domicilios/2025/individuos/C6/), 57% dos usuários de internet no Brasil procuraram informações sobre produtos e serviços na internet nos três meses anteriores à entrevista. E, segundo a [PNAD Contínua TIC 2025, do IBGE](https://biblioteca.ibge.gov.br/visualizacao/livros/liv102290_informativo.pdf), 52,7% das pessoas de 10 anos ou mais que usaram a internet compraram ou encomendaram bens ou serviços pela rede no mesmo tipo de período, com entrevista no 4º trimestre de 2025, contra 47,9% em 2024. Foi a primeira vez na série que mais da metade dos usuários relatou fazer compras on-line.
+O brasileiro pesquisa na internet antes de comprar, e uma parte já usa IA nessa pesquisa. Segundo o [indicador de busca de informação da TIC Domicílios 2025, do Cetic.br](https://cetic.br/en/tics/domicilios/2025/individuos/C6/), 57% dos usuários de internet no Brasil procuraram informações sobre produtos e serviços na internet nos três meses anteriores à entrevista. Segundo a [PNAD Contínua TIC 2025, do IBGE](https://biblioteca.ibge.gov.br/visualizacao/livros/liv102290_informativo.pdf), 52,7% das pessoas de 10 anos ou mais que usaram a internet compraram ou encomendaram produtos ou serviços pela rede, também nos três meses anteriores à entrevista, feita no 4º trimestre de 2025. Em 2024, eram 47,9%.
 
-IA generativa é a inteligência artificial que cria texto, imagem ou resposta a partir de uma pergunta, como o ChatGPT e o Gemini. Nos [principais resultados da TIC Domicílios 2025](https://cetic.br/media/analises/tic_domicilios_2025_principais_resultados.pdf), 32% dos usuários de internet usaram ferramentas desse tipo, de 69% na classe A a 16% nas classes D e E.
+IA generativa é a inteligência artificial que escreve um texto ou uma resposta a partir de uma pergunta, como fazem o ChatGPT e o Gemini. Segundo os [principais resultados da TIC Domicílios 2025](https://cetic.br/media/analises/tic_domicilios_2025_principais_resultados.pdf), 32% dos usuários de internet usaram esse tipo de ferramenta. Na classe A, foram 69%; nas classes D e E, 16%.
 
 | Indicador (Brasil, 2025) | Resultado |
 |---|---|
 | Usuários de internet que procuraram informações sobre produtos e serviços | 57% (TIC Domicílios) |
-| Usuários de internet de 10 anos ou mais que compraram ou encomendaram bens ou serviços | 52,7% (PNAD TIC) |
+| Usuários de internet de 10 anos ou mais que compraram ou encomendaram produtos ou serviços | 52,7% (PNAD TIC) |
 | Usuários de internet que usaram IA generativa | 32% (TIC Domicílios) |
 | Usuários de internet da classe A que usaram IA generativa | 69% (TIC Domicílios) |
 | Usuários de internet das classes D e E que usaram IA generativa | 16% (TIC Domicílios) |
 
-*Fontes: Cetic.br/NIC.br, TIC Domicílios 2025; IBGE, PNAD Contínua TIC 2025. As pesquisas têm métodos e bases diferentes e não devem ser somadas.*
+*Fontes: Cetic.br/NIC.br, TIC Domicílios 2025; IBGE, PNAD Contínua TIC 2025. Métodos e bases diferentes: os números não devem ser somados.*
 
-Para a loja que vende ao público de maior renda, a hipótese da Ganica é que a pergunta feita a uma IA antes da compra já é comum o bastante para merecer acompanhamento, ainda que nenhum dado brasileiro meça quantas compras começam assim.
+Nenhuma pesquisa brasileira mede quantas compras começam com uma pergunta a uma IA. Mas, como o uso de IA é maior nas classes de maior renda, a hipótese da Ganica é que lojas que vendem para esse público já devem acompanhar o que a IA diz sobre elas.
 
 ## Como aparecer no ChatGPT com a sua loja?
 
-Para aparecer no ChatGPT, a loja precisa, primeiro, permitir que o robô de leitura da OpenAI entre no site e, depois, ser a melhor fonte dos próprios fatos. A [página de perguntas para sites da OpenAI](https://help.openai.com/en/articles/12627856-publishers-and-developers-faq) diz que qualquer site público pode aparecer na busca do ChatGPT e que, para entrar nos resumos e trechos das respostas, o site não pode bloquear o OAI-SearchBot, o robô que lê as páginas para a busca. O GPTBot é outro robô, ligado ao treinamento dos modelos, e pode ser bloqueado à parte. A mesma página não explica como o ChatGPT escolhe quais fontes citar.
+Para aparecer no ChatGPT, a loja precisa cumprir duas condições: o ChatGPT precisa conseguir ler o site, e o site precisa ser a fonte mais clara dos fatos sobre a loja. Sobre a primeira condição, a [página de perguntas para sites da OpenAI](https://help.openai.com/en/articles/12627856-publishers-and-developers-faq) diz que qualquer site público pode aparecer na busca do ChatGPT. Para que as páginas sejam resumidas e citadas nas respostas, o site não pode bloquear o OAI-SearchBot, que é o robô da OpenAI que lê as páginas para a busca. O GPTBot, outro robô da OpenAI, serve ao treinamento dos modelos e pode ser bloqueado à parte. A página não explica como o ChatGPT escolhe quais sites citar.
 
-A CXL separa o que alguém pergunta à IA sobre uma marca em dois tipos de informação, e a divisão serve bem a uma loja. O primeiro é o fato: preço, frete, prazo, troca, quem é a empresa. Esse a loja controla, e a hipótese da Ganica é que a IA tem mais chance de repetir certo quando a página diz o fato com clareza, em texto, e ele aparece igual em todo lugar. O segundo é a experiência: se a entrega atrasou, se a troca foi fácil. Essa vem de quem comprou e aparece em outros sites; a loja não controla, só conquista.
+A segunda condição usa a divisão da CXL entre fato e experiência. Fato é o que a loja informa, como preço, frete, prazo, regras de troca e quem é a empresa, e a loja controla essa informação. A hipótese da Ganica é que a IA tem mais chance de repetir o fato certo quando ele está escrito em texto na página e é igual em todos os lugares onde a loja aparece. Experiência é o que o cliente conta depois de comprar, como um atraso na entrega ou uma troca fácil. Ela aparece em outros sites, e a loja só influencia esses relatos com bom atendimento.
 
-Essa separação muda onde investir: esforço para "ser citado" em sites de terceiros depende de uma lista de fontes que muda sem aviso, e esforço nos próprios fatos fica na loja e serve a qualquer IA e ao cliente que chega pelo Google. O estudo sobre [como aparecer no Modo IA do Google](/aparecer-modo-ia-google-ecommerce.html) mostra o mesmo princípio aplicado ao Google e ao cadastro de produtos do Google (Merchant Center).
+Essa divisão mostra onde investir. Tentar ser citado em sites de terceiros é arriscado, porque a IA pode deixar de consultá-los sem aviso, como no caso do Reddit. Deixar os próprios fatos claros é um trabalho que fica na loja e serve ao ChatGPT, às outras IAs e ao cliente que chega pelo Google. O estudo sobre [como aparecer no Modo IA do Google](/aparecer-modo-ia-google-ecommerce.html) mostra o mesmo princípio aplicado ao Google e ao Merchant Center, o cadastro de produtos do Google.
 
 ## O que as regras do comércio eletrônico já exigem que a loja deixe claro?
 
-As regras brasileiras do comércio eletrônico já exigem da loja virtual boa parte dos fatos que uma IA precisa para responder certo sobre ela. O [Decreto nº 7.962/2013](https://www.planalto.gov.br/CCivil_03/_Ato2011-2014/2013/Decreto/D7962.htm), que regulamenta o Código de Defesa do Consumidor no comércio eletrônico, obriga o site a mostrar em local de destaque o nome empresarial e o CNPJ (ou CPF), o endereço físico e eletrônico, as características essenciais do produto, as despesas extras no preço, como a entrega, e as condições completas da oferta, incluindo formas de pagamento, disponibilidade e prazo de entrega.
+As regras brasileiras do comércio eletrônico já obrigam a loja a mostrar boa parte dos fatos que a IA usa para responder sobre ela. O [Decreto nº 7.962/2013](https://www.planalto.gov.br/CCivil_03/_Ato2011-2014/2013/Decreto/D7962.htm), que regulamenta o Código de Defesa do Consumidor nas vendas pela internet, exige que o site mostre em local de destaque: o nome empresarial e o CNPJ (ou CPF); o endereço físico e eletrônico; as características essenciais do produto; os custos extras somados ao preço, como a entrega; e as condições completas da oferta, incluindo formas de pagamento, disponibilidade e prazo de entrega.
 
-O mesmo decreto exige atendimento eletrônico que resolva dúvidas, reclamações e cancelamentos, com resposta em até cinco dias. A loja que cumpre o decreto com capricho já tem a matéria-prima para ser a fonte dos próprios fatos, e a que responde bem as reclamações constrói a experiência que outros sites vão contar. Veja também o estudo sobre o [rodapé do e-commerce](/rodape-ecommerce-confianca-saude.html).
+O decreto também exige atendimento pela internet que resolva dúvidas, reclamações e cancelamentos, com resposta ao consumidor em até cinco dias. Ou seja, a loja que cumpre o decreto com cuidado já tem o material para ser a fonte dos próprios fatos. O cliente desconfiado procura esses dados no [rodapé do e-commerce](/rodape-ecommerce-confianca-saude.html).
 
 ## O que a Ganica conclui sobre aparecer no ChatGPT?
 
-A conclusão da Ganica é que, no Brasil, ser a fonte dos próprios fatos não é tática de IA: boa parte disso o Decreto 7.962/2013 já exige, e a conversão depende de a página de chegada confirmar o que a IA resumiu. O trabalho para aparecer no ChatGPT é o mesmo que faz o cliente confiar na loja.
+A Ganica conclui que, no Brasil, ser a fonte dos próprios fatos não é uma técnica especial para IA: grande parte desse trabalho já é exigida pelo Decreto 7.962/2013. O que muda com a IA é que o cliente lê um resumo desses fatos na resposta do ChatGPT antes de entrar no site.
 
-Há também um efeito direto na conversão: quem chega de uma resposta de IA já leu um resumo sobre a loja. A hipótese da Ganica é que a página de chegada que confirma o que a resposta disse reforça a confiança, e a que mostra outro preço ou prazo cria desconfiança logo de cara. Parece o mesmo mecanismo de quebra de confiança de quando o [nome no Pix e na fatura](/nome-no-pix-e-na-fatura-ecommerce.html) não bate com a marca.
+Por isso, a página de chegada precisa confirmar o que a resposta disse. A hipótese da Ganica é que, quando preço, frete e prazo na página batem com a resposta, a confiança aumenta; quando são diferentes, o cliente desconfia logo na chegada. É um problema parecido com o de quando o [nome no Pix e na fatura](/nome-no-pix-e-na-fatura-ecommerce.html) não bate com o nome da loja.
 
-Em diagnósticos, encontramos com frequência o padrão da marca nova em canal novo: quem abre venda direta ao consumidor com um nome ainda desconhecido tem de construir no próprio site a confiança que a marca não tem. Na busca com IA, essa marca tem pouca experiência contada por terceiros, e a hipótese da Ganica é que a página da loja acaba pesando mais no que a IA encontra.
+Esse cuidado pesa mais para marcas novas. Em diagnósticos, encontramos com frequência o padrão da marca nova em canal novo: quem começa a vender direto ao consumidor com um nome desconhecido precisa construir no próprio site a confiança que o nome ainda não tem. Como há poucos relatos sobre essa marca em outros sites, a hipótese da Ganica é que o site da loja vira a principal fonte que a IA encontra.
 
 ## O que fazer na prática para aparecer no ChatGPT, e como medir?
 
-O caminho que a Ganica recomenda tem sete passos, do acesso do robô à medição no GA4:
+A Ganica recomenda sete passos: o primeiro garante que a IA consiga ler a loja, os cinco seguintes cuidam dos fatos e dos relatos, e o último mede o resultado.
 
-1. **Confira o robots.txt.** É o arquivo que diz quais robôs podem ler o site. Ele precisa permitir o OAI-SearchBot. Se a loja não quiser o conteúdo usado para treinar a IA, bloqueie só o GPTBot, que é outro robô.
-2. **Liste os fatos da loja.** Preço final, frete e prazo, troca e arrependimento, pagamento, CNPJ, endereço e atendimento, cada um em texto na página, não só em banner.
-3. **Iguale os fatos em todo lugar.** Página, rodapé, marketplace, redes sociais e atendimento precisam dizer a mesma coisa. Na leitura da Ganica, fato que muda de um lugar para outro abre espaço para a IA repetir a versão errada.
-4. **Monte um conjunto fixo de perguntas.** Escreva de 10 a 20 perguntas que um cliente faria, como "a loja tal é confiável?" ou "quanto tempo a loja tal leva para entregar?". Repita todo mês no ChatGPT, no Gemini e no Perplexity, exemplos citados pela CXL, e anote se a loja aparece, quais fontes são citadas e se os fatos estão certos.
-5. **Corrija na origem.** Quando a IA repetir um fato errado, abra as fontes citadas na resposta e corrija ali: página, marketplace ou perfil.
-6. **Conquiste a experiência, sem fabricar.** Peça avaliação a quem comprou e responda reclamações com rapidez, também fora do site; no seu atendimento, o decreto exige resposta em até cinco dias. Nunca crie avaliação falsa: além de enganar o cliente, ela alimenta o problema relatado no artigo da CXL: a publicidade disfarçada e o conteúdo gerado por IA fazem as pessoas desconfiarem das próprias fontes de opinião.
-7. **Meça no GA4.** Segundo a OpenAI, os links da busca do ChatGPT levam o parâmetro utm_source=chatgpt.com (etiqueta no link que diz de onde veio a visita). Segundo a [Ajuda do Google Analytics](https://support.google.com/analytics/answer/11242870?hl=en), esse parâmetro preenche a dimensão Origem manual da sessão, e um parâmetro de campanha ausente, como o meio, aparece como "(not set)", ou seja, sem valor. Por isso, filtre pela origem chatgpt.com, e não pelo canal, e compare a conversão dessas visitas com a da busca orgânica.
+1. **Confira o robots.txt.** O robots.txt é o arquivo do site que diz quais robôs podem ler as páginas. Confira se ele permite o OAI-SearchBot. Se a loja não quiser que o conteúdo seja usado para treinar a IA, bloqueie apenas o GPTBot.
+2. **Liste os fatos da loja.** Anote preço final, frete e prazo, regras de troca e de arrependimento, formas de pagamento, CNPJ, endereço e canais de atendimento, e confira se cada um está escrito em texto na página, não só dentro de uma imagem.
+3. **Deixe os fatos iguais em todos os lugares.** Página de produto, rodapé, marketplace, redes sociais e atendimento precisam informar o mesmo preço, prazo e regras. Na leitura da Ganica, quando a informação muda de um lugar para outro, aumenta a chance de a IA repetir a versão errada.
+4. **Monte uma lista fixa de perguntas.** Escreva de 10 a 20 perguntas de cliente, como "a loja tal é confiável?" ou "quanto tempo a loja tal leva para entregar?". Faça essas mesmas perguntas uma vez por mês no ChatGPT, no Gemini e no Perplexity, as IAs que a CXL dá como exemplo. Anote se a loja aparece, quais sites são citados e se as informações estão certas.
+5. **Corrija o erro onde ele nasceu.** Quando a resposta trouxer informação errada, abra os sites citados. Se o erro está num canal da loja, como o site ou o anúncio no marketplace, corrija ali; se está num site de terceiro, peça a correção a quem publicou.
+6. **Conquiste bons relatos, sem inventar.** Peça avaliação a quem comprou e responda as reclamações com rapidez, inclusive em sites de reclamação. No atendimento da própria loja, o decreto exige resposta em até cinco dias. Nunca publique avaliação falsa: ela engana o cliente e piora o problema descrito pela CXL, em que anúncios disfarçados e textos feitos por IA fazem as pessoas desconfiar das opiniões que leem.
+7. **Meça no GA4.** Segundo a OpenAI, os links da busca do ChatGPT levam o parâmetro utm_source=chatgpt.com, uma etiqueta no endereço que informa de onde veio a visita. Segundo a [Ajuda do Google Analytics](https://support.google.com/analytics/answer/11242870?hl=en), essa etiqueta aparece no GA4 na dimensão Origem manual da sessão. As outras etiquetas de campanha, como o meio, não vêm no link e aparecem como "(not set)", ou seja, sem valor. Por isso, filtre pela origem chatgpt.com, e não pelo canal, e compare a conversão dessas visitas com a das visitas da busca orgânica do Google.
 
-Com poucas visitas vindas do ChatGPT, os números oscilam muito de um mês para o outro, e parte de quem lê a resposta pode entrar depois pelo Google ou digitando o endereço. Por isso o teste mensal de perguntas fixas é parte da medição, não um extra. Se a loja quer saber se o resto do funil está pronto para receber esse visitante, um [diagnóstico de CRO](/#diagnostico) começa exatamente por aí.
+O GA4 não mostra tudo. Com poucas visitas do ChatGPT, os números variam muito de um mês para o outro, e quem lê a resposta e depois entra pelo Google ou digitando o endereço chega sem a etiqueta chatgpt.com. Por isso, a lista mensal de perguntas do passo 4 também faz parte da medição. Para saber se o resto do caminho até a compra está pronto para esse visitante, um [diagnóstico de CRO](/#diagnostico) começa por essa análise.
 
 ## O que ainda não sabemos sobre aparecer no ChatGPT?
 
-Ainda não sabemos como o ChatGPT escolhe as fontes que cita. A OpenAI não explica esse critério, e a própria Promptwatch, segundo a Semrush, trata o tamanho da queda do Reddit como provisório e não descarta erro na coleta. Os números de citação vêm de ferramentas privadas.
+Ainda não sabemos como o ChatGPT escolhe os sites que cita, porque a OpenAI não explica esse critério. Os números de citação vêm de ferramentas privadas, e a Promptwatch, segundo a Semrush, considera provisório o tamanho da queda do Reddit e não descarta erro na coleta.
 
-Também não há dado público, até dezembro de 2026, que mostre quais sites o ChatGPT cita quando o brasileiro pergunta sobre lojas e produtos em português, nem quantas compras no Brasil começam numa conversa com uma IA. As pesquisas do Cetic.br e do IBGE medem o uso de IA e a compra on-line, mas não a ligação entre os dois. Por fim, o caminho em sete passos é recomendação da Ganica, não resultado medido em lojas.
+Até dezembro de 2026, também não há dado público sobre quais sites o ChatGPT cita quando alguém pergunta, em português, sobre lojas no Brasil, nem sobre quantas compras começam numa conversa com uma IA: as pesquisas do Cetic.br e do IBGE medem o uso de IA e a compra pela internet, mas não a ligação entre os dois. Por fim, os sete passos são uma recomendação da Ganica, não um resultado medido em lojas.
