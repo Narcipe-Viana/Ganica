@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+
+<!-- ==========================================================
+     GOOGLE TAG MANAGER / GA4 — DATA LAYER
+     O dataLayer precisa existir antes do snippet do GTM.
+     ========================================================== -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  dataLayer.push({
+    event: 'page_data',
+    page_type: 'article',
+    content_group: 'estudo',
+    page_language: 'pt-BR',
+    business_unit: 'ganica_cro'
+  });
+</script>
+<!-- TODO: Colar aqui o snippet padrão do Google Tag Manager -->
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Looker Studio: campos calculados com GA4 para CRO</title>
+
+<meta name="description" content="Campos calculados no Looker Studio com GA4: como agrupar estados em regiões, sessões em faixas de horário e calcular a taxa de conversão sem errar a conta.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="Narcipe Viana">
+<link rel="canonical" href="https://ganica.com.br/looker-studio-campos-calculados-cro.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ganica">
+<meta property="og:title" content="Campos calculados no Looker Studio: região e faixa de horário com dados do GA4">
+<meta property="og:description" content="Campos calculados no Looker Studio com GA4: como agrupar estados em regiões, sessões em faixas de horário e calcular a taxa de conversão sem errar a conta.">
+<meta property="og:url" content="https://ganica.com.br/looker-studio-campos-calculados-cro.html">
+<meta property="og:locale" content="pt_BR">
+<meta property="article:published_time" content="2026-12-01T07:20:00-03:00">
+<meta property="article:modified_time" content="2026-12-01T07:20:00-03:00">
+<meta property="article:author" content="Narcipe Viana">
+<meta property="article:section" content="E-commerce">
+<meta property="article:tag" content="Looker Studio">
+<meta property="article:tag" content="Data Studio">
+<meta property="article:tag" content="GA4">
+<meta property="article:tag" content="campos calculados">
+<meta property="article:tag" content="dashboard de CRO">
+<meta property="og:image" content="https://ganica.com.br/assets/og/looker-studio-campos-calculados-cro.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Looker Studio para CRO: campos calculados que mostram o que o relatório do GA4 esconde">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Looker Studio: campos calculados com GA4 para CRO">
+<meta name="twitter:description" content="Estado por estado e hora por hora, o relatório do GA4 vira uma lista que ninguém lê. Com dois campos calculados no Looker Studio, a loja passa a ver região e faixa de horário, conferido na documentação oficial em dezembro de 2026.">
+<meta name="twitter:image" content="https://ganica.com.br/assets/og/looker-studio-campos-calculados-cro.png">
+<meta name="theme-color" content="#F5F9F9">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/atom+xml" title="Estudos da Ganica" href="/feed.xml">
+<link rel="preload" href="/assets/fonts/lexend-deca-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add('js');</script>
+
+
+<!-- SCHEMA.ORG: mesmas entidades (@id) do site. FAQPage não é usada de propósito:
+     deixou de gerar rich results em 2026; as perguntas ficam só em HTML. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://ganica.com.br/#organization",
+      "name": "Ganica",
+      "url": "https://ganica.com.br/",
+      "description": "Consultoria independente de CRO (otimização de conversão) para e-commerce, com projetos de escopo e prazo fechados.",
+      "email": "contato@ganica.com.br",
+      "logo": { "@type": "ImageObject", "url": "https://ganica.com.br/logo-ganica.png", "width": 512, "height": 512 },
+      "areaServed": { "@type": "Country", "name": "Brasil" },
+      "knowsAbout": ["CRO", "Otimização de Conversão", "E-commerce", "Google Analytics 4", "Google Tag Manager", "UX", "Análise comportamental"],
+      "founder": { "@id": "https://ganica.com.br/#narcipe-viana" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ganica.com.br/#narcipe-viana",
+      "name": "Narcipe Viana",
+      "jobTitle": "Consultor de CRO",
+      "url": "https://ganica.com.br/#sobre",
+      "image": "https://ganica.com.br/assets/img/narcipe-viana.jpg",
+      "worksFor": { "@id": "https://ganica.com.br/#organization" },
+      "knowsAbout": ["CRO", "Otimização de Conversão", "E-commerce"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ganica.com.br/#website",
+      "url": "https://ganica.com.br/",
+      "name": "Ganica",
+      "inLanguage": "pt-BR",
+      "publisher": { "@id": "https://ganica.com.br/#organization" }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://ganica.com.br/looker-studio-campos-calculados-cro.html#article",
+      "headline": "Looker Studio para CRO: campos calculados que mostram o que o relatório do GA4 esconde",
+      "description": "Campos calculados no Looker Studio com GA4: como agrupar estados em regiões, sessões em faixas de horário e calcular a taxa de conversão sem errar a conta.",
+      "datePublished": "2026-12-01T07:20:00-03:00",
+      "dateModified": "2026-12-01T07:20:00-03:00",
+      "abstract": "Campos calculados no Looker Studio são fórmulas que criam um campo novo a partir dos dados do GA4. Para CRO, os mais úteis agrupam estados em regiões e as 24 horas em faixas de horário, com a função CASE, e calculam a taxa de conversão dividindo uma métrica pela outra, sem somar métricas que o GA4 já entrega somadas.",
+      "image": [{ "@type": "ImageObject", "url": "https://ganica.com.br/assets/og/looker-studio-campos-calculados-cro.png", "width": 1200, "height": 630 }],
+      "wordCount": 2481,
+      "timeRequired": "PT12M",
+      "isAccessibleForFree": true,
+      "citation": ["https://cloud.google.com/blog/products/data-analytics/looker-studio-is-data-studio", "https://docs.cloud.google.com/data-studio/about-calculated-fields", "https://docs.cloud.google.com/data-studio/add-edit-and-troubleshoot-calculated-fields", "https://docs.cloud.google.com/data-studio/edit-fields-in-your-reports", "https://docs.cloud.google.com/data-studio/case-searched", "https://docs.cloud.google.com/data-studio/cast", "https://docs.cloud.google.com/data-studio/create-a-custom-bin", "https://docs.cloud.google.com/data-studio/create-a-custom-group", "https://docs.cloud.google.com/data-studio/connect-to-google-analytics", "https://docs.cloud.google.com/data-studio/troubleshooting-guide", "https://developers.google.com/analytics/devguides/reporting/data/v1/api-schema", "https://developers.google.com/analytics/devguides/reporting/data/v1/quotas", "https://developers.google.com/analytics/blog/2023/data-api-quota-management", "https://support.google.com/analytics/answer/9383630"],
+      "inLanguage": "pt-BR",
+      "author": { "@id": "https://ganica.com.br/#narcipe-viana" },
+      "publisher": { "@id": "https://ganica.com.br/#organization" },
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://ganica.com.br/looker-studio-campos-calculados-cro.html" },
+      "articleSection": "E-commerce",
+      "keywords": ["campos calculados Looker Studio","Looker Studio GA4","CASE WHEN Looker Studio","taxa de conversão Looker Studio","dashboard de CRO"],
+      "about": [{ "@type": "Thing", "name": "Visualização de dados" }, { "@type": "Thing", "name": "Google Analytics 4" }, { "@type": "Thing", "name": "Otimização de conversão (CRO)" }],
+      "isPartOf": { "@id": "https://ganica.com.br/#website" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://ganica.com.br/looker-studio-campos-calculados-cro.html#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://ganica.com.br/" },
+        { "@type": "ListItem", "position": 2, "name": "Estudos", "item": "https://ganica.com.br/estudos/" },
+        { "@type": "ListItem", "position": 3, "name": "Campos calculados no Looker Studio" }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+/* Base compartilhada por todas as páginas: marca, tipografia, botões, cabeçalho e rodapé.
+   Cores derivadas da logo. Mobile primeiro. */
+@font-face{
+  font-family:'Lexend Deca';
+  font-style:normal;
+  font-weight:100 900;
+  font-display:swap;
+  src:url('/assets/fonts/lexend-deca-latin-wght-normal.woff2') format('woff2-variations'),
+      url('/assets/fonts/lexend-deca-latin-wght-normal.woff2') format('woff2');
+}
+/* Fallback com métricas próximas: reduz o salto de layout (CLS) quando a fonte carrega */
+@font-face{
+  font-family:'Lexend Fallback';
+  src:local('Arial');
+  size-adjust:112%;
+  ascent-override:89%;
+  descent-override:22%;
+  line-gap-override:0%;
+}
+
+:root{
+  --ink:#0B3842;
+  --ink-hover:#0F4A57;
+  --paper:#F5F9F9;
+  --panel:#E6F1F3;
+  --white:#FFFFFF;
+  --amber:#FAB32B;
+  --amber-hover:#F0A312;
+  --teal:#107088;
+  --teal-bright:#1A8BA3;
+  --body:#2C4A53;
+  --muted:#466069;
+  --line:#C9DEE2;
+  --line-soft:#DCE9EC;
+  --line-strong:#6F8A92;
+  --font:'Lexend Deca','Lexend Fallback',Arial,sans-serif;
+  --max:1440px;
+  --gutter:clamp(20px,5vw,72px);
+  --sombra-card:0 1px 2px rgba(11,56,66,.05),0 14px 32px -22px rgba(11,56,66,.22);
+  --sombra-folha:0 1px 2px rgba(11,56,66,.05),0 28px 64px -28px rgba(11,56,66,.24);
+}
+
+*,*::before,*::after{ box-sizing:border-box; margin:0; padding:0; }
+html{ scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+body{
+  font-family:var(--font);
+  color:var(--ink);
+  background:var(--paper);
+  font-size:16px;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{ font-weight:400; }
+a{ color:inherit; }
+img,svg{ display:block; max-width:100%; }
+ul,ol{ list-style:none; }
+button,input,select,textarea{ font:inherit; color:inherit; }
+[hidden]{ display:none !important; }
+.nw{ white-space:nowrap; }
+.wrap{ max-width:var(--max); margin:0 auto; padding-inline:var(--gutter); }
+
+a:focus-visible,button:focus-visible,summary:focus-visible{
+  outline:2px solid var(--teal-bright);
+  outline-offset:3px;
+}
+.pular{
+  position:absolute; left:12px; top:-60px; z-index:100;
+  padding:10px 16px; background:var(--ink); color:var(--white); border-radius:10px;
+}
+.pular:focus{ top:12px; }
+
+@media (prefers-reduced-motion:reduce){
+  *{ animation:none !important; transition:none !important; scroll-behavior:auto !important; }
+}
+
+/* ---------- Títulos de seção ---------- */
+.rotulo{
+  font-size:.75rem; letter-spacing:.08em; text-transform:uppercase; color:var(--muted);
+}
+
+/* ---------- Botões ---------- */
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:12px;
+  min-height:58px; padding:0 22px;
+  border:1px solid transparent; border-radius:12px;
+  font-weight:600; font-size:1rem; line-height:1.2; text-decoration:none; text-align:center;
+  cursor:pointer;
+  transition:background .15s ease,border-color .15s ease;
+}
+.btn-ambar{ background:var(--amber); color:var(--ink); }
+.btn-ambar:hover{ background:var(--amber-hover); }
+.btn-leve{ background:var(--white); color:var(--ink); font-weight:500; }
+.btn-leve:hover{ background:var(--line-soft); }
+.btn-contorno{ background:transparent; border-color:var(--ink); color:var(--ink); border-radius:10px; font-weight:500; }
+.btn-contorno:hover{ background:var(--panel); }
+.btn-bloco{ display:flex; width:100%; }
+
+/* ---------- Cabeçalho ---------- */
+.site-header{
+  position:sticky; top:0; z-index:50;
+  background:rgba(245,249,249,.96);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex; align-items:center; justify-content:space-between; gap:24px;
+  max-width:var(--max); margin:0 auto; padding-inline:var(--gutter);
+  min-height:64px;
+}
+.marca{ display:flex; align-items:center; min-height:44px; flex-shrink:0; position:relative; z-index:60; }
+.marca img{ height:32px; width:auto; }
+.nav-links{ display:none; }
+.nav-cta{ display:none; }
+.menu-toggle{
+  position:relative; z-index:60;
+  width:44px; height:44px; margin-right:-10px;
+  display:inline-flex; align-items:center; justify-content:center;
+  background:none; border:0; cursor:pointer; flex-shrink:0;
+}
+.menu-icon,.menu-icon::before,.menu-icon::after{
+  display:block; width:22px; height:1.5px; background:var(--ink);
+  transition:transform .2s ease,background .15s ease;
+}
+.menu-icon{ position:relative; }
+.menu-icon::before,.menu-icon::after{ content:""; position:absolute; left:0; }
+.menu-icon::before{ top:-7px; }
+.menu-icon::after{ top:7px; }
+.menu-toggle.open .menu-icon{ background:transparent; }
+.menu-toggle.open .menu-icon::before{ top:0; transform:rotate(45deg); }
+.menu-toggle.open .menu-icon::after{ top:0; transform:rotate(-45deg); }
+
+.mobile-menu{
+  position:fixed; inset:0; z-index:40;
+  display:flex; flex-direction:column; justify-content:center; gap:40px;
+  padding:88px 24px 48px;
+  background:var(--paper);
+  opacity:0; visibility:hidden; transform:translateY(-10px);
+  transition:opacity .25s ease,transform .25s ease,visibility 0s linear .25s;
+}
+.mobile-menu.open{
+  opacity:1; visibility:visible; transform:none;
+  transition:opacity .25s ease,transform .25s ease,visibility 0s;
+}
+.mobile-menu-links{ display:flex; flex-direction:column; }
+.mobile-menu-links a{
+  display:flex; align-items:center; min-height:56px;
+  font-size:1.6rem; text-decoration:none; border-bottom:1px solid var(--line-soft);
+}
+body.menu-open{ overflow:hidden; }
+
+@media (min-width:900px){
+  .nav{ min-height:80px; }
+  .marca img{ height:36px; }
+  .nav-links{ display:flex; gap:32px; font-size:1rem; }
+  .nav-links a{ display:flex; align-items:center; min-height:44px; text-decoration:none; color:var(--body); }
+  .nav-links a:hover{ color:var(--ink); }
+  .nav-cta{ display:inline-flex; min-height:46px; padding:0 18px; }
+  .menu-toggle,.mobile-menu{ display:none; }
+}
+
+/* ---------- Trama da logo (detalhe de fundo, nunca atrás de texto em peso visual) ---------- */
+.com-trama{ position:relative; overflow:hidden; }
+.com-trama::before{
+  content:""; position:absolute; inset:0; pointer-events:none;
+  background:url('/assets/img/trama.svg') center/1200px 900px;
+  opacity:.2;
+  -webkit-mask-image:linear-gradient(to bottom left,#000,transparent 58%);
+  mask-image:linear-gradient(to bottom left,#000,transparent 58%);
+}
+.com-trama > *{ position:relative; }
+@media (min-width:900px){
+  .com-trama::before{
+    left:34%; opacity:.26;
+    -webkit-mask-image:linear-gradient(to right,transparent,#000 62%);
+    mask-image:linear-gradient(to right,transparent,#000 62%);
+  }
+}
+
+/* ---------- Etiqueta "Novo" ---------- */
+.tag-novo{
+  display:inline-flex; align-items:center;
+  padding:4px 10px; border-radius:999px;
+  background:var(--amber); color:var(--ink);
+  font-size:.8125rem; font-weight:600; line-height:1.4;
+}
+
+/* ---------- Sobre (card usado nos estudos) ---------- */
+.foto-autor{ display:block; width:100%; height:auto; }
+
+/* ---------- Rodapé ---------- */
+.site-footer{ border-top:1px solid var(--line); }
+.site-footer .wrap{ padding-block:36px; display:flex; flex-direction:column; gap:20px; }
+.site-footer img{ height:32px; width:auto; align-self:flex-start; }
+.footer-links{ display:flex; flex-wrap:wrap; gap:0 24px; font-size:.9375rem; }
+.footer-links a{ display:inline-flex; align-items:center; min-height:44px; color:var(--body); text-decoration:none; }
+.footer-links a:hover{ color:var(--ink); text-decoration:underline; text-underline-offset:4px; }
+.site-footer p{ font-size:.875rem; color:var(--muted); }
+@media (min-width:900px){
+  .site-footer .wrap{ flex-direction:row; flex-wrap:wrap; align-items:center; justify-content:space-between; }
+  .site-footer img{ align-self:center; }
+  .site-footer p{ flex-basis:100%; }
+}
+
+/* Escala do desktop: conteúdo mais contido em telas grandes (o mobile não é afetado) */
+@media (min-width:900px){
+  :root{ --max:1240px; --gutter:clamp(32px,4vw,56px); }
+  .nav{ min-height:72px; }
+  .marca img{ height:32px; }
+  .nav-links{ gap:28px; font-size:.9375rem; }
+  .nav-cta{ min-height:42px; padding:0 16px; font-size:.9375rem; }
+  .btn{ min-height:52px; font-size:.9375rem; }
+}
+
+/* ---------- Article hero ---------- */
+  .article-hero{ background:var(--paper); color:var(--ink); padding:48px 0 56px; border-bottom:1px solid var(--line); }
+  .article-hero h1{ font-weight:500; letter-spacing:-.015em; line-height:1.15; }
+  .biblioteca-selo{ display:flex; align-items:center; gap:8px; margin-bottom:14px; font-size:.9375rem; font-weight:500; color:var(--teal); }
+  @media (max-width:640px){
+    .article-hero{ padding-top:32px; padding-bottom:40px; }
+  }
+  .article-hero .tag-novo{ margin-bottom:18px; }
+  .breadcrumb{
+    font-size:0.85rem;
+    color:var(--muted);
+    margin-bottom:26px;
+  }
+  .breadcrumb a{ color:var(--muted); }
+  .breadcrumb a:hover{ color:var(--ink); }
+  .breadcrumb .sep{ margin:0 8px; opacity:0.5; }
+  .article-hero h1{
+    font-size:clamp(1.9rem, 4vw, 2.7rem);
+    max-width:30ch;
+  }
+  @media (min-width:900px){
+    .article-hero h1{ max-width:26ch; }
+  }
+  .article-deck{
+    margin-top:20px;
+    font-size:1.08rem;
+    color:var(--body);
+    max-width:62ch;
+    line-height:1.7;
+  }
+  .article-meta{
+    margin-top:28px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px 20px;
+    align-items:center;
+    font-size:0.88rem;
+    color:var(--muted);
+    padding-top:20px;
+    border-top:1px solid var(--line);
+  }
+  .article-meta strong{ color:var(--ink); font-weight:600; }
+  .article-meta .dot{ opacity:0.5; }
+  @media (max-width:640px){ .article-meta{ flex-direction:column; align-items:flex-start; } .article-meta .dot{ display:none; } }
+
+  /* ---------- Article body / prose ---------- */
+  .article-body{ padding-block:56px; }
+  .autor{ }
+  .prose{ max-width:760px; margin:0 auto; padding:0 20px; }
+  .prose h2{
+    font-weight:500; line-height:1.2; letter-spacing:-.01em;
+    font-size:clamp(1.4rem,2.6vw,1.75rem);
+    margin-top:52px;
+    margin-bottom:18px;
+  }
+  .prose > .prose-lead h2:first-of-type,
+  .prose h2:first-child{ margin-top:0; }
+  .prose p{
+    color:var(--body);
+    font-size:1.03rem;
+    margin-bottom:20px;
+    line-height:1.75;
+  }
+  .prose strong{ color:var(--ink); }
+  .prose a{ color:var(--teal); text-decoration:underline; text-underline-offset:3px; }
+  .prose a:hover{ color:var(--ink); }
+
+  /* Resumo rápido */
+  .resumo-box{
+    background:var(--panel);
+    color:var(--ink);
+    border-radius:16px;
+    padding:32px 30px;
+    margin-bottom:48px;
+  }
+  .resumo-box .kicker{
+    font-size:0.8rem;
+    color:var(--teal);
+    font-weight:600;
+    letter-spacing:0.03em;
+    text-transform:uppercase;
+  }
+  .resumo-list{
+    list-style:none;
+    margin-top:18px;
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+  }
+  .resumo-list li{
+    padding-top:14px;
+    border-top:1px solid var(--line);
+    font-size:0.98rem;
+    color:var(--body);
+    line-height:1.65;
+  }
+  .resumo-list li:first-child{ border-top:none; padding-top:0; }
+  .prose .resumo-list strong{ color:var(--ink); }
+  @media (max-width:640px){
+    .resumo-box{ padding:26px 22px; }
+  }
+
+  /* Pull quote */
+  .pull-quote{
+    font-family:var(--font);
+    font-weight:400;
+    font-size:clamp(1.15rem,2vw,1.35rem);
+    line-height:1.5;
+    color:var(--ink);
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+    padding:28px 0;
+    margin:8px 0 36px;
+  }
+
+  /* Data table */
+  .data-table-wrap{
+    overflow-x:auto;
+    margin:8px 0 32px;
+    border:1px solid var(--line);
+    border-radius:12px;
+  }
+  .data-table{ width:100%; border-collapse:collapse; font-size:0.92rem; min-width:520px; }
+  .data-table thead th{
+    background:var(--ink);
+    color:var(--white);
+    font-family:var(--font);
+    font-weight:600;
+    text-align:left;
+    padding:14px 16px;
+    font-size:0.85rem;
+    letter-spacing:0.01em;
+  }
+  .data-table tbody td{
+    padding:13px 16px;
+    border-top:1px solid var(--line);
+    color:var(--body);
+  }
+  .data-table tbody tr:nth-child(even){ background:var(--paper); }
+  .data-table tbody td:first-child{ font-weight:600; color:var(--ink); }
+  .data-table tbody tr.highlight td{ color:var(--teal); font-weight:600; }
+  .table-caption{
+    font-size:0.85rem;
+    color:var(--body);
+    margin:-16px 0 28px;
+    font-style:italic;
+  }
+
+  /* FAQ */
+  .faq-list{ margin-top:8px; }
+  .faq-item{
+    border-top:1px solid var(--line);
+    padding:20px 0;
+  }
+  .faq-item:last-child{ border-bottom:1px solid var(--line); margin-bottom:32px; }
+  .faq-item summary{
+    cursor:pointer;
+    font-family:var(--font);
+    font-size:1.05rem;
+    font-weight:500;
+    color:var(--ink);
+    list-style:none;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:16px;
+  }
+  .faq-item summary::-webkit-details-marker{ display:none; }
+  .faq-item summary::after{
+    content:"+";
+    font-size:1.3rem;
+    color:var(--teal);
+    flex-shrink:0;
+    font-family:var(--font);
+  }
+  .faq-item[open] summary::after{ content:"–"; }
+  .faq-item p{
+    margin-top:14px;
+    margin-bottom:0;
+    color:var(--body);
+    font-size:0.98rem;
+    line-height:1.7;
+  }
+
+  .article-sources{
+    margin-top:8px;
+    padding-top:24px;
+    border-top:1px solid var(--line);
+    font-size:0.85rem;
+    color:var(--body);
+    font-style:italic;
+  }
+
+  .figura{ margin:36px 0; }
+  .figura img{
+    display:block; width:100%; max-width:520px; margin:0 auto; height:auto; border-radius:14px;
+    border:1px solid var(--line-soft); box-shadow:var(--sombra-card); background:var(--white);
+  }
+  .figura-link{ display:block; }
+  .figura figcaption{ max-width:520px; margin:12px auto 0; font-size:0.82rem; line-height:1.5; color:var(--muted); }
+  @media (max-width:640px){ .prose .figura{ margin:28px -8px; } .figura img{ border-radius:10px; } }
+
+  .article-links{ margin-top:20px; }
+  .prose .article-links-titulo,.article-links-titulo{
+    font-size:0.78rem; letter-spacing:.08em; text-transform:uppercase;
+    color:var(--muted); font-weight:600; margin:0 0 10px; line-height:1.4;
+  }
+  .article-links ol{ list-style:none; margin:0; padding:0; counter-reset:fonte; }
+  .article-links li{
+    counter-increment:fonte; position:relative;
+    padding:10px 0 10px 32px; border-top:1px solid var(--line-soft);
+    font-size:0.9rem; line-height:1.45;
+  }
+  .article-links li::before{
+    content:counter(fonte,decimal-leading-zero); position:absolute; left:0; top:11px;
+    font-size:0.75rem; color:var(--muted); font-variant-numeric:tabular-nums;
+  }
+  .article-links a{ color:var(--teal); text-decoration:underline; text-underline-offset:3px; overflow-wrap:anywhere; }
+  .article-links a:hover{ color:var(--ink); }
+  .article-links-dominio{ display:block; font-size:0.75rem; color:var(--muted); margin-top:2px; }
+
+  /* ---------- Sobre (autor) ---------- */
+  .autor{ padding-block:0 56px; }
+  .sobre-card{
+    display:grid; grid-template-columns:1fr; overflow:hidden;
+    background:var(--white); border-radius:18px; box-shadow:var(--sombra-card);
+  }
+  @media (min-width:820px){ .sobre-card{ grid-template-columns:300px 1fr; } }
+  .sobre-photo{ width:100%; height:auto; display:block; }
+  .sobre-caption{ padding:16px 18px; }
+  .sobre-name{ font-size:1.05rem; font-weight:500; color:var(--ink); }
+  .sobre-role{ margin-top:2px; font-size:.85rem; color:var(--muted); }
+  .sobre-text-col{ padding:36px 32px; }
+  .sobre-text-col h2{ margin-bottom:20px; font-size:clamp(1.5rem,3vw,2rem); line-height:1.15; }
+  .sobre-text-col p{ color:var(--body); max-width:60ch; margin-bottom:16px; font-size:1.02rem; }
+  .sobre-text-col p a{ color:var(--teal); text-decoration:underline; text-underline-offset:3px; }
+  .sobre-text-col p a:hover{ color:var(--ink); }
+  @media (max-width:640px){
+    .sobre-text-col{ padding:26px 22px; }
+  }
+
+  /* ---------- CTA final ---------- */
+  .cta-final{ background:var(--panel); color:var(--ink); padding-block:64px; }
+  .cta-final h2{ font-size:clamp(1.8rem,3.6vw,2.6rem); line-height:1.12; letter-spacing:-.015em; max-width:20ch; }
+  .cta-final p{ color:var(--body); margin-top:16px; max-width:52ch; font-size:1.02rem; }
+  .cta-final .hero-ctas{
+    margin-top:32px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:14px;
+    align-items:center;
+  }
+  @media (max-width:479px){
+    .cta-final .hero-ctas{ flex-direction:column; align-items:stretch; }
+    .cta-final .hero-ctas .btn{ width:100%; text-align:center; }
+  }
+
+  /* Resposta direta: o parágrafo que responde a pergunta do título (citável por IA) */
+  .resposta-curta{
+    background:var(--white);
+    border-radius:16px;
+    box-shadow:var(--sombra-card);
+    padding:22px 24px 22px 22px;
+    margin-bottom:28px;
+  }
+  .resposta-curta .kicker{
+    font-size:0.8rem;
+    color:var(--teal);
+    font-weight:600;
+    letter-spacing:0.03em;
+    text-transform:uppercase;
+    margin-bottom:10px;
+  }
+  .resposta-curta p{
+    font-size:1.12rem;
+    line-height:1.6;
+    color:var(--ink);
+    margin:0;
+  }
+  @media (min-width:760px){
+    .resposta-curta{ padding:26px 30px 26px 28px; }
+    .resposta-curta p{ font-size:1.16rem; }
+  }
+
+  /* Listas no corpo do estudo (mobile primeiro): número dentro da coluna de texto,
+     espaço entre itens e antes do parágrafo seguinte */
+  .prose > ul, .prose > ol{
+    color:var(--body);
+    font-size:1.04rem;
+    line-height:1.7;
+    margin:0 0 26px;
+    padding-left:1.45em;
+  }
+  .prose > ul{ list-style:disc; }
+  .prose > ol{ list-style:decimal; }
+  .prose > ol > li, .prose > ul > li{ margin-bottom:12px; padding-left:4px; }
+  .prose > ol > li::marker{ color:var(--teal); font-weight:600; }
+  .prose > ul > li::marker{ color:var(--teal); }
+  .prose li strong{ color:var(--ink); }
+
+  /* Tabelas de 2 colunas cabem na tela do celular sem rolagem lateral */
+  .data-table:not(:has(th:nth-child(3))){ min-width:0; }
+  @media (max-width:479px){
+    .data-table:not(:has(th:nth-child(3))) thead th,
+    .data-table:not(:has(th:nth-child(3))) tbody td{ padding:12px 12px; }
+  }
+
+</style>
+</head>
+<body>
+<!-- TODO: Colar aqui o snippet <noscript> padrão do Google Tag Manager -->
+
+
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header">
+  <div class="nav">
+    <a class="marca" href="/" aria-label="Ganica, página inicial">
+      <img src="/assets/img/logo-ganica.svg" width="787" height="213" alt="Ganica" fetchpriority="high">
+    </a>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="/#metodo">Método</a>
+      <a href="/estudos/">Estudos</a>
+      <a href="/#diagnostico">Diagnóstico</a>
+      <a href="/#principios">Princípios</a>
+      <a href="/#sobre">Sobre</a>
+    </nav>
+    <a href="/#contato" class="btn btn-contorno nav-cta js-cta" data-cta-location="artigo_nav_desktop">Solicitar diagnóstico</a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Abrir menu">
+      <span class="menu-icon"></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <nav class="mobile-menu-links" aria-label="Menu do celular">
+      <a href="/#metodo">Método</a>
+      <a href="/estudos/">Estudos</a>
+      <a href="/#diagnostico">Diagnóstico</a>
+      <a href="/#principios">Princípios</a>
+      <a href="/#sobre">Sobre</a>
+    </nav>
+    <a href="/#contato" class="btn btn-ambar btn-bloco js-cta" data-cta-location="artigo_nav_mobile">Solicitar diagnóstico</a>
+  </div>
+</header>
+
+
+<main id="conteudo">
+<article>
+<section class="article-hero com-trama">
+  <div class="wrap"><span class="tag-novo">Novo</span>
+    <nav aria-label="Trilha de navegação"><p class="breadcrumb">
+      <a href="/">Início</a><span class="sep">/</span><a href="/estudos/">Estudos</a><span class="sep">/</span>Campos calculados no Looker Studio
+    </p></nav>
+    <h1>Looker Studio para CRO: campos calculados que mostram o que o relatório do GA4 esconde</h1>
+    <p class="article-deck">O relatório padrão do GA4 mostra cada estado e cada hora numa linha, e a decisão da loja quase nunca é tomada nesse nível. Este guia mostra como criar os campos calculados que agrupam região e faixa de horário, onde criar cada um e os erros de conta que o Looker Studio não perdoa, conferido na documentação oficial.</p>
+    <div class="article-meta">
+      <span>Por <strong>Narcipe Viana</strong></span>
+      <span class="dot">·</span>
+      <span>Atualizado em <time datetime="2026-12-01">1 de dezembro de 2026</time></span>
+      <span class="dot">·</span>
+      <span>12 min de leitura</span>
+    </div>
+  </div>
+</section>
+
+<section class="article-body">
+  <div class="prose">
+    <div class="resposta-curta">
+      <div class="kicker">Resposta direta</div>
+      <p>Campos calculados no Looker Studio são fórmulas que criam um campo novo a partir dos dados do GA4. Para CRO, os mais úteis agrupam estados em regiões e as 24 horas em faixas de horário, com a função CASE, e calculam a taxa de conversão dividindo uma métrica pela outra, sem somar métricas que o GA4 já entrega somadas.</p>
+    </div>
+    <div class="resumo-box">
+      <div class="kicker">Resumo rápido</div>
+      <ul class="resumo-list">
+        <li>Um campo calculado é uma <strong>fórmula que cria um campo novo</strong> a partir de outros. Criado na fonte de dados, serve para todos os relatórios que usam aquela fonte; criado no gráfico, só existe naquele gráfico.</li>
+        <li>Com a função <strong>CASE</strong>, a loja agrupa as 24 horas do GA4 em <strong>faixas de horário</strong> e os estados em <strong>regiões do Brasil</strong>, o que transforma listas longas em poucas linhas comparáveis.</li>
+        <li>Segundo a documentação do GA4, a dimensão Hora segue o <strong>fuso horário da propriedade</strong> e a dimensão Região vem do <strong>endereço IP</strong> do visitante: os dois detalhes mudam a leitura.</li>
+        <li>As métricas do GA4 chegam <strong>já agregadas</strong>: segundo a documentação, uma fórmula como SUM(Sessions) dá erro. A taxa de conversão se escreve dividindo uma métrica pela outra.</li>
+        <li>Painéis com muitos gráficos esbarram nas <strong>cotas da API do GA4</strong>, de <strong>200 mil tokens por dia</strong> numa propriedade padrão; extrair os dados ou usar o BigQuery reduz o problema.</li>
+      </ul>
+    </div>
+
+<h2>Por que o relatório padrão do GA4 esconde o que importa para o CRO?</h2>
+<p>O relatório padrão do GA4 esconde o que importa para o CRO porque mostra os dados no nível em que foram coletados, e não no nível em que a loja decide. GA4 (Google Analytics 4) é a ferramenta gratuita do Google que mede visitas e compras da loja. CRO (otimização da taxa de conversão) é o trabalho de fazer mais visitantes virarem compradores. O GA4 entrega uma linha por estado e uma linha por hora do dia, e os campos calculados no Looker Studio agrupam essas linhas. A recomendação da Ganica é olhar esses dados no nível em que a decisão é tomada: atendimento e mídia costumam ser ajustados por período do dia, e prazo, frete e oferta muitas vezes por região.</p>
+<p>Quando a lista é longa, o olho vai para as primeiras linhas e o resto vira ruído. É aí que entram os campos calculados no Looker Studio, a ferramenta gratuita de painéis do Google (desde abril de 2026, de novo chamada Data Studio). Com eles, a mesma informação do GA4 aparece agrupada do jeito que a operação pensa: Sul contra Nordeste, manhã contra madrugada.</p>
+<p>Segundo o <a href="https://cloud.google.com/blog/products/data-analytics/looker-studio-is-data-studio">blog do Google Cloud</a>, em abril de 2026 o Looker Studio voltou a se chamar Data Studio; este guia usa o nome antigo porque é o que a maioria ainda procura.</p>
+<h2>O que é um campo calculado no Looker Studio e onde criar?</h2>
+<p>Um campo calculado no Looker Studio é uma fórmula que cria um campo novo a partir de outros campos da fonte de dados. Ele pode ser criado em dois lugares, e a escolha muda quem pode usar o campo depois. Fonte de dados é a conexão do Looker Studio com a propriedade do GA4. Nela, dimensão é o campo que descreve (estado, hora, dispositivo) e métrica é o campo que conta (sessões, compras).</p>
+<p>Segundo a <a href="https://docs.cloud.google.com/data-studio/about-calculated-fields">documentação do Looker Studio sobre campos calculados</a>, o campo criado na fonte de dados fica disponível em todos os relatórios que usam aquela fonte, mas só quem tem permissão de edição da fonte pode criá-lo, e ele não funciona com dados combinados (gráficos que juntam mais de uma fonte). O campo criado no gráfico só existe naquele gráfico, não pode ser usado na fórmula de outro campo calculado do gráfico e depende da opção &quot;Edição dos campos nos relatórios&quot; estar ligada na fonte. Segundo a <a href="https://docs.cloud.google.com/data-studio/edit-fields-in-your-reports">página sobre edição de campos</a>, essa opção já vem ligada nas fontes de dados novas.</p>
+<div class="data-table-wrap"><table class="data-table">
+<thead>
+<tr>
+<th>Onde criar</th>
+<th>Quando usar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Na fonte de dados</td>
+<td>Campos que vários gráficos e relatórios vão usar, como região e faixa de horário</td>
+</tr>
+<tr>
+<td>No gráfico</td>
+<td>Testes rápidos e painéis que juntam o GA4 com outra fonte (dados combinados)</td>
+</tr>
+</tbody>
+</table></div>
+<p class="table-caption">Regras de cada local: documentação do Data Studio (antigo Looker Studio), consultada em dezembro de 2026. Uso sugerido: recomendação da Ganica.</p>
+<p>Na fonte de dados, o caminho é editar a fonte, clicar em &quot;Adicionar um campo&quot;, escolher &quot;Adicionar campo calculado&quot;, dar um nome, escrever a fórmula e salvar. No gráfico, selecione o gráfico, clique em &quot;Adicionar dimensão&quot; ou &quot;Adicionar métrica&quot; e depois em &quot;Adicionar campo&quot;.</p>
+<p>A recomendação da Ganica é criar na fonte de dados os campos que viram padrão da empresa. Assim, a faixa de horário tem a mesma definição em todos os painéis, e ninguém discute número porque cada um montou a sua versão.</p>
+<h2>Como classificar as sessões por faixa de horário?</h2>
+<p>Para classificar as sessões por faixa de horário, a loja cria um campo calculado com a função CASE sobre a dimensão Hora do GA4. CASE é uma função que testa condições em ordem e devolve um resultado para a primeira que for verdadeira, como uma sequência de &quot;se isso, então aquilo&quot;.</p>
+<p>Segundo a <a href="https://developers.google.com/analytics/devguides/reporting/data/v1/api-schema">documentação da API de dados do GA4</a>, a dimensão Hora vai de 0 a 23 e segue o fuso horário da propriedade. Por isso, o primeiro passo é conferir, no administrador do GA4, se a propriedade está no fuso de Brasília. Uma propriedade em outro fuso desloca todas as faixas, e a &quot;madrugada&quot; do painel deixa de ser a madrugada do cliente. Mesmo com a propriedade no horário de Brasília, o Brasil tem mais de um fuso: em loja com venda forte em estados de outro fuso, a faixa de horário é uma aproximação.</p>
+<p>Um exemplo de fórmula, com faixas que cada loja deve ajustar à própria operação. Os nomes dos campos (Hour, Region, Sessions) são os do exemplo: use os nomes exatamente como aparecem na sua fonte de dados. Ela começa com <code>CASE</code>, tem uma linha por faixa e termina com <code>END</code>:</p>
+<div class="data-table-wrap"><table class="data-table">
+<thead>
+<tr>
+<th>Linha da fórmula</th>
+<th>Faixa que ela cria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>WHEN CAST(Hour AS NUMBER) &lt; 6 THEN &quot;Madrugada&quot;</code></td>
+<td>0h a 5h</td>
+</tr>
+<tr>
+<td><code>WHEN CAST(Hour AS NUMBER) &lt; 12 THEN &quot;Manhã&quot;</code></td>
+<td>6h a 11h</td>
+</tr>
+<tr>
+<td><code>WHEN CAST(Hour AS NUMBER) &lt; 18 THEN &quot;Tarde&quot;</code></td>
+<td>12h a 17h</td>
+</tr>
+<tr>
+<td><code>ELSE &quot;Noite&quot;</code></td>
+<td>18h a 23h</td>
+</tr>
+</tbody>
+</table></div>
+<p class="table-caption">Exemplo da Ganica; as faixas são uma escolha da loja, não um padrão do GA4.</p>
+<p>Segundo a <a href="https://docs.cloud.google.com/data-studio/case-searched">documentação da função CASE</a>, as condições são avaliadas em ordem e a primeira verdadeira vence, por isso a fórmula só precisa do limite de cima de cada faixa. A função <a href="https://docs.cloud.google.com/data-studio/cast">CAST</a> converte texto em número. Antes de usar, confira no painel de campos o tipo da Hora na sua fonte de dados. Se for texto, use o CAST como na tabela; se for número, compare direto, sem o CAST. Se aparecer como tipo de data e hora, a documentação do CAST não prevê a conversão desse tipo para número: mude o tipo do campo para Texto ou Número no painel de campos, quando a fonte permitir, e teste a fórmula numa tabela com as 24 horas antes de usar.</p>
+<p>Se a Hora for numérica na sua fonte, há um atalho sem fórmula. Segundo a <a href="https://docs.cloud.google.com/data-studio/create-a-custom-bin">documentação do agrupamento personalizado</a>, o Looker Studio agrupa uma dimensão numérica em intervalos, com até 195 grupos por campo. Para faixas com nomes próprios, como &quot;horário comercial&quot;, o CASE é mais claro.</p>
+<h2>Como agrupar os estados do GA4 em regiões do Brasil?</h2>
+<p>Para agrupar os estados em regiões, a loja cria outro campo calculado com CASE sobre a dimensão Região do GA4, listando os estados de cada região com o operador IN, que testa se o valor está numa lista. Segundo a <a href="https://developers.google.com/analytics/devguides/reporting/data/v1/api-schema">documentação da API de dados do GA4</a>, essa dimensão indica a região geográfica de onde veio a atividade, calculada a partir do endereço IP do visitante.</p>
+<p>O cuidado que mais derruba esse campo é o nome do estado. A fórmula só funciona se o texto for idêntico ao que o GA4 entrega, com acento, idioma e prefixo exatamente iguais (o GA4 pode trazer o nome em inglês, sem acento ou com um prefixo antes do nome do estado). Por isso, antes de escrever a fórmula, monte uma tabela simples com a dimensão Região, copie os nomes de lá e só depois escreva as linhas, como no exemplo abaixo, em que os nomes dos estados são ilustrativos:</p>
+<div class="data-table-wrap"><table class="data-table">
+<thead>
+<tr>
+<th>Linha da fórmula</th>
+<th>Região que ela cria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>WHEN Region IN (&quot;Rio Grande do Sul&quot;, &quot;Santa Catarina&quot;, &quot;Parana&quot;) THEN &quot;Sul&quot;</code></td>
+<td>Sul</td>
+</tr>
+<tr>
+<td><code>WHEN Region IN (&quot;Sao Paulo&quot;, &quot;Rio de Janeiro&quot;, &quot;Minas Gerais&quot;, &quot;Espirito Santo&quot;) THEN &quot;Sudeste&quot;</code></td>
+<td>Sudeste</td>
+</tr>
+<tr>
+<td><code>ELSE &quot;Outras regiões ou não identificado&quot;</code></td>
+<td>Tudo o que não casou com as listas</td>
+</tr>
+</tbody>
+</table></div>
+<p class="table-caption">Exemplo ilustrativo da Ganica: copie os nomes exatamente como aparecem na sua propriedade do GA4.</p>
+<p>Repita a linha para Norte, Nordeste e Centro-Oeste, com os estados de cada região. O <code>ELSE</code> final pega tudo o que não casou com nenhuma lista, inclusive estado escrito diferente e visita de fora do país. Na leitura da Ganica, esse grupo é o teste de qualidade do campo: se ele estiver grande, algum nome ficou errado na fórmula.</p>
+<p>Há também um caminho sem fórmula. Segundo a <a href="https://docs.cloud.google.com/data-studio/create-a-custom-group">documentação do grupo personalizado</a>, o campo do tipo Grupo junta valores de uma dimensão em grupos com nome, sem escrever CASE, e tem a opção de reunir os valores restantes num grupo próprio, com até 195 grupos por campo. Para quem não quer manter fórmula, ele resolve as regiões; o CASE continua útil quando a regra precisa de mais de uma condição.</p>
+<p>Agrupada por região, a taxa de conversão passa a conversar com decisões reais da loja, como prazo de entrega e frete. O <a href="/como-vender-mais-natal-ano-novo-ecommerce.html">guia de Natal e Ano Novo</a> mostra por que publicar a data limite por região pesa no fim do ano.</p>
+<h2>Como calcular a taxa de conversão sem errar a conta?</h2>
+<p>A taxa de conversão certa no Looker Studio é a divisão de uma métrica pela outra, feita sobre os totais de cada grupo, e nunca a média de taxas já calculadas. Com o GA4, as métricas chegam já agregadas, ou seja, já somadas pelo próprio GA4.</p>
+<p>Segundo a <a href="https://docs.cloud.google.com/data-studio/add-edit-and-troubleshoot-calculated-fields">página de erros de campos calculados</a>, não é possível aplicar uma função de agregação a uma métrica já agregada, o que inclui a maior parte das métricas do Google Analytics: uma fórmula como <code>SUM(Sessions)</code> dá erro. A taxa de compras por sessão se escreve dividindo as métricas direto, como <code>Ecommerce purchases / Sessions</code>, com os nomes dos campos como aparecem na sua fonte de dados. Como uma sessão pode ter mais de uma compra, essa conta mostra compras por sessão, não a porcentagem de sessões com compra. A mesma página avisa que não se pode misturar dimensões e métricas nos argumentos de uma função, e o CAST não funciona em campos agregados.</p>
+<p>Com essa fórmula, cada faixa de horário ou região mostra a própria taxa, calculada sobre o total daquele grupo. Dois outros cuidados aparecem na <a href="https://docs.cloud.google.com/data-studio/connect-to-google-analytics">documentação do conector do Google Analytics</a>: quando um filtro usa um campo calculado, um grupo ou um agrupamento, o total geral da tabela pode aparecer vazio, e as credenciais da fonte definem quem enxerga os dados. A recomendação da Ganica é usar o campo calculado como dimensão da tabela, e não como filtro: cada linha mostra o total do grupo. Antes de apresentar qualquer número, confira a soma das linhas contra o total do GA4 no mesmo período.</p>
+<p>Antes de confiar em qualquer taxa, vale garantir que o evento de compra é contado uma vez só. A <a href="/auditoria-rastreamento-ga4-gtm-ecommerce.html">auditoria de rastreamento</a> mostra como conferir o <code>purchase</code> contra a base de pedidos.</p>
+<h2>O que fizemos num projeto real com campos calculados?</h2>
+<p>Num projeto de e-commerce em que atuamos, criamos campos calculados no Looker Studio para mapear região e classificar as sessões por faixa de horário a partir do GA4. É o mesmo tipo de campo que este guia ensina a montar.</p>
+<p>Na leitura da Ganica, o ganho desse tipo de campo não está na fórmula, que é simples. Está na pergunta que vem antes: qual decisão o recorte vai apoiar. Em qualquer loja, a faixa de horário faz sentido quando alguém pode agir sobre ela, como ajustar o atendimento ou a programação da mídia. Região faz sentido quando frete, prazo ou oferta podem mudar por região.</p>
+<h2>Por que o painel do GA4 dá erro de cota e como evitar?</h2>
+<p>O painel dá erro de cota porque cada gráfico ligado ao GA4 faz pedidos à API de dados do Google Analytics (o canal pelo qual o Looker Studio busca os números no GA4), e cada propriedade tem um limite de uso por dia e por hora. Segundo a <a href="https://developers.google.com/analytics/devguides/reporting/data/v1/quotas">documentação de limites da API</a>, uma propriedade padrão tem estes limites principais:</p>
+<div class="data-table-wrap"><table class="data-table">
+<thead>
+<tr>
+<th>Limite da propriedade padrão</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tokens por propriedade por dia</td>
+<td>200.000</td>
+</tr>
+<tr>
+<td>Tokens por propriedade por hora</td>
+<td>40.000</td>
+</tr>
+<tr>
+<td>Tokens por projeto, por propriedade, por hora</td>
+<td>14.000</td>
+</tr>
+<tr>
+<td>Pedidos ao mesmo tempo por propriedade</td>
+<td>10</td>
+</tr>
+</tbody>
+</table></div>
+<p class="table-caption">Fonte: Google Analytics Data API, Limits and quotas, consultada em dezembro de 2026. No Analytics 360, os limites são maiores.</p>
+<p>Token é a unidade de consumo da API, e pedidos mais pesados gastam mais. Segundo o <a href="https://developers.google.com/analytics/blog/2023/data-api-quota-management">blog de desenvolvedores do Google Analytics</a>, trocar um período de 28 para 365 dias pode consumir o triplo de tokens, e aumentos acima do limite padrão não estão disponíveis. Entre as saídas listadas no <a href="https://docs.cloud.google.com/data-studio/troubleshooting-guide">guia de solução de problemas do Looker Studio</a> estão usar as credenciais do proprietário, reduzir o número de gráficos por página, extrair os dados do GA4 e exportar o Analytics para o BigQuery, o banco de dados do Google Cloud que recebe a exportação do GA4. O <a href="/integrar-posthog-bigquery-ecommerce.html">guia de integração com o BigQuery</a> mostra esse último caminho.</p>
+<h2>Passo a passo para montar o painel de CRO com campos calculados</h2>
+<p>A recomendação da Ganica é seguir esta ordem, da pergunta para a fórmula:</p>
+<ol>
+<li><strong>Escreva as decisões</strong> que o painel vai apoiar, uma por gráfico. Sem decisão, o gráfico não entra.</li>
+<li><strong>Audite o rastreamento</strong> do GA4 antes de montar qualquer coisa, começando pelo evento de compra.</li>
+<li><strong>Confira o fuso horário</strong> da propriedade do GA4.</li>
+<li><strong>Liste os valores reais</strong> de Hora e Região numa tabela, para copiar os nomes exatos.</li>
+<li><strong>Crie os campos de faixa de horário e de região na fonte de dados</strong>, com um grupo &quot;não identificado&quot; no <code>ELSE</code>.</li>
+<li><strong>Escreva as taxas como divisão de métricas</strong>, sem <code>SUM</code> sobre métricas do GA4.</li>
+<li><strong>Confira os totais</strong> num gráfico sem filtro e compare com o relatório do GA4 no mesmo período. Diferença grande indica erro no campo.</li>
+<li><strong>Limite os gráficos por página</strong> e, se o painel crescer, extraia os dados ou leve o GA4 para o BigQuery.</li>
+</ol>
+<p>Se a quebra aparecer numa etapa do funil e não na média, o <a href="/conversao-checkout-mobile-funil-por-dispositivo.html">estudo sobre funil por dispositivo</a> mostra como segmentar etapa por etapa. Esse cruzamento faz parte do que um <a href="/#diagnostico">diagnóstico de CRO</a> entrega.</p>
+<h2>O que ainda não sabemos</h2>
+<p>A documentação consultada não explica como uma sessão que atravessa duas horas é distribuída entre elas quando se cruza a métrica Sessões com a dimensão Hora. Para fechar números por hora com precisão, a exportação do GA4 para o BigQuery, que traz cada evento com seu horário, é o caminho mais seguro.</p>
+<p>A localização por IP também tem limites que a documentação do GA4 não quantifica: redes móveis, VPN e provedores podem atribuir a visita a outro estado. Na leitura da Ganica, região serve para comparar grupos grandes, não para afirmar onde está cada cliente. O painel recebe só o nome da região calculado pelo GA4, não o endereço IP, então o campo mostra um dado agregado que não identifica o visitante e não leva o IP para o Looker Studio. Além disso, segundo a <a href="https://support.google.com/analytics/answer/9383630">Central de Ajuda do Google Analytics</a>, o GA4 pode reter dados de relatórios e explorações quando há poucos usuários ou eventos num período curto. Na leitura da Ganica, cortes muito finos, como região e hora juntos em poucos dias, merecem o mesmo cuidado: se o painel mostrar linhas faltando ou números diferentes do GA4, amplie o período antes de concluir.</p>
+<p>Este guia reúne um caso e a documentação oficial. Ele não mede ganho de conversão, e limites e nomes da ferramenta mudam com frequência.</p>
+
+    <h2>Perguntas frequentes</h2>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>Looker Studio e Data Studio são a mesma ferramenta?</summary>
+        <p>Sim. Segundo o blog do Google Cloud, em abril de 2026 o Google voltou a chamar o Looker Studio de Data Studio, e, segundo o anúncio, os relatórios e fontes de dados existentes passam para a nova versão sem ação do usuário. A versão individual continua gratuita.</p>
+
+      </details>
+      <details class="faq-item">
+        <summary>Campo calculado no Looker Studio altera os dados do GA4?</summary>
+        <p>Não. O campo calculado existe só no Looker Studio, na fonte de dados ou no gráfico em que foi criado. O GA4 continua coletando e guardando os dados do mesmo jeito, e a fórmula pode ser apagada ou refeita sem efeito na coleta.</p>
+
+      </details>
+      <details class="faq-item">
+        <summary>Dá para usar campo calculado num painel que junta GA4 com outra fonte?</summary>
+        <p>Sim, mas só no gráfico. Segundo a documentação do Looker Studio, um campo calculado criado na fonte de dados não pode ser usado com dados combinados, enquanto o campo criado no gráfico funciona com eles.</p>
+
+      </details>
+      <details class="faq-item">
+        <summary>Por que o total da tabela aparece vazio depois que filtrei por um campo calculado?</summary>
+        <p>É um comportamento descrito na documentação do conector do Google Analytics: quando a condição de um filtro usa um campo calculado, o total geral pode aparecer como nulo. A recomendação da Ganica é usar o campo calculado como dimensão da tabela em vez de filtro, para que cada linha mostre o total do grupo.</p>
+
+      </details>
+    </div>
+    <p class="article-sources">Fontes e metodologia: Experiência da Ganica em projeto de e-commerce com campos calculados no Looker Studio a partir do GA4 (sem identificação da empresa). Documentação oficial consultada em dezembro de 2026: blog do Google Cloud (Data Studio returns as new home for Data Cloud assets, 10/04/2026); documentação do Data Studio, antigo Looker Studio (About calculated fields, Add, edit, and troubleshoot calculated fields, Edit fields in your reports, CASE, CAST, Create a custom bin, Create a custom group, Connect to Google Analytics, Troubleshooting guide); documentação da Google Analytics Data API (API Dimensions &amp; Metrics, Limits and quotas, Managing quota for Google Analytics Data API, fev/2023); Central de Ajuda do Google Analytics ([GA4] About data thresholds). Ferramentas e limites mudam com frequência.</p>
+    <nav class="article-links" aria-labelledby="links-fontes">
+      <h2 id="links-fontes" class="article-links-titulo">Links das fontes</h2>
+      <ol>
+        <li><a href="https://cloud.google.com/blog/products/data-analytics/looker-studio-is-data-studio" rel="noopener" target="_blank">Data Studio returns as new home for Data Cloud assets (blog do Google Cloud)</a><span class="article-links-dominio">cloud.google.com</span></li>
+        <li><a href="https://docs.cloud.google.com/data-studio/about-calculated-fields" rel="noopener" target="_blank">About calculated fields, documentação do Data Studio (Google Cloud)</a><span class="article-links-dominio">docs.cloud.google.com</span></li>
+        <li><a href="https://docs.cloud.google.com/data-studio/add-edit-and-troubleshoot-calculated-fields" rel="noopener" target="_blank">Add, edit, and troubleshoot calculated fields, documentação do Data Studio (Google Cloud)</a><span class="article-links-dominio">docs.cloud.google.com</span></li>
+        <li><a href="https://docs.cloud.google.com/data-studio/edit-fields-in-your-reports" rel="noopener" target="_blank">Edit fields in your reports, documentação do Data Studio (Google Cloud)</a><span class="article-links-dominio">docs.cloud.google.com</span></li>
+        <li><a href="https://docs.cloud.google.com/data-studio/case-searched" rel="noopener" target="_blank">CASE, documentação do Data Studio (Google Cloud)</a><span class="article-links-dominio">docs.cloud.google.com</span></li>
+        <li><a href="https://docs.cloud.google.com/data-studio/cast" rel="noopener" target="_blank">CAST, documentação do Data Studio (Google Cloud)</a><span class="article-links-dominio">docs.cloud.google.com</span></li>
+        <li><a href="https://docs.cloud.google.com/data-studio/create-a-custom-bin" rel="noopener" target="_blank">Create a custom bin, documentação do Data Studio (Google Cloud)</a><span class="article-links-dominio">docs.cloud.google.com</span></li>
+        <li><a href="https://docs.cloud.google.com/data-studio/create-a-custom-group" rel="noopener" target="_blank">Create a custom group, documentação do Data Studio (Google Cloud)</a><span class="article-links-dominio">docs.cloud.google.com</span></li>
+        <li><a href="https://docs.cloud.google.com/data-studio/connect-to-google-analytics" rel="noopener" target="_blank">Connect to Google Analytics, documentação do Data Studio (Google Cloud)</a><span class="article-links-dominio">docs.cloud.google.com</span></li>
+        <li><a href="https://docs.cloud.google.com/data-studio/troubleshooting-guide" rel="noopener" target="_blank">Troubleshooting guide, documentação do Data Studio (Google Cloud)</a><span class="article-links-dominio">docs.cloud.google.com</span></li>
+        <li><a href="https://developers.google.com/analytics/devguides/reporting/data/v1/api-schema" rel="noopener" target="_blank">API Dimensions &amp; Metrics, Google Analytics Data API (Google for Developers)</a><span class="article-links-dominio">developers.google.com</span></li>
+        <li><a href="https://developers.google.com/analytics/devguides/reporting/data/v1/quotas" rel="noopener" target="_blank">Limits and quotas, Google Analytics Data API (Google for Developers)</a><span class="article-links-dominio">developers.google.com</span></li>
+        <li><a href="https://developers.google.com/analytics/blog/2023/data-api-quota-management" rel="noopener" target="_blank">Managing quota for Google Analytics Data API (Google for Developers)</a><span class="article-links-dominio">developers.google.com</span></li>
+        <li><a href="https://support.google.com/analytics/answer/9383630" rel="noopener" target="_blank">[GA4] About data thresholds, Central de Ajuda do Google Analytics</a><span class="article-links-dominio">support.google.com</span></li>
+      </ol>
+    </nav>
+
+  </div>
+</section>
+
+</article>
+
+<section id="autor" class="autor">
+  <div class="wrap">
+    <div class="sobre-card">
+      <div class="sobre-photo-col">
+        <picture>
+          <source srcset="/assets/img/narcipe-viana.webp" type="image/webp">
+          <img class="sobre-photo" src="/assets/img/narcipe-viana.jpg" width="700" height="822" loading="lazy" decoding="async" alt="Narcipe Viana, consultor de CRO">
+        </picture>
+        <div class="sobre-caption">
+          <p class="sobre-name">Narcipe Viana</p>
+          <p class="sobre-role">Consultor de CRO</p>
+        </div>
+      </div>
+      <div class="sobre-text-col">
+        <h2>Sobre quem escreveu</h2>
+        <p>Sou consultor de CRO focado em e-commerce, com trabalho direto em estrutura de analytics (GTM, GA4, PostHog, BigQuery, Looker Studio) e auditoria comportamental. Um painel só vale a pena quando cada gráfico responde a uma decisão que alguém vai tomar.</p>
+        <p><a href="/#sobre">Conhecer mais sobre meu trabalho →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="contato" class="cta-final">
+  <div class="wrap">
+    <h2>O seu painel mostra a média ou mostra onde a loja perde venda?</h2>
+    <p>Um diagnóstico de CRO começa conferindo se o dado do GA4 é confiável e monta os recortes que respondem às perguntas da sua operação: região, horário, dispositivo e etapa do funil.</p>
+    <div class="hero-ctas">
+      <a href="/#contato" class="btn btn-ambar js-track-click" data-cta-location="artigo_cta_final">Solicitar diagnóstico</a>
+      <a href="/#diagnostico" class="btn btn-leve js-track-click" data-cta-location="artigo_cta_final_secondary">Ver como funciona</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <img src="/assets/img/logo-ganica.svg" width="787" height="213" alt="Ganica" loading="lazy" decoding="async">
+    <nav class="footer-links" aria-label="Rodapé">
+      <a href="/#metodo">Método</a>
+      <a href="/estudos/">Estudos</a>
+      <a href="/#diagnostico">Diagnóstico</a>
+      <a href="/#principios">Princípios</a>
+      <a href="/#sobre">Sobre</a>
+      <a href="mailto:contato@ganica.com.br">contato@ganica.com.br</a>
+    </nav>
+    <p>Consultoria independente de CRO para <span class="nw">e-commerce</span>. © 2026 Ganica.</p>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var toggle = document.getElementById('menuToggle');
+    var menu = document.getElementById('mobileMenu');
+    if(!toggle || !menu) return;
+
+    function closeMenu(){
+      menu.classList.remove('open');
+      toggle.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      document.body.classList.remove('menu-open');
+    }
+
+    toggle.addEventListener('click', function(){
+      var isOpen = menu.classList.toggle('open');
+      toggle.classList.toggle('open', isOpen);
+      toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      document.body.classList.toggle('menu-open', isOpen);
+      window.dataLayer = window.dataLayer || [];
+      dataLayer.push({ event: 'menu_toggle', menu_action: isOpen ? 'open' : 'close' });
+    });
+
+    menu.querySelectorAll('a').forEach(function(link){
+      link.addEventListener('click', closeMenu);
+    });
+  })();
+</script>
+
+<script>
+  document.querySelectorAll('.js-track-click').forEach(function(el){
+    el.addEventListener('click', function(){
+      window.dataLayer = window.dataLayer || [];
+      dataLayer.push({
+        event: 'cta_click',
+        cta_location: el.dataset.ctaLocation || 'unknown',
+        cta_text: el.textContent.trim()
+      });
+    });
+  });
+</script>
+
+<script>
+  (function(){
+    window.dataLayer = window.dataLayer || [];
+    if(!('IntersectionObserver' in window)) return;
+    var sectionIds = ['autor', 'contato'];
+    var observer = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          dataLayer.push({ event: 'section_view', section_name: entry.target.id });
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.4 });
+    sectionIds.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) observer.observe(el);
+    });
+  })();
+</script>
+
+</body>
+</html>
