@@ -175,7 +175,9 @@ pautas:
     restricoes: "Exemplos hipotéticos com percentuais redondos, rotulados como exemplo. Nenhuma mecânica real de cliente."
 
   - id: 8
-    status: fila
+    status: publicada
+    publicado_em: 2026-12-07
+    slug: desconto-pix-ecommerce-friccao-checkout
     titulo_provisorio: "Desconto no Pix não é só desconto: é uma alavanca contra a fricção"
     tese: >-
       A diferença de desconto por meio de pagamento pode migrar o cliente do cartão (mais etapas,
