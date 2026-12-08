@@ -538,7 +538,10 @@ pautas:
     slug_sugerido: looker-studio-campos-calculados-cro
   - id: 27
     tipo: tecnico
-    status: fila
+    status: publicada
+    publicado_em: 2026-12-08
+    slug: auditoria-scripts-terceiros-gtm-ecommerce
+    revisao: "Publicado em 08/12/2026 após 3 rodadas de revisão independente (a última com um bloqueante de redação corrigido). Corrigidos: Web Almanac como cerca de 9 em 10 páginas, listas de permissão e bloqueio como restrição do que roda (não do que se publica) e o efeito sobre sandboxedScripts, detalhe do caso T4 limitado ao que está em casos-tecnicos.md, ressalvas do estudo Milliseconds make millions atribuídas a quem as faz, troca da auditoria de terceiros no Lighthouse 13 com fonte, descrição dos modelos personalizados fiel ao web.dev."
     titulo_provisorio: "Scripts de terceiros no GTM: como auditar o que roda na sua loja e quanto isso custa em velocidade"
     caso: T4
     palavra_chave: "auditoria GTM scripts de terceiros / tags GTM performance"
