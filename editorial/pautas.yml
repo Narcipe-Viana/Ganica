@@ -802,3 +802,26 @@ pautas:
     campo: [C14]
     slug_sugerido: aparecer-no-chatgpt-loja-virtual
     links_com: [42, 46]
+
+  - id: 48
+    tipo: tendencia
+    status: publicada
+    publicado_em: 2026-12-09
+    slug: vazamento-de-dados-ecommerce
+    revisao: "Publicado em 09/12/2026 após 3 rodadas de revisão independente. Corrigidos: C5 restrito a nichos sensíveis e extensão tratada como hipótese, C3 retirado, causa da alta no Trends tratada como coincidência (a empresa nega vazamento massivo), o que mede o Cetic.br, conteúdo do texto do PCI sobre SAQ A, pequeno porte (Res. CD/ANPD 2/2022, arts. 2º, 3º e 14) e registro de incidente (art. 10 da Res. 15/2024), filtro do Search Console, funil do GA4 sem payment_type no purchase, passo sobre o que a loja nunca pede, hipóteses marcadas em description, card e resumo. Retirada a consulta de marketplace do Trends."
+    titulo_provisorio: "Vazamento de dados no e-commerce: o que a sua loja precisa ter pronto antes do próximo boato"
+    sinal:
+      termo: "vazamento de dados mercado livre (consulta em ascensão do termo-semente mercado livre)"
+      valor: "vazamento de dados mercado livre +650%; vazamento mercado livre +350% (em relação ao período anterior)"
+      janela: "últimos 90 dias, coleta de 2026-12-08"
+      link: "https://trends.google.com/trends/explore?date=today+3-m&geo=BR&q=mercado+livre&hl=pt-BR"
+    causa: "Em 4/12/2026, publicações no X afirmaram que dados de clientes do Mercado Livre, inclusive de cartão, teriam vazado; a empresa disse em nota que os relatos de vazamento massivo são falsos (Exame, 4/12/2026)."
+    tese: >-
+      Boato ou vazamento real, o cliente não distingue na hora: a desconfiança aparece no pagamento, na troca de
+      meio de pagamento e no atendimento. A loja precisa ter pronto, antes do boato, o que pode afirmar com prova
+      (o que guarda e o que não guarda, canais oficiais), o roteiro de comunicação de incidente da LGPD e as
+      métricas que mostram se a confiança caiu.
+    campo: [C5]
+    palavra_chave: "vazamento de dados no e-commerce / vazamento de dados loja virtual"
+    slug_sugerido: vazamento-de-dados-ecommerce
+    links_com: [46, 6]
