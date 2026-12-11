@@ -30,6 +30,12 @@ usados:
     estudo_ganica: /aparecer-no-chatgpt-loja-virtual.html
     publicado_em: 2026-12-04
 
+  - url: https://cxl.com/blog/claude-google-analytics-mcp-questions/
+    titulo_original: "10 questions to ask Claude with the Google Analytics MCP connected"
+    data_original: 2026-12-04
+    estudo_ganica: /ia-conectada-ga4-ecommerce.html
+    publicado_em: 2026-12-11
+
 candidatos:
   - url: https://cxl.com/blog/ai-aeo-geo-research-engine/
     titulo_original: "How to build an AI-powered research engine for AEO and GEO"
@@ -51,6 +57,15 @@ candidatos:
     titulo_original: "AI marketing automation: how to build AI workflows and agents that do real marketing work"
     data_original: 2026-11-10
     angulo_brasil: "Perto do estudo de automação já publicado (/automacao-ia-ecommerce-alertas.html); só com ângulo novo."
+
+  - url: https://cxl.com/blog/n8n-vs-claude-code/
+    titulo_original: "n8n vs Claude Code: where each marketing job belongs"
+    data_original: 2026-12-01
+    angulo_brasil: "Perto do estudo de automação já publicado; só com ângulo novo."
+  - url: https://cxl.com/blog/claude-code-for-marketing/
+    titulo_original: "Claude Code for marketing: 4 builds you can run without writing code"
+    data_original: 2026-11-26
+    angulo_brasil: "Prioridade baixa: ferramenta de produtividade; usar só se houver ligação direta com conversão."
 
 # Outros conteúdos da CXL (não IA), para quando nenhum artigo de IA agregar.
 candidatos_outros_temas:

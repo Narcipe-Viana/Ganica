@@ -825,3 +825,22 @@ pautas:
     palavra_chave: "vazamento de dados no e-commerce / vazamento de dados loja virtual"
     slug_sugerido: vazamento-de-dados-ecommerce
     links_com: [46, 6]
+
+  - id: 49
+    tipo: cxl
+    status: publicada
+    publicado_em: 2026-12-11
+    slug: ia-conectada-ga4-ecommerce
+    revisao: "Publicado em 11/12/2026 após 3 rodadas de revisão independente. Corrigidos: versão hospedada do MCP sem afirmar ferramenta única, limites de dados restritos ao que a Ajuda diz (demográficos, termos de busca, período curto) e o sinal subjectToThresholding com a ressalva, newVsReturning descrito como visitante que já esteve no site (não cliente), receita de compras com desconto de reembolsos, logins (não cadastros) no resumo da CXL, base do Cetic.br (10 ou mais pessoas ocupadas; marketing ou vendas), leitura da LGPD sobre identificadores (art. 5º, 12, 33 e 46) com ressalva jurídica, crédito à CXL nos passos que ela também recomenda e FAQ reescrita para não seguir a da CXL. Texto enxugado para o teto de palavras."
+    titulo_provisorio: "IA conectada ao GA4: antes de perguntar sobre vendas, confira se o dado responde"
+    origem:
+      titulo: "10 questions to ask Claude with the Google Analytics MCP connected (Hesh Fekry, CXL, 04/12/2026)"
+      url: https://cxl.com/blog/claude-google-analytics-mcp-questions/
+    tese: >-
+      A IA conectada ao GA4 encurta o caminho até o número, mas não confere se ele é verdadeiro. Num e-commerce,
+      a pergunta que vale dinheiro depende do evento de compra, o mais frágil da medição: auditar a compra contra
+      os pedidos pagos, conectar só com leitura, perguntar sobre etapa, canal e receita, e confirmar no relatório.
+    campo: [C9]
+    palavra_chave: "IA conectada ao GA4 / Google Analytics MCP"
+    slug_sugerido: ia-conectada-ga4-ecommerce
+    links_com: [1, 47]
