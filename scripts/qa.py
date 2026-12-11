@@ -246,6 +246,12 @@ def checar_estrutura(foco=None):
                 erro(url, f"estudo com dado de cliente tem percentual com casas decimais: {decimais[:3]}. Use número arredondado ou relativo.")
             if reais:
                 erro(url, "estudo com dado de cliente tem valor em reais. Use exemplo hipotético declarado ou número relativo.")
+        # Marcador de imagem que sobrou: rode `python3 scripts/imagens.py inserir SLUG`
+        if re.search(r"<!--\s*imagem:", corpo):
+            erro(url, "marcador <!-- imagem:... --> sobrando no texto; rode python3 scripts/imagens.py inserir " + str(fm.get("slug")))
+        for src in re.findall(r"!\[[^\]]*\]\((/assets/[^\s)]+)", corpo):
+            if not (RAIZ / "src" / src.lstrip("/")).exists():
+                erro(url, f"imagem do corpo não existe: {src}")
         og = fm.get("imagem_og") or f"/assets/og/{fm.get('slug')}.png"
         if not (SITE / og.lstrip("/")).exists():
             erro(url, f"imagem de compartilhamento não existe: {og} (rode python3 scripts/og.py)")

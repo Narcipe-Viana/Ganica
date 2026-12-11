@@ -1,0 +1,57 @@
+# Gera as imagens dos estudos com o Nano Banana (Gemini API).
+# Dispara quando um manifesto editorial/imagens/<slug>.yml chega em main (a tarefa agendada
+# faz esse push antes de publicar o artigo) ou à mão, pelo botão "Run workflow".
+# Grava os WebP em src/assets/img/estudos/<pasta>/ e o status no próprio manifesto.
+# O commit é feito com o GITHUB_TOKEN, que não dispara o "Publicar site": as imagens só vão
+# ao ar quando o artigo que as usa for publicado.
+name: Gerar imagens
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "editorial/imagens/*.yml"
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Slug do estudo (vazio = todos os manifestos com imagens pendentes ou a refazer)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gerar-imagens
+  cancel-in-progress: false
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install --quiet google-genai pyyaml pillow
+
+      - name: Gerar com o Nano Banana
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SLUG: ${{ inputs.slug }}
+        run: |
+          if [ -n "$SLUG" ]; then python3 scripts/imagens.py gerar --slug "$SLUG"; else python3 scripts/imagens.py gerar; fi
+
+      - name: Gravar imagens e status no repositório
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/assets/img/estudos editorial/imagens
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Imagens geradas pelo Nano Banana (${GITHUB_SHA::7})"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1

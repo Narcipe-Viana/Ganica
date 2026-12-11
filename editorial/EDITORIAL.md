@@ -203,6 +203,54 @@ de `.qa/` do artigo em 390px antes de publicar: tabela legível, títulos sem qu
 - Não repetir tema já publicado (ler `src/artigos/` antes).
 - Schema (BlogPosting + BreadcrumbList) é gerado pelo template. FAQPage não é usado de propósito.
 
+## 7.1 Imagens automáticas com o Nano Banana (pedido do Narcipe, 11/12/2026)
+
+Todo estudo novo sai com imagens geradas, revisadas e inseridas pela própria automação, sem
+ninguém precisar gerar nada à mão. A geração roda no workflow "Gerar imagens" (GitHub Actions,
+Gemini API); a revisão é visual, feita pela automação, imagem por imagem. **Imagem nunca atrasa
+nem impede a publicação:** se a geração falhar ou nenhuma imagem passar na revisão, o estudo vai
+ao ar sem imagens e a notificação final diz isso.
+
+**Quantas e quais.** De 2 a 4 por estudo:
+- **Capa conceitual** (sempre): 16:9, sem nenhum texto, ilustração 3D ou vetorial minimalista que
+  traduz a tese do estudo numa metáfora visual. Entra logo antes do primeiro `##`.
+- **De 1 a 3 infográficos** nos trechos que ganham com um desenho: um fluxo ou passo a passo, uma
+  comparação lado a lado, um checklist, uma matriz. Proporção 4:5 (celular primeiro) ou 1:1.
+  Entram logo depois do parágrafo, lista ou tabela que explicam.
+- Não gerar imagem que só repete uma tabela, decoração sem função, nem imagem por imagem.
+
+**O que o Nano Banana não faz** (vai como tabela ou texto, nunca como imagem gerada):
+- gráfico com número real de fonte (o modelo desenha barras e eixos fora de proporção);
+- qualquer número de cliente, mesmo anonimizado;
+- interface real de ferramenta (GA4, PostHog, Shopify, VTEX), logotipo de empresa, pessoa realista,
+  print de loja real.
+Número dentro de imagem, só em exemplo hipotético, com "Exemplo hipotético." na legenda.
+
+**Como escrever o prompt.** Prosa descritiva, não lista de palavras-chave, em português:
+sujeito, composição, o que fica em cada parte, iluminação e materiais (na capa) e proporção.
+Todo texto que deve aparecer vai entre aspas seguido de (EXATO), em rótulos curtos (até 4
+palavras cada, no máximo 8 rótulos por imagem), e o prompt termina com "Todo o texto aparece uma
+única vez e perfeitamente legível." O bloco de identidade visual (`editorial/imagens/identidade.txt`)
+é colado sozinho pelo script: não repetir. Exemplos bons de prompt estão em
+`editorial/imagens/posthog-prompts.md`.
+
+**Manifesto e marcadores.** Para cada estudo: `editorial/imagens/<slug>.yml` (modelo em
+`MODELO.yml`), com `arquivo` no padrão de SEO de imagens acima, `alt` descritivo com a
+palavra-chave de forma natural (30 a 250 caracteres, sem aspas duplas) e `legenda`
+`"Imagem: Ganica."`. No artigo, uma linha `<!-- imagem:ID -->` com linha em branco antes e depois
+onde cada imagem entra. `python3 scripts/imagens.py validar <slug>` confere tudo antes do envio.
+
+**Checklist de revisão (cada imagem, aberta no tamanho real).** Aprova só se tudo passar:
+1. cada texto pedido aparece igual ao (EXATO), letra por letra, com acentos, uma única vez;
+2. nenhum texto, letra solta, número ou pseudo-palavra além dos pedidos;
+3. nenhum logotipo, interface real, marca d'água ou pessoa realista;
+4. a imagem mostra o que o `alt` descreve e faz sentido no trecho em que entra;
+5. paleta e estilo da identidade visual; legível em celular (390px) sem zoom;
+6. nada distorcido, cortado na borda ou com elementos fundidos.
+Reprovou: `status: refazer` e, em `observacao`, a correção objetiva ("o rótulo 'Checkout' saiu
+como 'Chekout'"). Imagem com texto é refeita por edição pontual com o modelo Pro; sem texto, é
+gerada de novo. Depois de 3 tentativas o script descarta a imagem e o estudo segue sem ela.
+
 ## 8. GEO: escrever para ser citado por IA (ChatGPT, Gemini, AI Overviews/AI Mode, Perplexity, Claude)
 
 Motores de resposta não leem o artigo inteiro: eles recortam **trechos** que respondem bem a uma

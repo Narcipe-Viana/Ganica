@@ -1,0 +1,28 @@
+# Modelo de manifesto de imagens de um estudo (copie para editorial/imagens/<slug>.yml).
+# Este arquivo é ignorado pelo gerador (o nome MODELO.yml é pulado).
+#
+# Fluxo: a automação escreve o manifesto com status "pendente" e põe no artigo, em linha
+# própria, o marcador <!-- imagem:ID --> onde cada imagem entra. O push deste arquivo em main
+# dispara o workflow "Gerar imagens", que chama o Nano Banana (Gemini API), salva o WebP em
+# src/assets/img/estudos/<pasta>/ e muda o status para "gerada". A automação revisa cada
+# imagem (status "aprovada" ou "refazer" com a correção em "observacao") e, no fim, roda
+# `python3 scripts/imagens.py inserir <slug>`, que troca os marcadores pelas imagens aprovadas.
+#
+# Status: pendente -> gerada -> aprovada | refazer (volta para gerada) | descartada | erro
+# O identidade.txt é colado sozinho no fim de cada prompt; não repita o bloco aqui.
+
+slug: exemplo-de-estudo          # igual ao slug do artigo (src/artigos/<slug>.md)
+pasta: exemplo                   # vira src/assets/img/estudos/<pasta>/
+imagens:
+  - id: capa                     # usado no marcador <!-- imagem:capa -->
+    arquivo: exemplo-funil-de-conversao-capa   # sem extensão; tema + palavra-chave, minúsculas e hífens
+    proporcao: "16:9"            # 1:1, 4:5, 3:2, 16:9 (outras da API também valem)
+    texto_na_imagem: false       # true quando o prompt pede textos EXATOS
+    alt: "Ilustração de um funil de vendas com perdas em etapas diferentes do e-commerce"
+    legenda: "Imagem: Ganica."
+    prompt: |
+      Uma ilustração 3D minimalista e elegante de um funil de vidro fosco, em ângulo de três
+      quartos, sobre fundo off-white levemente esverdeado. ... Nenhum texto, nenhum logotipo.
+    status: pendente
+    tentativas: 0
+    observacao: ""
