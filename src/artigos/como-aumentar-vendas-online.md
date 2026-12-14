@@ -101,24 +101,31 @@ A recompra, a última alavanca, já faz parte do hábito do brasileiro. Segundo 
 
 ## Por onde começar para vender mais?
 
-Comece pela alavanca mais fraca, e descubra qual é antes de gastar com qualquer ação. Os números estão no Google Analytics 4 (GA4), a ferramenta gratuita do Google que mede o que acontece no site, e no painel da sua plataforma de loja.
+Comece pela alavanca mais fraca da sua loja, e o caminho para descobrir qual é ela tem três etapas: levantar os quatro números, comparar cada um com uma referência e escolher um só para atacar primeiro. Essa ordem importa porque quem decide vender mais costuma partir da ação que está à mão, como um anúncio, uma promoção ou um site novo. Só que, sem saber qual número está fraco, essa ação pode mirar o lugar errado e gastar dinheiro sem mudar a venda.
 
-1. **Anote as visitas do mês** no GA4, em Relatórios, Aquisição, Aquisição de tráfego. Ali elas aparecem separadas por origem: busca gratuita do Google, anúncios, redes sociais, e-mail e acesso direto (quem digitou o endereço da loja).
-2. **Calcule a taxa de conversão:** pedidos divididos por visitas, vezes 100. Faça a conta separada para celular e computador.
-3. **Calcule o ticket médio:** faturamento dividido pelo número de pedidos.
-4. **Veja a recompra:** dos clientes que compraram há um ano, quantos compraram de novo? A maioria das plataformas mostra isso no relatório de clientes.
-5. **Compare cada número com o mesmo mês do ano passado.** O que caiu, ou o que nunca subiu, é por onde começar.
+**Primeira etapa: levantar os números.** Todos eles estão no Google Analytics 4 (GA4), a ferramenta gratuita do Google que mede o que acontece no site, e no painel da sua plataforma de loja. Use o mesmo mês para os quatro, para que a comparação seja justa.
 
-| Sinal nos seus números | Alavanca fraca |
+1. **Visitas:** no GA4, em Relatórios, Aquisição, Aquisição de tráfego. Ali elas aparecem separadas por origem: busca gratuita do Google, anúncios, redes sociais, e-mail e acesso direto (quem digitou o endereço da loja).
+2. **Taxa de conversão:** pedidos divididos por visitas, vezes 100. Faça a conta separada para celular e computador, porque é nessa separação que o problema costuma aparecer.
+3. **Ticket médio:** faturamento dividido pelo número de pedidos.
+4. **Recompra:** dos clientes que compraram há um ano, quantos compraram de novo? A maioria das plataformas mostra isso no relatório de clientes.
+
+**Segunda etapa: comparar cada número com uma referência.** Um número sozinho não diz se está bom ou ruim; ele só ganha sentido ao lado de outro. Por isso, compare cada um com o mesmo mês do ano passado, que tira o efeito da época do ano, e compare a conversão do celular com a do computador, que mostra se o site funciona para quem compra pelo telefone. A tabela abaixo traduz cada sinal na alavanca fraca e aponta a seção deste guia que trata dela.
+
+| Sinal nos seus números | Alavanca fraca e onde agir |
 |---|---|
-| Visitas menores que no mesmo mês do ano passado | Visitas |
-| Conversão no celular bem abaixo da do computador | Taxa de conversão |
-| Ticket médio parado ou caindo | Ticket médio |
-| Poucos clientes de um ano atrás compraram de novo | Recompra |
+| Visitas menores que no mesmo mês do ano passado | Visitas: ver "Como atrair mais visitantes que compram?" |
+| Conversão no celular bem abaixo da do computador, ou conversão em queda | Conversão: ver "Como fazer mais visitantes comprarem?" e a seção sobre carrinho e checkout |
+| Ticket médio parado ou caindo, enquanto os custos sobem | Ticket médio: ver "Como aumentar o ticket médio sem dar desconto?" |
+| Poucos clientes de um ano atrás compraram de novo | Recompra: ver "Como fazer o cliente comprar de novo?" |
 
 *Leitura da Ganica.*
 
-Nessa ordem, há um erro comum. É um padrão que encontramos com frequência em diagnósticos: marcas que cresceram pela busca gratuita do Google e por acesso direto decidem comprar anúncios e pagam para levar visitantes a páginas que ainda não convertem bem. A ordem certa é corrigir os problemas óbvios do caminho de compra e só então aumentar a verba.
+**Terceira etapa: escolher uma alavanca e medir o resultado.** Se mais de um número estiver fraco, comece pela conversão, porque ela multiplica tudo o que vem depois: cada visita nova, paga ou gratuita, rende mais quando a loja converte melhor. Em seguida, mude uma coisa por vez e meça o mesmo número de novo depois de algumas semanas, para saber se a mudança funcionou.
+
+Um exemplo hipotético mostra as três etapas juntas. Uma loja compara novembro com o novembro anterior e vê que as visitas cresceram 20%, o ticket médio ficou parado e a recompra se manteve. A conversão, porém, é de 2% no computador e de 0,8% no celular. A leitura é clara: as visitas estão chegando, e a venda se perde no celular. Por isso, a decisão dessa loja não é comprar mais anúncio, e sim fazer uma compra completa pelo celular, corrigir o que travar e acompanhar a conversão do celular nas semanas seguintes.
+
+Esse exemplo também mostra o erro mais comum nessa ordem. É um padrão que encontramos com frequência em diagnósticos: marcas que cresceram pela busca gratuita do Google e por acesso direto decidem comprar anúncios e pagam para levar visitantes a páginas que ainda não convertem bem. Ao fim das três etapas, você deve conseguir completar uma frase simples: "o número mais fraco da minha loja é este, e vou começar por esta seção". As próximas seções do guia mostram o que fazer em cada caso.
 
 ## Como atrair mais visitantes que compram?
 
@@ -143,6 +150,8 @@ Mais visitantes compram quando a loja tira as dúvidas e os obstáculos do camin
 - **Atendimento na hora da dúvida:** um chat ou um WhatsApp que responde rápido tira a dúvida no momento em que o cliente está decidindo. A seção sobre WhatsApp, mais abaixo, mostra como fazer isso sem perder a medição.
 - **Confiança:** CNPJ, endereço, política de troca e atendimento fáceis de achar. Quem desconfia procura esses dados, muitas vezes no [rodapé da loja](/rodape-ecommerce-confianca-saude.html).
 - **Etapa por etapa:** veja em qual passo da compra as pessoas param (produto, carrinho, pagamento). Esse caminho de passos é o que se chama de funil. Às vezes a perda está [numa etapa só do celular](/conversao-checkout-mobile-funil-por-dispositivo.html), e redesenhar o site inteiro ataca o lugar errado.
+
+Com a compra-teste e essa lista em mãos, o próximo passo é transformar as anotações em fila de trabalho. Corrija primeiro o que aparece mais cedo no caminho de compra, porque um problema na página de produto impede o cliente de chegar ao carrinho. Depois de cada correção, acompanhe a conversão do celular por algumas semanas: se ela subir, siga para o próximo item; se não mudar, o problema está em outra etapa.
 
 ## Por que tanta gente desiste no carrinho e no checkout?
 
@@ -171,6 +180,8 @@ No Brasil, o recado é o mesmo. Na pesquisa E-Consumidor, citada no NuvemCommerc
 4. **Recuperação de carrinho abandonado.** Quem deixou produtos no carrinho e autorizou contato pode receber um lembrete por e-mail ou WhatsApp. Segundo o NuvemCommerce 2026, 35% dos lojistas pesquisados usam esse recurso.
 5. **Nada que distraia no último passo.** Um [campo de cupom](/campo-de-cupom-checkout-ecommerce.html) em destaque, por exemplo, pode mandar o cliente procurar desconto fora da loja.
 
+Para saber se essas correções funcionaram, acompanhe a parte dos carrinhos que vira pedido, separada entre celular e computador. Se essa taxa subir depois das mudanças, o checkout deixou de ser o gargalo, e a próxima alavanca da lista passa a ser a prioridade.
+
 ## Como aumentar o ticket médio sem dar desconto?
 
 O ticket médio sobe quando a loja ajuda o cliente a comprar o que ele já ia precisar, sem empurrar o que ele não quer. Ticket médio é o valor médio de cada compra, e a resposta da IA do Google cita quatro formas de elevá-lo: kits, venda cruzada, versão superior e oferta no fechamento.
@@ -180,6 +191,8 @@ O ticket médio sobe quando a loja ajuda o cliente a comprar o que ele já ia pr
 - **Oferta no fechamento (order bump):** é um item extra, de preço baixo, que entra no pedido com um clique na tela de pagamento. Use com cuidado, porque qualquer distração no último passo pode custar o pedido inteiro.
 - **Kits pela necessidade:** junte produtos pelo objetivo de quem compra, como um kit para quem começa a treinar, e não por sobra de estoque.
 - **Frete grátis a partir de um valor:** escolha um valor um pouco acima do ticket médio atual e mostre no carrinho quanto falta para chegar lá. Teste e acompanhe a margem, que é o que sobra de cada venda depois dos custos.
+
+Escolha uma dessas táticas por vez, comece pelos produtos que mais vendem e compare o ticket médio e a margem das semanas seguintes com as anteriores. Ticket maior com margem menor não é ganho: é desconto disfarçado.
 
 ## Como fazer o cliente comprar de novo?
 
@@ -201,6 +214,8 @@ O WhatsApp aumenta as vendas quando entra em momentos certos da compra: na dúvi
 2. **Catálogo no aplicativo.** O WhatsApp Business permite montar um [catálogo](https://blog.whatsapp.com/introducing-catalogs-for-small-businesses?lang=pt) com foto, preço e descrição de cada produto, o que ajuda quem atende a responder com o item certo.
 3. **Lembrete de carrinho, só com permissão.** A mensagem de carrinho abandonado vai para quem autorizou o contato, como explica a seção sobre o checkout.
 4. **Medição de cada conversa.** Venda fechada no WhatsApp costuma não aparecer no Google Analytics. Por isso, registre a origem de cada conversa e marque o pedido com essa origem na plataforma; sem isso, o canal parece pior ou melhor do que é.
+
+Com a origem registrada, dá para responder à pergunta que importa: quanto o WhatsApp vende, e não só quantas conversas recebe. Se o canal vende bem, vale levar o botão de dúvida para mais páginas; se recebe muitas conversas e vende pouco, o problema está na resposta, e o roteiro de atendimento é o que precisa mudar.
 
 ## O que mais vende no e-commerce hoje?
 
@@ -239,6 +254,8 @@ O que os dados mostram é outra coisa: o cliente desiste por falta de informaç�
 
 Prometer só o que a loja cumpre também é obrigação legal. O [Código de Defesa do Consumidor](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm), no artigo 49, já garante ao cliente sete dias para desistir de uma compra feita fora da loja física, então uma política de troca mais generosa precisa dizer o que oferece além disso.
 
+Na prática, abra a página dos produtos que mais vendem e troque cada frase vaga por uma informação que o cliente consiga conferir. Depois, acompanhe a conversão dessas páginas nas semanas seguintes: é ela que diz se as novas frases tiraram as dúvidas.
+
 ## Como vender mais online começando do zero e sem gastar?
 
 Quem está começando consegue avançar muito só com técnicas gratuitas, desde que siga uma ordem: primeiro garantir que a loja vende para quem chega, depois buscar mais visitas. Gratuito, nesse caso, quer dizer sem verba de mídia, porque cada passo ainda pede tempo.
@@ -252,6 +269,8 @@ Quem está começando consegue avançar muito só com técnicas gratuitas, desde
 7. **Peça permissão para manter contato** e use essa lista para avisar reposições e novidades.
 
 Esses passos são os mesmos para quem vende numa loja física e quer usar a internet como vitrine. A diferença é que, nesse caso, a conversão acontece no balcão, e o trabalho online é trazer a pessoa certa até a porta.
+
+Quando esses passos estiverem feitos, volte à seção "Por onde começar para vender mais?" e refaça as três etapas. A partir daí, a loja já tem números para comparar, e a decisão sobre onde investir, inclusive em anúncio, passa a ser feita com dados.
 
 ## O que ainda não sabemos
 
