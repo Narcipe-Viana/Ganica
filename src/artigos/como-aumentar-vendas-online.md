@@ -2,58 +2,67 @@
 title: "Como aumentar as vendas online? Descubra primeiro onde a sua loja perde venda"
 seo_title: "Como aumentar as vendas online: o método em 4 alavancas"
 og_title: "Como aumentar as vendas online: descubra primeiro onde a sua loja perde venda"
-description: "Como aumentar vendas online: descubra qual das 4 alavancas está fraca (visitas, conversão, ticket médio ou recompra). Método simples, com dados do Brasil."
-twitter_description: "Venda online é uma multiplicação de quatro números. O método simples para achar o mais fraco na sua loja e saber o que fazer primeiro."
+description: "Como aumentar vendas online: ache a alavanca mais fraca da sua loja e corrija checkout, frete, ticket médio e recompra. Método simples, com dados do Brasil."
+twitter_description: "Venda online é uma multiplicação de quatro números. O método para achar o mais fraco na sua loja e saber o que fazer primeiro, do checkout ao WhatsApp."
 slug: como-aumentar-vendas-online
 date: '2026-11-04'
 hora: "19:37"
-updated: '2026-11-04'
+updated: '2026-12-14'
 rascunho: false
 breadcrumb: Como aumentar as vendas online
 secao: E-commerce
 card_kicker: "Guia · Vendas online"
 card_destaque: "4 alavancas, 1 conta"
 card_titulo: "Como aumentar as vendas online? Descubra primeiro onde a sua loja perde venda."
-card_resumo: "Toda venda online é a multiplicação de quatro números: visitas, conversão, ticket médio e recompra. O guia mostra como achar o mais fraco na sua loja e o que fazer primeiro, em linguagem simples."
+card_resumo: "Toda venda online é a multiplicação de quatro números: visitas, conversão, ticket médio e recompra. O guia mostra como achar o mais fraco na sua loja e o que fazer primeiro, do checkout ao WhatsApp."
 tags_artigo:
   - vendas online
   - CRO
   - e-commerce Brasil
   - conversão
+  - checkout
 keywords:
   - aumentar vendas online
   - como aumentar as vendas online
-  - como vender mais na internet
-  - aumentar vendas loja virtual
-  - taxa de conversão e-commerce
+  - como aumentar as vendas no e-commerce
+  - como aumentar as vendas pelo WhatsApp
+  - o que mais vende no e-commerce
+  - técnicas de vendas online gratuitas
 sobre:
   - Vendas online
   - Otimização de conversão (CRO)
   - E-commerce no Brasil
-resposta_curta: "Para aumentar as vendas online, descubra primeiro qual destes quatro números está fraco na sua loja: visitas, taxa de conversão, ticket médio ou recompra. A venda é a multiplicação deles. Melhore o mais fraco antes de comprar mais anúncios: anúncio leva gente a uma loja que talvez não esteja pronta para vender. Os números estão no Google Analytics e na sua plataforma."
-deck: "Quase todo guia sobre o tema traz uma lista de 7 a 25 dicas, sem dizer por qual começar. Este mostra a conta que está por trás de toda venda online, como achar o número mais fraco da sua loja e o que fazer com ele, sem jargão."
+resposta_curta: "Para aumentar as vendas online, descubra primeiro qual destes quatro números está fraco na sua loja: visitas, taxa de conversão, ticket médio ou recompra. A venda é a multiplicação deles. Quando o problema é a conversão, o ganho mais rápido está em quem já visita a loja: frete visível cedo, compra sem cadastro obrigatório, Pix fácil e lembrete de carrinho abandonado. Mais anúncio vem depois."
+deck: "Quase todo guia sobre o tema traz uma lista de dicas sem dizer por qual começar. Este mostra a conta que está por trás de toda venda online, como achar o número mais fraco da sua loja e o que fazer com ele, do checkout ao WhatsApp."
 resumo:
   - "Venda online é uma multiplicação: as **visitas** que **convertem** viram clientes, e cada cliente compra **algumas vezes** com um **ticket médio**. Melhorar o número mais fraco rende mais do que mexer em tudo ao mesmo tempo."
   - "Num exemplo simples da Ganica, melhorar **10%** em cada uma das quatro alavancas faz a venda crescer cerca de **46%**, e não 40%, porque os ganhos se multiplicam."
-  - "O cliente online brasileiro já compra várias vezes: segundo a Abiacom, foram **438,9 milhões** de pedidos para **94,2 milhões** de compradores em 2025, cerca de **4,7 pedidos** por pessoa no ano."
-  - "O celular é a porta de entrada: segundo a TIC Domicílios 2025, **65%** dos usuários de internet no Brasil acessavam a rede só pelo celular."
-  - "O Pix foi o meio que mais movimentou dinheiro no e-commerce brasileiro em 2025, com **42%** do valor, segundo o Global Payments Report 2026."
+  - "O carrinho é onde a venda quase pronta se perde: a taxa média de abandono documentada pela Baymard é de **70,22%**, e o motivo mais citado é o custo extra, como o frete, que aparece tarde demais."
+  - "Por isso o checkout precisa falar a língua do comprador brasileiro, que já paga mais com Pix do que com cartão: **42%** do valor do e-commerce em 2025, segundo o Global Payments Report 2026."
+  - "Depois da primeira venda, a recompra decide o crescimento: segundo a Abiacom, foram **438,9 milhões** de pedidos para **94,2 milhões** de compradores em 2025, cerca de **4,7 pedidos** por pessoa no ano."
 faq:
   - pergunta: "Qual é uma boa taxa de conversão para loja virtual?"
     resposta: "Não existe um número bom para todo mundo, porque a taxa muda com o tipo de produto, o preço e a origem das visitas. A comparação mais útil é com a própria loja: a mesma taxa no mês anterior, no mesmo mês do ano passado e separada entre celular e computador. Se a taxa caiu ou o celular converte muito menos, ali está o trabalho."
-  - pergunta: "Quanto tempo leva para aumentar as vendas online?"
-    resposta: "Depende da alavanca. Ajustes de conversão, como mostrar o frete na página do produto ou simplificar o pagamento, podem aparecer nas vendas em poucas semanas. Conteúdo e SEO costumam levar meses para trazer visitas, e a recompra se constrói ao longo do ano."
   - pergunta: "Vale a pena investir em tráfego pago para vender mais?"
     resposta: "Vale quando a loja já converte bem quem chega. Se a taxa de conversão está baixa, o anúncio leva mais gente para o mesmo problema, e o custo de cada venda sobe. Na leitura da Ganica, primeiro se corrige o caminho de compra e depois se aumenta a verba."
   - pergunta: "É melhor vender em marketplace ou em loja própria?"
     resposta: "Muitas lojas usam os dois. O marketplace traz visitas que já querem comprar, mas cobra comissão e fica com o relacionamento com o cliente. A loja própria exige trazer as visitas, mas permite falar de novo com quem comprou, que é onde mora a recompra."
-fontes: "Abiacom: faturamento, pedidos, ticket médio e compradores do e-commerce brasileiro em 2025, conforme o Mundo do Marketing, fevereiro de 2026 (a divulgação não descreve o método). TIC Domicílios 2025, Cetic.br/NIC.br, principais resultados, usuários de internet. Global Payments Report 2026 (Worldpay e Global Payments), participação do Pix e do cartão de crédito no e-commerce brasileiro em 2025, conforme o Portal Tela, maio de 2026. Milliseconds Make Millions, estudo da 55 e da Deloitte para o Google, com 37 sites dos Estados Unidos e da Europa e mais de 30 milhões de sessões no fim de 2019, publicado no web.dev. Lei 13.709/2018 (LGPD). Análise das dez páginas citadas pela Visão geral da IA do Google para a consulta \"como aumentar as vendas online\", feita pela Ganica em novembro de 2026. O exemplo da loja com 10 mil visitas é hipotético. Os cálculos de 46% e de 4,7 pedidos por comprador são da Ganica. A imagem é da Ganica."
+  - pergunta: "Como aumentar as vendas de uma loja física com a internet?"
+    resposta: "A conta é a mesma da loja virtual: quantas pessoas passam pela porta, quantas compram, quanto gastam e quantas voltam. A internet ajuda nas duas pontas. Antes da visita, o catálogo no WhatsApp e as listagens gratuitas do Google mostram o produto a quem está perto; depois da compra, o contato autorizado do cliente permite chamá-lo de volta."
+  - pergunta: "Esse método serve para quem vende como afiliado ou infoproduto?"
+    resposta: "Serve em parte. Quem vende curso ou produto digital por plataformas como Hotmart e Kiwify também depende de visitas, conversão, ticket e recompra, mas não tem frete nem estoque. Por isso o checkout pesa ainda mais, e a recompra vem de um segundo produto que continue o primeiro."
+fontes: "Abiacom: faturamento, pedidos, ticket médio e compradores do e-commerce brasileiro em 2025, conforme o Mundo do Marketing, fevereiro de 2026 (a divulgação não descreve o método). TIC Domicílios 2025, Cetic.br/NIC.br, principais resultados, usuários de internet. Global Payments Report 2026 (Worldpay e Global Payments), participação do Pix e do cartão de crédito no e-commerce brasileiro em 2025, conforme o Portal Tela, maio de 2026. Baymard Institute: taxa média de abandono de carrinho (média de 50 estudos publicados entre 2006 e 2025) e motivos de abandono em pesquisa com compradores dos Estados Unidos, página consultada em dezembro de 2026. NuvemCommerce 2026 (Nuvemshop): faturamento por segmento das lojas da plataforma em 2025, uso do Pix, do WhatsApp e da recuperação de carrinho entre os lojistas (pesquisa com mais de 1.500 lojistas entre outubro e dezembro de 2025, mais dados de vendas da plataforma) e motivo de abandono citado na pesquisa E-Consumidor. Blog oficial do Google Brasil, outubro de 2020: listagens gratuitas no Google Shopping. Blog oficial do WhatsApp: catálogo no WhatsApp Business. Milliseconds Make Millions, estudo da 55 e da Deloitte para o Google, com 37 sites dos Estados Unidos e da Europa e mais de 30 milhões de sessões no fim de 2019, publicado no web.dev. Lei 13.709/2018 (LGPD) e Lei 8.078/1990 (Código de Defesa do Consumidor, art. 49). Análise das dez páginas citadas pela Visão geral da IA do Google para a consulta \"como aumentar as vendas online\", feita pela Ganica em novembro de 2026, e leitura da resposta da IA do Google e das buscas relacionadas em dezembro de 2026. O exemplo da loja com 10 mil visitas e os exemplos de frases da tabela são hipotéticos. Os cálculos de 46% e de 4,7 pedidos por comprador são da Ganica. A imagem é da Ganica."
 fontes_urls:
   - "E-commerce brasileiro fatura R$ 235,5 bilhões em 2025, dados da Abiacom (Mundo do Marketing) | https://mundodomarketing.com.br/e-commerce-brasileiro-cresce-15-3-e-fatura-r-235-5-bilhoes-em-2025"
   - "TIC Domicílios 2025, principais resultados (Cetic.br/NIC.br, PDF) | https://cetic.br/media/analises/tic_domicilios_2025_principais_resultados.pdf"
   - "Pix atinge 42% dos pagamentos online no Brasil, Global Payments Report 2026 (Portal Tela) | https://www.portaltela.com/economia/2026/05/25/pix-atinge-42-dos-pagamentos-online-no-brasil/"
+  - "Cart Abandonment Rate Statistics (Baymard Institute) | https://baymard.com/lists/cart-abandonment-rate"
+  - "NuvemCommerce 2026, relatório do e-commerce (Nuvemshop, PDF) | https://site.nuvemshop.com.br/hubfs/%5BBR%5D%20Descarreg%C3%A1veis/NuvemCommerce%202026.pdf"
+  - "Google Shopping: varejistas podem exibir produtos gratuitamente (Blog do Google Brasil) | https://blog.google/intl/pt-br/produtos/explore-e-encontre-respostas/google-shopping-agora-varejistas-podem-exibir-produtos-gratuitamente/"
+  - "Catálogos para pequenas empresas (Blog do WhatsApp) | https://blog.whatsapp.com/introducing-catalogs-for-small-businesses?lang=pt"
   - "Milissegundos, ganhe milhões, estudo da Deloitte para o Google (web.dev) | https://web.dev/case-studies/milliseconds-make-millions?hl=pt-br"
   - "Lei nº 13.709/2018, Lei Geral de Proteção de Dados (Planalto) | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  - "Lei nº 8.078/1990, Código de Defesa do Consumidor (Planalto) | https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
 cta_titulo: "Quer saber qual alavanca está travando a sua loja?"
 cta_texto: "A conta é a mesma para todo mundo; o número mais fraco muda de loja para loja. Um diagnóstico de CRO mostra qual é o seu e o que vale corrigir primeiro, com os seus dados."
 autor_texto: "Sou consultor de CRO focado em e-commerce, com trabalho direto em estrutura de analytics (GTM, GA4, Looker Studio) e auditoria comportamental. Este guia parte de uma ideia simples: primeiro achar onde a loja perde venda, depois decidir o que fazer."
@@ -61,13 +70,15 @@ autor_texto: "Sou consultor de CRO focado em e-commerce, com trabalho direto em 
 
 ## Como aumentar as vendas online?
 
-Para aumentar vendas online, descubra primeiro qual parte da sua loja está fraca e comece por ela. Toda venda pela internet depende de quatro números: quantas pessoas visitam a loja, quantas delas compram, quanto cada uma gasta e quantas voltam a comprar. Se um desses números está baixo, nenhuma dica genérica resolve até ele melhorar.
+Para aumentar vendas online, descubra primeiro qual parte da sua loja está fraca e comece por ela. Toda venda pela internet depende de quatro números: quantas pessoas visitam a loja, quantas delas compram, quanto cada uma gasta e quantas voltam a comprar. Enquanto um desses números estiver baixo, nenhuma dica genérica resolve o problema.
 
-A Ganica leu as dez páginas que a Visão geral da IA do Google cita para essa pergunta. Quase todas trazem listas de 7 a 25 dicas, e só uma sugere por onde começar. Também é comum usar números de outros países ou sem fonte. Este guia propõe outra ordem: primeiro a conta, depois o diagnóstico com números e, por fim, o que fazer em cada caso.
+Quem faz essa pergunta no Google hoje recebe uma resposta pronta da IA do buscador, organizada em três frentes: destravar o checkout, aumentar o ticket médio e atrair um público que volte a comprar. As três frentes estão certas, só que chegam como lista, sem dizer qual delas vem primeiro na sua loja. A Ganica também leu as dez páginas que a IA do Google cita para essa pergunta, e o padrão se repete: de 7 a 25 dicas, quase sempre sem ordem e com números de outros países ou sem fonte.
+
+Este guia faz o caminho inverso. Primeiro, mostra a conta que está por trás de toda venda online. Depois, ensina a achar o número mais fraco com os dados que você já tem e diz o que fazer em cada caso, da página de produto ao WhatsApp. No fim, responde às dúvidas que mais aparecem junto com essa busca: o que mais vende na internet, se existem palavras que vendem e como começar sem gastar.
 
 ## Quais são as quatro alavancas das vendas online?
 
-As quatro alavancas são visitas, taxa de conversão, ticket médio e recompra, e a venda é a multiplicação delas. Alavanca, aqui, é um número que, quando sobe, puxa a venda junto. Numa conta simplificada do ano: as visitas que viram compra formam os clientes, cada cliente faz um certo número de pedidos (a recompra) e cada pedido vale o ticket médio.
+As quatro alavancas são visitas, taxa de conversão, ticket médio e recompra, e a venda é a multiplicação delas. Alavanca, aqui, é um número que, quando sobe, puxa a venda junto. Numa conta simplificada do ano, as visitas que viram compra formam os clientes, cada cliente faz um certo número de pedidos (a recompra) e cada pedido vale o ticket médio.
 
 | Alavanca | O que significa, em palavras simples |
 |---|---|
@@ -78,11 +89,13 @@ As quatro alavancas são visitas, taxa de conversão, ticket médio e recompra, 
 
 *Leitura da Ganica.*
 
-Um exemplo hipotético ajuda. Uma loja com 10 mil visitas no mês, que converte 1,5% delas, tem 150 pedidos. Com ticket médio de R$ 200, vende R$ 30 mil. Se a conversão subir para 2%, a mesma loja passa a vender R$ 40 mil, sem gastar nada a mais com anúncio.
+As três frentes da resposta do Google cabem nessa conta. Atrair público mexe nas visitas, destravar o checkout mexe na conversão, e as outras duas frentes são o ticket médio e a recompra. A diferença é que, vistas como multiplicação, as frentes deixam de ser uma lista e passam a ter uma ordem.
+
+Um exemplo hipotético ajuda a enxergar essa ordem. Uma loja com 10 mil visitas no mês, que converte 1,5% delas, tem 150 pedidos. Com ticket médio de R$ 200, essa loja vende R$ 30 mil. Se a conversão subir para 2%, a mesma loja passa a vender R$ 40 mil, sem gastar nada a mais com anúncio.
 
 Como os números se multiplicam, pequenas melhorias somadas viram uma grande. Num exemplo simples da Ganica, melhorar 10% em cada uma das quatro alavancas faz a venda crescer cerca de 46%, e não 40%, porque cada ganho multiplica o anterior. Na vida real as alavancas se influenciam, então o número serve para mostrar a ideia, não como previsão.
 
-O cliente online brasileiro já compra mais de uma vez. Segundo a [Abiacom](https://mundodomarketing.com.br/e-commerce-brasileiro-cresce-15-3-e-fatura-r-235-5-bilhoes-em-2025), o e-commerce teve 438,9 milhões de pedidos e 94,2 milhões de compradores em 2025, com ticket médio de R$ 536,60. Pela conta da Ganica, são cerca de 4,7 pedidos por comprador no ano. A recompra existe; a pergunta é se ela acontece na sua loja ou na do concorrente.
+A recompra, a última alavanca, já faz parte do hábito do brasileiro. Segundo a [Abiacom](https://mundodomarketing.com.br/e-commerce-brasileiro-cresce-15-3-e-fatura-r-235-5-bilhoes-em-2025), o e-commerce teve 438,9 milhões de pedidos e 94,2 milhões de compradores em 2025, com ticket médio de R$ 536,60. Pela conta da Ganica, são cerca de 4,7 pedidos por comprador no ano. A recompra existe; a pergunta é se ela acontece na sua loja ou na do concorrente.
 
 ![As quatro alavancas das vendas online: visitas, taxa de conversão, ticket médio e recompra, com exemplo de loja e efeito de melhorar 10% em cada uma](/assets/img/estudos/aumentar-vendas-online/quatro-alavancas.png "Imagem: Ganica. Exemplo hipotético, com cálculo da Ganica.")
 
@@ -105,54 +118,143 @@ Comece pela alavanca mais fraca, e descubra qual é antes de gastar com qualquer
 
 *Leitura da Ganica.*
 
-Há um erro comum nessa ordem. É um padrão que encontramos com frequência em diagnósticos: marcas que cresceram pela busca gratuita do Google e por acesso direto decidem comprar anúncios e pagam para levar visitantes a páginas que ainda não convertem bem. A ordem certa é corrigir os problemas óbvios do caminho de compra e só então aumentar a verba.
+Nessa ordem, há um erro comum. É um padrão que encontramos com frequência em diagnósticos: marcas que cresceram pela busca gratuita do Google e por acesso direto decidem comprar anúncios e pagam para levar visitantes a páginas que ainda não convertem bem. A ordem certa é corrigir os problemas óbvios do caminho de compra e só então aumentar a verba.
 
 ## Como atrair mais visitantes que compram?
 
-Atrair mais visitantes só ajuda quando eles chegam com vontade de comprar o que você vende. Mil visitas de quem procura "presente para pai que gosta de café" valem mais do que dez mil de quem viu um vídeo engraçado e saiu.
+Atrair mais visitantes só ajuda quando eles chegam com vontade de comprar o que você vende. Mil visitas de quem procura "presente para pai que gosta de café" valem mais do que dez mil de quem viu um vídeo engraçado e saiu. Por isso, cada canal abaixo deve ser medido pelas vendas que traz, e não só pelas visitas.
 
 - **Busca do Google (SEO):** SEO é o trabalho de fazer a loja aparecer de graça na busca. Comece pelas páginas de categoria e de produto, com nomes que as pessoas realmente digitam e descrições que respondem às dúvidas de quem vai comprar.
+- **Google Shopping sem pagar:** desde outubro de 2020, segundo o [Blog do Google Brasil](https://blog.google/intl/pt-br/produtos/explore-e-encontre-respostas/google-shopping-agora-varejistas-podem-exibir-produtos-gratuitamente/), lojas brasileiras podem aparecer na aba Shopping sem comprar anúncio. Para isso, os produtos precisam estar cadastrados no Google Merchant Center, a ferramenta gratuita do Google para catálogos de lojas.
 - **Anúncios:** anúncios no Google e nas redes trazem visitas rápido, mas cada clique custa. Comece pelas buscas com intenção clara, como o nome do produto, e meça o custo de cada venda, não só o de cada clique.
 - **Marketplaces:** os marketplaces já têm gente procurando produtos, então funcionam como vitrine extra. Em troca, cobram comissão e ficam com o contato do cliente.
-- **Conteúdo e redes sociais:** mostrar o produto em uso e responder dúvidas reais ajuda a ser lembrado. É um caminho mais lento, que soma com o tempo.
+- **Conteúdo e redes sociais:** mostrar o produto em uso e responder dúvidas reais ajuda a marca a ser lembrada. É um caminho mais lento, que soma com o tempo.
 - **Datas comemorativas:** Black Friday, Natal e Dia das Mães concentram procura. Prepare com antecedência, como mostra o [guia de Natal e Ano Novo](/como-vender-mais-natal-ano-novo-ecommerce.html).
+
+Combinar canais funciona melhor do que apostar em um só, desde que cada um seja comparado pelo que vende. Na comparação, separe clientes novos de clientes que voltaram, porque o canal que parece campeão às vezes só recebe quem já comprava; a análise de [conversão por canal](/conversao-por-canal-novo-vs-recorrente.html) mostra como fazer essa separação.
 
 ## Como fazer mais visitantes comprarem?
 
 Mais visitantes compram quando a loja tira as dúvidas e os obstáculos do caminho, e o primeiro lugar para olhar é o celular. Segundo a [TIC Domicílios 2025](https://cetic.br/media/analises/tic_domicilios_2025_principais_resultados.pdf), do Cetic.br, 65% dos usuários de internet no Brasil acessavam a rede só pelo celular em 2025. Faça você mesmo uma compra completa pelo celular, do anúncio até o pagamento, e anote cada vez que travar.
 
 - **Velocidade:** página lenta faz o cliente desistir. Em um [estudo da Deloitte para o Google](https://web.dev/case-studies/milliseconds-make-millions?hl=pt-br), com sites dos Estados Unidos e da Europa, deixar o site móvel 0,1 segundo mais rápido esteve ligado a 8,4% mais conversão no varejo. No Brasil não há estudo público igual, mas a direção ajuda a priorizar.
-- **Frete e prazo antes do carrinho:** mostre o valor do frete e a data de entrega já na página do produto. Na leitura da Ganica, custo que só aparece no fim tende a fazer o cliente desistir, e vale testar se é o caso da sua loja.
-- **Pagamento que o cliente prefere:** segundo o [Global Payments Report 2026](https://www.portaltela.com/economia/2026/05/25/pix-atinge-42-dos-pagamentos-online-no-brasil/), o Pix teve 42% do valor pago no e-commerce brasileiro em 2025, e o cartão de crédito, 40%. O relatório é de empresas de pagamento (Worldpay e Global Payments), divulgado pela imprensa. Pix fácil de copiar e parcelamento claro no cartão cobrem a maior parte das compras.
-- **Produto bem mostrado:** fotos de vários ângulos, medidas, e uma descrição que responde às dúvidas mais comuns.
+- **Página de produto que responde:** fotos reais de vários ângulos, um vídeo curto do produto em uso, medidas e uma descrição que responde às dúvidas mais comuns. O estudo sobre [estrutura da página de produto](/estrutura-pagina-de-produto-ecommerce.html) mostra a ordem dessas informações.
 - **Avaliações de clientes:** peça avaliação depois da entrega e mostre as notas na página do produto, inclusive as críticas respondidas.
-- **Atendimento antes da compra:** um WhatsApp que responde rápido tira a dúvida que impediria a venda.
+- **Atendimento na hora da dúvida:** um chat ou um WhatsApp que responde rápido tira a dúvida no momento em que o cliente está decidindo. A seção sobre WhatsApp, mais abaixo, mostra como fazer isso sem perder a medição.
 - **Confiança:** CNPJ, endereço, política de troca e atendimento fáceis de achar. Quem desconfia procura esses dados, muitas vezes no [rodapé da loja](/rodape-ecommerce-confianca-saude.html).
 - **Etapa por etapa:** veja em qual passo da compra as pessoas param (produto, carrinho, pagamento). Esse caminho de passos é o que se chama de funil. Às vezes a perda está [numa etapa só do celular](/conversao-checkout-mobile-funil-por-dispositivo.html), e redesenhar o site inteiro ataca o lugar errado.
 
+## Por que tanta gente desiste no carrinho e no checkout?
+
+A maior parte das desistências no carrinho tem motivos que a loja controla: custo que aparece tarde, frete caro, cadastro obrigatório e falta de confiança. Esse ponto merece atenção especial porque, quando chega ao carrinho, o cliente já escolheu o produto. Checkout, para deixar claro, é a sequência de telas em que o cliente informa entrega e pagamento para fechar o pedido.
+
+O tamanho da perda é grande. Segundo o [Baymard Institute](https://baymard.com/lists/cart-abandonment-rate), que reúne 50 estudos publicados entre 2006 e 2025, a taxa média de abandono de carrinho é de 70,22%. No Brasil, o [NuvemCommerce 2026](https://site.nuvemshop.com.br/hubfs/%5BBR%5D%20Descarreg%C3%A1veis/NuvemCommerce%202026.pdf), relatório da Nuvemshop, registra abandono médio de 77% a 80% nas lojas da plataforma, conforme o faturamento. Parte desse abandono é natural, de quem só estava pesquisando; o restante é a venda que a loja pode recuperar.
+
+Para separar uma parte da outra, o Baymard perguntou aos compradores dos Estados Unidos por que desistiram, deixando de fora quem só estava olhando. A tabela abaixo cruza os motivos mais citados com a correção que cabe à loja.
+
+| Motivo de desistência (quem citou) | O que a loja pode fazer |
+|---|---|
+| Custos extras altos, como frete e taxas (40%) | Mostrar o frete na página do produto, com cálculo pelo CEP |
+| Entrega lenta (20%) | Informar a data de chegada, e não só o prazo em dias |
+| Não confiou no site para usar o cartão (19%) | Deixar à vista CNPJ, meios de pagamento e política de troca |
+| Exigência de criar conta (18%) | Permitir a compra sem cadastro obrigatório |
+| Checkout longo ou complicado (17%) | Pedir só os dados necessários para entregar e cobrar |
+| Não conseguiu ver o total antes (12%) | Mostrar o valor total, com frete, já no carrinho |
+
+*Fonte: Baymard Institute, motivos de abandono entre compradores dos Estados Unidos, excluindo quem só estava olhando. Coluna de ações: leitura da Ganica.*
+
+No Brasil, o recado é o mesmo. Na pesquisa E-Consumidor, citada no NuvemCommerce 2026, o frete muito caro aparece como o principal motivo para desistir de uma compra online, com 57% das respostas. Por isso, a ordem de correção do checkout costuma ser esta:
+
+1. **Frete à vista desde a página do produto.** Um campo de CEP que mostra valor e data de entrega evita a surpresa no fim. Se for oferecer frete grátis, calcule o valor mínimo sobre a margem do produto, e não por imitação do concorrente.
+2. **Compra sem cadastro obrigatório.** Peça só o que é preciso para entregar e cobrar; a criação de conta pode ser oferecida depois do pedido.
+3. **Os meios de pagamento que o brasileiro usa.** Segundo o [Global Payments Report 2026](https://www.portaltela.com/economia/2026/05/25/pix-atinge-42-dos-pagamentos-online-no-brasil/), o Pix teve 42% do valor pago no e-commerce brasileiro em 2025, e o cartão de crédito, 40%. Nas lojas da Nuvemshop, o Pix ficou com 49% das transações. Pix fácil de copiar e parcelamento claro no cartão cobrem a maior parte das compras, como detalha o estudo sobre [desconto no Pix](/desconto-pix-ecommerce-friccao-checkout.html).
+4. **Recuperação de carrinho abandonado.** Quem deixou produtos no carrinho e autorizou contato pode receber um lembrete por e-mail ou WhatsApp. Segundo o NuvemCommerce 2026, 35% dos lojistas pesquisados usam esse recurso.
+5. **Nada que distraia no último passo.** Um [campo de cupom](/campo-de-cupom-checkout-ecommerce.html) em destaque, por exemplo, pode mandar o cliente procurar desconto fora da loja.
+
 ## Como aumentar o ticket médio sem dar desconto?
 
-O ticket médio sobe quando a loja ajuda o cliente a comprar o que ele já ia precisar, sem empurrar o que ele não quer. Ticket médio é o valor médio de cada compra.
+O ticket médio sobe quando a loja ajuda o cliente a comprar o que ele já ia precisar, sem empurrar o que ele não quer. Ticket médio é o valor médio de cada compra, e a resposta da IA do Google cita quatro formas de elevá-lo: kits, venda cruzada, versão superior e oferta no fechamento.
 
+- **Venda cruzada (cross-sell):** é sugerir o item que completa a compra, como a capa para o celular, na página do produto ou no carrinho. Funciona quando o complemento é óbvio para quem compra.
+- **Versão superior (up-sell):** é apresentar uma opção mais completa do mesmo produto. Diga em uma frase o que ela faz a mais, porque o cliente só sobe de faixa quando entende a diferença.
+- **Oferta no fechamento (order bump):** é um item extra, de preço baixo, que entra no pedido com um clique na tela de pagamento. Use com cuidado, porque qualquer distração no último passo pode custar o pedido inteiro.
 - **Kits pela necessidade:** junte produtos pelo objetivo de quem compra, como um kit para quem começa a treinar, e não por sobra de estoque.
-- **Complementos na hora certa:** sugira o item que completa a compra, como a capa para o celular, na página do produto ou no carrinho.
 - **Frete grátis a partir de um valor:** escolha um valor um pouco acima do ticket médio atual e mostre no carrinho quanto falta para chegar lá. Teste e acompanhe a margem, que é o que sobra de cada venda depois dos custos.
-- **Versão melhor, explicada:** quando há uma opção mais completa, diga em uma frase o que ela faz a mais. O cliente sobe de faixa quando entende a diferença.
 
 ## Como fazer o cliente comprar de novo?
 
-O cliente compra de novo quando a loja continua útil depois da entrega e tem um jeito permitido de falar com ele. A primeira venda pode ser a mais cara, quando veio de anúncio; as seguintes podem vir de um e-mail ou de uma mensagem.
+O cliente compra de novo quando a loja continua útil depois da entrega e tem um jeito permitido de falar com ele. A primeira venda pode ser a mais cara, quando veio de anúncio; as seguintes podem vir de um e-mail ou de uma mensagem, a um custo bem menor.
 
 1. **Peça o contato com permissão.** A [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) exige uma base legal, ou seja, um motivo previsto na lei, para usar dados pessoais. Para e-mail e WhatsApp de ofertas, o caminho seguro é o consentimento claro, separado da compra, com saída fácil.
 2. **Mande a mensagem que o cliente espera.** Confirmação, rastreio e, depois, a dica de uso do produto. Oferta só depois que a compra deu certo.
-3. **Recupere o carrinho abandonado.** Quem deixou produtos no carrinho e autorizou contato pode receber um lembrete por e-mail ou WhatsApp no mesmo dia.
-4. **Lembre na hora da reposição.** Produtos que acabam, como cosméticos ou ração, têm um ciclo; avise perto dele.
+3. **Lembre na hora da reposição.** Produtos que acabam, como cosméticos ou ração, têm um ciclo; avise perto dele.
+4. **Reconheça quem volta.** Programa de pontos, frete melhor ou acesso antecipado para quem já comprou funcionam quando o benefício é simples de entender e cabe na margem.
 5. **Separe novos de recorrentes nos relatórios.** É outro padrão que encontramos em diagnósticos: o canal que parece campeão muitas vezes só tem mais clientes antigos. Saber quem é novo e quem voltou muda onde vale investir.
 
 Quando a recompra sobe, a loja cresce sem depender só de mais visitas. É o que mostra a análise de [receita por cliente](/crescimento-ecommerce-brasil-receita-por-cliente.html) do e-commerce brasileiro.
 
+## Como aumentar as vendas pelo WhatsApp?
+
+O WhatsApp aumenta as vendas quando entra em momentos certos da compra: na dúvida antes de pagar, no carrinho abandonado e no pós-venda. No Brasil, ele já é parte da rotina das lojas: segundo o NuvemCommerce 2026, 73% dos lojistas pesquisados usam o WhatsApp como canal de venda complementar. O desafio, portanto, não é estar no WhatsApp, e sim usar o canal sem perder o controle do que ele vende.
+
+1. **Botão de dúvida na página do produto.** O botão abre a conversa com uma mensagem pronta que já traz o nome do produto, e assim o atendente não precisa perguntar do que se trata.
+2. **Catálogo no aplicativo.** O WhatsApp Business permite montar um [catálogo](https://blog.whatsapp.com/introducing-catalogs-for-small-businesses?lang=pt) com foto, preço e descrição de cada produto, o que ajuda quem atende a responder com o item certo.
+3. **Lembrete de carrinho, só com permissão.** A mensagem de carrinho abandonado vai para quem autorizou o contato, como explica a seção sobre o checkout.
+4. **Medição de cada conversa.** Venda fechada no WhatsApp costuma não aparecer no Google Analytics. Por isso, registre a origem de cada conversa e marque o pedido com essa origem na plataforma; sem isso, o canal parece pior ou melhor do que é.
+
+## O que mais vende no e-commerce hoje?
+
+A resposta depende da base de dados, e a mais recente e detalhada para lojas virtuais brasileiras é o NuvemCommerce 2026. Na Nuvemshop, os segmentos que mais faturaram em 2025 foram moda, saúde e beleza, e casa e decoração, que são, portanto, os três nichos que mais venderam nessa base. Moda cresceu 35% sobre 2024, e saúde e beleza, 44%.
+
+| Segmento (lojas da Nuvemshop) | Faturamento em 2025 |
+|---|---|
+| Moda | R$ 2,9 bilhões |
+| Saúde e beleza | R$ 791 milhões |
+| Casa e decoração | R$ 441 milhões |
+| Acessórios | R$ 426 milhões |
+| Joias e semijoias | R$ 308 milhões |
+| Alimentos e bebidas | R$ 261 milhões |
+
+*Fonte: [NuvemCommerce 2026](https://site.nuvemshop.com.br/hubfs/%5BBR%5D%20Descarreg%C3%A1veis/NuvemCommerce%202026.pdf), Nuvemshop, lojas da plataforma em 2025.*
+
+Esse ranking tem um limite importante: ele mostra as lojas da Nuvemshop, em geral marcas próprias de pequeno e médio porte, e não o mercado inteiro. Nos grandes marketplaces, a ordem pode ser outra. Por isso, vale ler a tabela como retrato de onde há procura, e não como garantia de venda.
+
+Na leitura da Ganica, o nicho que mais vende também é o que tem mais concorrência. Para quem vai começar, a melhor pergunta não é "o que mais vende?", e sim "em que produto eu tenho vantagem de preço, de margem ou de conhecimento?". Para quem já vende, a resposta está nos próprios dados: ordene os produtos pelo faturamento dos últimos 12 meses e concentre fotos, estoque e mídia nos que já puxam a loja.
+
+## Existem palavras que vendem mais?
+
+Não há estudo sério que prove uma lista de cinco palavras capazes de vender em qualquer loja. As listas que circulam com palavras como "grátis", "novo" ou "garantido" são opinião de redatores, e a mesma palavra que convence num anúncio pode soar como exagero numa página de produto.
+
+O que os dados mostram é outra coisa: o cliente desiste por falta de informação. Na pesquisa do Baymard, 20% dos compradores desistiram por entrega lenta, 13% pela política de troca e 12% por não conseguir ver o total antes de pagar. Por isso, as palavras que vendem são as que respondem a essas dúvidas com precisão. A tabela abaixo mostra a diferença com exemplos hipotéticos.
+
+| Frase vaga | Frase que responde à dúvida |
+|---|---|
+| Entrega rápida | Chega até quinta-feira no seu CEP |
+| Frete grátis, consulte condições | Frete grátis acima de R$&nbsp;199 para todo o Brasil |
+| Troca fácil | Primeira troca grátis em até 30 dias |
+| Pagamento facilitado | Pix com aprovação na hora ou até 6x sem juros no cartão |
+| Produto de qualidade | Algodão 100%, tamanho M com 72 cm de comprimento |
+
+*Exemplos hipotéticos da Ganica.*
+
+Prometer só o que a loja cumpre também é obrigação legal. O [Código de Defesa do Consumidor](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm), no artigo 49, já garante ao cliente sete dias para desistir de uma compra feita fora da loja física, então uma política de troca mais generosa precisa dizer o que oferece além disso.
+
+## Como vender mais online começando do zero e sem gastar?
+
+Quem está começando consegue avançar muito só com técnicas gratuitas, desde que siga uma ordem: primeiro garantir que a loja vende para quem chega, depois buscar mais visitas. Gratuito, nesse caso, quer dizer sem verba de mídia, porque cada passo ainda pede tempo.
+
+1. **Compre na sua própria loja pelo celular** e anote cada ponto em que travou. É o diagnóstico mais barato que existe.
+2. **Mostre o frete e o prazo cedo** e deixe a compra sem cadastro obrigatório, se a sua plataforma permitir.
+3. **Cadastre os produtos no Google Merchant Center** para aparecer nas listagens gratuitas do Google Shopping.
+4. **Monte o catálogo no WhatsApp Business** e coloque o botão de dúvida nas páginas de produto.
+5. **Escreva títulos e descrições com as palavras que o cliente usa**, que é a base do SEO.
+6. **Peça avaliação a cada cliente** depois da entrega.
+7. **Peça permissão para manter contato** e use essa lista para avisar reposições e novidades.
+
+Esses passos são os mesmos para quem vende numa loja física e quer usar a internet como vitrine. A diferença é que, nesse caso, a conversão acontece no balcão, e o trabalho online é trazer a pessoa certa até a porta.
+
 ## O que ainda não sabemos
 
-Os números de mercado deste guia vêm de divulgações à imprensa, e a da Abiacom não descreve o método. O estudo de velocidade foi feito com sites dos Estados Unidos e da Europa, e não há estudo público equivalente com lojas brasileiras. Por isso, os números servem para entender a direção, não para prever o resultado da sua loja.
+Os números de mercado deste guia vêm de fontes com limites diferentes, e cada um precisa ser lido com o seu. A divulgação da Abiacom não descreve o método. Os motivos de abandono do Baymard vêm de compradores dos Estados Unidos, e o estudo de velocidade, de sites dos Estados Unidos e da Europa. O ranking de segmentos e os dados de uso de WhatsApp e de recuperação de carrinho valem para as lojas da Nuvemshop, não para o mercado inteiro.
 
-Também não existe uma taxa de conversão "certa" que sirva para todos. O efeito de cada ação depende do produto, do preço e do público. O caminho seguro é medir antes, mudar uma coisa por vez e medir de novo. Esse trabalho de aumentar a parte das visitas que vira venda se chama CRO, e um [diagnóstico de CRO](/#diagnostico) faz isso com os dados da sua loja.
+Por isso, os números servem para entender a direção, não para prever o resultado da sua loja. Também não existe uma taxa de conversão "certa" que sirva para todos, e o efeito de cada ação depende do produto, do preço e do público. O caminho seguro é medir antes, mudar uma coisa por vez e medir de novo. Esse trabalho de aumentar a parte das visitas que vira venda se chama CRO, e um [diagnóstico de CRO](/#diagnostico) faz isso com os dados da sua loja.
