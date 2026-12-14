@@ -194,7 +194,10 @@ pautas:
     links_com: [2, 1]
 
   - id: 2
-    status: fila
+    status: publicada
+    publicado_em: 2026-12-14
+    slug: antifraude-verificacao-pagamento-abandono
+    revisao: "Publicado em 14/12/2026 após 3 rodadas de revisão independente. Escrito sem os dados_anonimizados (só o padrão C3, como hipótese) e com a sequência de verificação descrita de forma genérica, para evitar efeito mosaico com o case do checkout mobile; sem link para o case nem para o estudo do checkout mobile. Corrigidos: taxa de risco da Serasa (inclui suspeitas) em vez de taxa de fraude, régua de comparação das recusas (contestação só mostra a fraude que passou), base do 37% da Visa (entre quem desistiu), atribuição à ClearSale retirada, desafio decidido pelo emissor, nota do reCAPTCHA (descontinuado), FAQ do 3D Secure sem afirmação regulatória sem fonte. Retirada a documentação da Stripe (a pauta proíbe nomear gateway)."
     usa_dado_cliente: true
     titulo_provisorio: "Quando a segurança vira a maior inimiga da sua conversão"
     tese: >-
