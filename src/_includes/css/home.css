@@ -91,6 +91,7 @@
 .sobre-cargo{ margin-bottom:20px; font-size:.75rem; color:var(--muted); }
 .sobre-texto p:not(.sobre-cargo){ color:var(--body); }
 .sobre-texto p + p:not(.sobre-cargo){ margin-top:14px; }
+.sobre-texto .sobre-link{ margin-top:8px; }
 
 /* Contato */
 .contato{ background:var(--panel); }
