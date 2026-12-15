@@ -99,6 +99,13 @@ descartar o trabalho. O processo é:
   7. **Todo sujeito é identificável.** Nunca "a loja", "ela", "isso" sem que o leitor saiba de qual
      loja ou de que coisa se fala. Erro: "essa incerteza importa para a loja" (que loja?). Certo:
      "para quem tem uma loja virtual" ou "para a sua loja".
+  8. **Toda seção tem começo, meio e fim (pedido do Narcipe, 14/12/2026).** Começo: o contexto e a
+     resposta. Meio: o dado, a lista ou o passo a passo. Fim: o que o leitor faz com aquilo, ou seja,
+     como ler o resultado, que decisão tomar e como saber se funcionou. Nenhuma lista de dados ou de
+     passos termina solta. Erro: "anote visitas, conversão, ticket e recompra" e a seção acaba (o
+     leitor fica com cinco números e não sabe o que fazer). Certo: dizer com o que comparar cada
+     número, como escolher qual atacar, um exemplo do raciocínio completo e para onde ir depois.
+     Antes de publicar, reler cada seção perguntando: "e depois disso, o leitor faz o quê?".
   Título, linha fina, resposta direta, resumo e seções formam uma história só, e cada item do resumo
   puxa o próximo (crença comum, evidência, o que a loja controla, como fazer, conclusão). Nada de
   lista de dados soltos nem título com frases penduradas: o título é curto e afirma a tese.
