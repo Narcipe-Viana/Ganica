@@ -847,3 +847,26 @@ pautas:
     palavra_chave: "IA conectada ao GA4 / Google Analytics MCP"
     slug_sugerido: ia-conectada-ga4-ecommerce
     links_com: [1, 47]
+
+  - id: 50
+    tipo: tecnico
+    status: publicada
+    publicado_em: 2026-12-15
+    slug: gtm-server-side-ecommerce
+    revisao: "Publicado em 15/12/2026 após 3 rodadas de revisão independente (a terceira com um bloqueante de redação do caso T2, corrigido). Corrigidos: guia de instalação manual citado e aviso de acesso do dono do ambiente, comparação em propriedade de teste do GA4 (sem contar compra duas vezes), retirada da afirmação sem fonte sobre resultados de busca, método alternativo de deduplicação da Meta, benefício de conversão citado pela página do gateway, servidor que repassa por padrão, exceção de regras por região no consentimento, passo do Tag Manager com server_container_url conferido no guia de envio de dados, caso T2 sem sugerir que o projeto usava servidor."
+    origem: "Criada pela execução de terça, 15/12/2026, sem pauta técnica na fila. Tema ainda não tratado no site; resultados em português dominados por fornecedores de hospedagem."
+    titulo_provisorio: "GTM server-side no e-commerce: quando o rastreamento no servidor vale o custo"
+    tese: >-
+      O GTM server-side muda o caminho do dado (navegador, servidor da loja, ferramentas), o que dá controle,
+      cookies em contexto próprio e menos scripts no navegador. Ele não conserta evento duplicado, não recupera
+      quem recusou cookies e tem custo fixo de servidor. Por isso vem depois da auditoria, e não no lugar dela.
+    caso: T2
+    palavra_chave: "GTM server-side / rastreamento server-side e-commerce"
+    slug_sugerido: gtm-server-side-ecommerce
+    fontes_a_verificar:
+      - "https://developers.google.com/tag-platform/tag-manager/server-side/intro"
+      - "https://developers.google.com/tag-platform/tag-manager/server-side/cloud-run-setup-guide"
+      - "https://developers.google.com/tag-platform/tag-manager/server-side/custom-domain"
+      - "https://developers.google.com/tag-platform/tag-manager/server-side/consent-mode"
+      - "https://developers.google.com/tag-platform/tag-manager/gateway"
+    links_com: [23, 27]
