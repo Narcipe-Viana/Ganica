@@ -1,0 +1,312 @@
+---
+permalink: /sobre/index.html
+---
+{%- set linkedin = "https://www.linkedin.com/in/narcipe-viana" -%}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<script>
+  window.dataLayer = window.dataLayer || [];
+  dataLayer.push({ event: 'page_data', page_type: 'about', page_language: 'pt-BR', business_unit: 'ganica_cro' });
+</script>
+<!-- TODO: Colar aqui o snippet padrão do Google Tag Manager -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Narcipe Viana, consultor de CRO e fundador da Ganica | Ganica</title>
+<meta name="description" content="Desde 2019 em e-commerce, com passagem por Leroy Merlin e Printi: a trajetória em SEO, growth e CRO de Narcipe Viana, que conduz cada projeto da Ganica.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="{{ site.autor }}">
+<link rel="canonical" href="{{ site.url }}/sobre/">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="{{ site.nome }}">
+<meta property="og:title" content="Narcipe Viana, consultor de CRO e fundador da Ganica">
+<meta property="og:description" content="Desde 2019 em e-commerce, do SEO ao CRO, com passagem por Leroy Merlin e Printi.">
+<meta property="og:url" content="{{ site.url }}/sobre/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="{{ site.url }}/assets/og/ganica.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ganica, consultoria de CRO para e-commerce">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Narcipe Viana, consultor de CRO e fundador da Ganica">
+<meta name="twitter:description" content="Desde 2019 em e-commerce, do SEO ao CRO, com passagem por Leroy Merlin e Printi.">
+<meta name="twitter:image" content="{{ site.url }}/assets/og/ganica.png">
+{% include "partials/head-comum.njk" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "{{ site.url }}/#organization",
+      "name": "{{ site.nome }}",
+      "url": "{{ site.url }}/",
+      "logo": { "@type": "ImageObject", "url": "{{ site.url }}/logo-ganica.png", "width": 512, "height": 512 },
+      "email": "{{ site.email }}",
+      "founder": { "@id": "{{ site.url }}/#narcipe-viana" }
+    },
+    {
+      "@type": "Person",
+      "@id": "{{ site.url }}/#narcipe-viana",
+      "name": "{{ site.autor }}",
+      "jobTitle": "{{ site.autorCargo }}",
+      "url": "{{ site.url }}/sobre/",
+      "image": "{{ site.url }}/assets/img/narcipe-viana.jpg",
+      "sameAs": ["{{ linkedin }}"],
+      "worksFor": { "@id": "{{ site.url }}/#organization" },
+      "homeLocation": { "@type": "Place", "name": "Vila Velha, Espírito Santo, Brasil" },
+      "knowsAbout": ["CRO", "Otimização de Conversão", "E-commerce", "SEO", "Growth Marketing", "Testes A/B", "Google Analytics 4", "Looker Studio", "SQL"],
+      "alumniOf": [
+        { "@type": "CollegeOrUniversity", "name": "Multivix" },
+        { "@type": "CollegeOrUniversity", "name": "Universidade Paulista" }
+      ],
+      "hasCredential": [
+        { "@type": "EducationalOccupationalCredential", "name": "MBA em Gestão Estratégica de Criação, Desenvolvimento e Gestão de Marcas", "credentialCategory": "MBA", "recognizedBy": { "@type": "CollegeOrUniversity", "name": "Multivix" } },
+        { "@type": "EducationalOccupationalCredential", "name": "Pós-graduação Lato Sensu em Marketing", "credentialCategory": "Pós-graduação", "recognizedBy": { "@type": "CollegeOrUniversity", "name": "Universidade Paulista" } },
+        { "@type": "EducationalOccupationalCredential", "name": "Google Analytics 4: implementação e relatórios", "credentialCategory": "Certificação" }
+      ]
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "{{ site.url }}/sobre/#page",
+      "url": "{{ site.url }}/sobre/",
+      "name": "Narcipe Viana, consultor de CRO e fundador da Ganica",
+      "inLanguage": "pt-BR",
+      "isPartOf": { "@id": "{{ site.url }}/#website" },
+      "mainEntity": { "@id": "{{ site.url }}/#narcipe-viana" },
+      "breadcrumb": { "@id": "{{ site.url }}/sobre/#breadcrumb" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ site.url }}/sobre/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Início", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Sobre", "item": "{{ site.url }}/sobre/" }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+{% include "css/base.css" %}
+{% include "css/artigo.css" %}
+{% include "css/home.css" %}
+{% include "css/sobre.css" %}
+</style>
+</head>
+<body>
+<!-- TODO: Colar aqui o snippet <noscript> padrão do Google Tag Manager -->
+
+{% set ancora = "/" %}{% set origem = "sobre_" %}
+{% include "partials/header.njk" %}
+
+<main id="conteudo">
+
+<section class="sobre-hero">
+  <div class="wrap">
+    <div class="sobre-hero-texto">
+      <nav aria-label="Trilha de navegação"><p class="breadcrumb"><a href="/">Início</a><span class="sep">/</span>Sobre</p></nav>
+      <h1>Narcipe Viana</h1>
+      <p class="sobre-hero-cargo">Fundador da Ganica e consultor de CRO para <span class="nw">e-commerce</span></p>
+      <p class="sobre-hero-lead">Desde 2019 eu trabalho para que quem chega a uma loja virtual encontre o que procura e compre.</p>
+      <p>Comecei pelo SEO, que é o trabalho de fazer a loja aparecer no Google. Depois passei pelo growth, onde aprendi a testar ideias com dado antes de apostar nelas. Hoje me dedico ao CRO (otimização de conversão), que cuida do que acontece depois do clique. Nesse caminho passei por empresas de grande porte, como Leroy Merlin e Printi, e é essa bagagem que eu levo, pessoalmente, para cada projeto da Ganica.</p>
+    </div>
+    <div class="sobre-hero-foto">
+      <picture>
+        <source srcset="/assets/img/narcipe-viana.webp" type="image/webp">
+        <img src="/assets/img/narcipe-viana.jpg" width="700" height="822" decoding="async" fetchpriority="high" alt="Narcipe Viana, fundador da Ganica e consultor de CRO para e-commerce">
+      </picture>
+      <p class="sobre-hero-local"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke-width="1.5" aria-hidden="true"><path d="M8 14.5s5-4.3 5-8.2A5 5 0 0 0 3 6.3c0 3.9 5 8.2 5 8.2z"/><circle cx="8" cy="6.3" r="1.8"/></svg>Vila Velha (ES), atendendo todo o Brasil</p>
+    </div>
+  </div>
+</section>
+
+<section class="sobre-fatos" aria-label="Trajetória em números">
+  <div class="wrap">
+    <ul class="fatos-lista">
+      <li class="fato"><strong>Desde 2019</strong><span>trabalhando com <span class="nw">e-commerce</span>, primeiro em SEO, depois em growth e hoje em CRO.</span></li>
+      <li class="fato"><strong>6 empresas</strong><span>na trajetória, entre elas Leroy Merlin, Printi (grupo Cimpress) e Smollan.</span></li>
+      <li class="fato"><strong>MBA e pós</strong><span>em marketing e gestão de marcas, somados a certificação em Google Analytics 4 e formações em SEO.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sobre-bloco sobre-branco">
+  <div class="wrap sobre-dupla">
+    <div>
+      <p class="rotulo">Por que essa trajetória importa</p>
+      <h2>Quem cuida do seu projeto já trabalhou em cada ponta do funil.</h2>
+      <div class="sobre-prosa">
+        <p>Em muitos projetos de CRO, o tráfego é tratado por uma pessoa, o dado por outra e a página por uma terceira. Cada uma enxerga só um pedaço do problema, por isso a conversão costuma travar exatamente no ponto em que uma parte entrega para a outra.</p>
+        <p>Como eu passei por todas essas frentes, consigo ler o funil inteiro sozinho: de onde vem o visitante, o que ele faz dentro da loja e onde ele desiste. Na prática, isso muda quatro coisas no seu projeto.</p>
+      </div>
+    </div>
+    <ol class="ganhos">
+      <li class="ganho">
+        <p class="ganho-num">01</p>
+        <h3>Do clique à compra, num olhar só</h3>
+        <p>Anos de SEO me ensinaram a avaliar a qualidade de quem chega. Por isso, antes de mexer na página, eu confiro se o problema está mesmo nela ou no tráfego que ela recebe.</p>
+      </li>
+      <li class="ganho">
+        <p class="ganho-num">02</p>
+        <h3>Teste antes de opinião</h3>
+        <p>Na Printi, conduzi testes A/B e ciclos de experimentação rápida para validar o que de fato fazia crescer. É o mesmo critério que uso aqui: mudança boa é mudança que se prova no dado.</p>
+      </li>
+      <li class="ganho">
+        <p class="ganho-num">03</p>
+        <h3>Dado tratado por quem decide</h3>
+        <p>Eu mesmo consulto as bases com SQL, configuro o GA4 e monto os painéis no Looker Studio. Assim, a análise não fica parada esperando outra equipe responder.</p>
+      </li>
+      <li class="ganho">
+        <p class="ganho-num">04</p>
+        <h3>Prestação de contas com conteúdo</h3>
+        <p>Atendi clientes diretamente, com relatório mensal e plano de ação apresentados em reunião. Aprendi ali que relatório só tem valor quando diz o que fazer em seguida.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="sobre-bloco">
+  <div class="wrap sobre-dupla">
+    <div>
+      <p class="rotulo">Trajetória</p>
+      <h2>Do SEO ao CRO, sempre dentro do <span class="nw">e-commerce</span>.</h2>
+      <div class="sobre-prosa">
+        <p>Cada etapa abaixo acrescentou uma camada ao trabalho que faço hoje. A ordem vai da mais recente para a mais antiga.</p>
+      </div>
+    </div>
+    <div>
+      <ol class="linha">
+        <li class="cargo cargo-atual">
+          <p class="cargo-periodo">Agosto de 2026 até hoje</p>
+          <h3>Smollan</h3>
+          <p class="cargo-area">CRO</p>
+        </li>
+        <li class="cargo">
+          <p class="cargo-periodo">Janeiro de 2025 a abril de 2026</p>
+          <h3>Leroy Merlin</h3>
+          <p class="cargo-area">CRO</p>
+        </li>
+        <li class="cargo">
+          <p class="cargo-periodo">Fevereiro a dezembro de 2024</p>
+          <h3>Printi, do grupo Cimpress</h3>
+          <p class="cargo-area">Growth e SEO</p>
+          <ul>
+            <li>Estratégias de growth com foco em tráfego e conversão, validadas por testes A/B.</li>
+            <li>Análises em SQL para encontrar padrões e oportunidades de crescimento.</li>
+            <li>Disparos de e-mail marketing e fluxos de automação no HubSpot.</li>
+          </ul>
+        </li>
+        <li class="cargo">
+          <p class="cargo-periodo">Dezembro de 2022 a fevereiro de 2024</p>
+          <h3>Híbrido</h3>
+          <p class="cargo-area">SEO, com atendimento direto a clientes</p>
+          <ul>
+            <li>Planos de SEO de médio e longo prazo alinhados aos objetivos de cada negócio.</li>
+            <li>Auditorias técnicas, correções e análise de concorrência.</li>
+            <li>Relatórios mensais e reuniões de resultado com plano de ação.</li>
+          </ul>
+        </li>
+        <li class="cargo">
+          <p class="cargo-periodo">Fevereiro de 2021 a novembro de 2022</p>
+          <h3>Lojas Kalfen</h3>
+          <p class="cargo-area">Growth e SEO</p>
+          <ul>
+            <li>SEO técnico para <span class="nw">e-commerce</span>: velocidade, estrutura de URLs e dados estruturados.</li>
+            <li>Otimização de páginas de produto e de categoria.</li>
+            <li>Estratégia de conteúdo para o blog, organizada por grupos de temas.</li>
+          </ul>
+        </li>
+        <li class="cargo">
+          <p class="cargo-periodo">Fevereiro de 2019 a fevereiro de 2021</p>
+          <h3>C2TI</h3>
+          <p class="cargo-area">SEO</p>
+          <ul>
+            <li>Auditorias e otimização on-page de lojas virtuais.</li>
+            <li>SEO técnico e de páginas de produto para <span class="nw">e-commerce</span>.</li>
+          </ul>
+        </li>
+      </ol>
+      <p class="linha-fecho">Somadas, essas etapas explicam o jeito como a Ganica trabalha: entender de onde vem o visitante, medir o que ele faz e só então mudar o que está no caminho da compra.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sobre-bloco sobre-branco">
+  <div class="wrap sobre-dupla">
+    <div>
+      <p class="rotulo">Formação</p>
+      <h2>Base acadêmica em marketing, especialização em dado e busca.</h2>
+      <div class="sobre-prosa">
+        <p>A formação acadêmica dá a visão de negócio e de marca. Já as certificações cobrem o lado técnico, que é o que permite medir e otimizar com precisão.</p>
+      </div>
+    </div>
+    <div class="formacao-grade">
+      <div class="formacao-card">
+        <h3>Acadêmica</h3>
+        <ul>
+          <li><strong>MBA em Gestão Estratégica de Criação, Desenvolvimento e Gestão de Marcas</strong><span>Multivix · 2021 a 2022</span></li>
+          <li><strong>Pós-graduação lato sensu em Marketing</strong><span>Universidade Paulista · 2019 a 2021</span></li>
+        </ul>
+      </div>
+      <div class="formacao-card">
+        <h3>Certificações e formações</h3>
+        <ul>
+          <li><strong>Google Analytics 4: implementação e relatórios</strong><span>Certificação</span></li>
+          <li><strong>Aprofundamento em SEO, até o SEO técnico</strong><span>RD Academy</span></li>
+          <li><strong>Formação em SEO</strong><span>Alura</span></li>
+          <li><strong>Formação em Marketing Digital</strong><span>Alura</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sobre-bloco">
+  <div class="wrap">
+    <p class="rotulo">Ferramentas</p>
+    <h2>Com o que eu trabalho no dia a dia.</h2>
+    <div class="sobre-prosa">
+      <p>As ferramentas mudam de projeto para projeto, mas estas são as que uso com frequência para medir, investigar e corrigir.</p>
+    </div>
+    <div class="ferramentas">
+      <div>
+        <h3>Dados e mensuração</h3>
+        <ul class="chips"><li>Google Analytics 4</li><li>Looker Studio</li><li>SQL</li></ul>
+      </div>
+      <div>
+        <h3>Busca e auditoria</h3>
+        <ul class="chips"><li>Google Search Console</li><li>SEMrush</li><li>Ahrefs</li><li>Screaming Frog</li><li>Moz</li></ul>
+      </div>
+      <div>
+        <h3>Código e automação</h3>
+        <ul class="chips"><li>HTML</li><li>JavaScript</li><li>HubSpot</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sobre-citacao">
+  <div class="wrap">
+    <figure class="citacao"><p class="citacao-texto">Conhecimento compartilhado faz todo mundo crescer, inclusive quem ensina.</p></figure>
+    <p class="citacao-apoio">É por isso que os <a href="/estudos/">estudos da Ganica</a> são abertos e gratuitos: cada um mostra, com dado e fonte, uma forma de ler a conversão que você pode aplicar na sua loja hoje.</p>
+  </div>
+</section>
+
+<section id="contato" class="cta-final">
+  <div class="wrap">
+    <h2>Quer essa experiência olhando para a sua loja?</h2>
+    <p>O primeiro passo é uma conversa sobre a sua operação. A partir dela eu digo, com franqueza, se um diagnóstico faz sentido agora.</p>
+    <div class="hero-ctas">
+      <a href="/#contato" class="btn btn-ambar js-track-click" data-cta-location="sobre_cta_final">Solicitar diagnóstico</a>
+      <a href="/#diagnostico" class="btn btn-leve js-track-click" data-cta-location="sobre_cta_final_secondary">Ver como funciona</a>
+    </div>
+    <a class="link-linkedin js-track-click" href="{{ linkedin }}" target="_blank" rel="noopener me" data-cta-location="sobre_linkedin">Ver meu perfil no LinkedIn ↗</a>
+  </div>
+</section>
+</main>
+
+{% include "partials/footer.njk" %}
+{% include "partials/scripts-artigo.njk" %}
+</body>
+</html>
