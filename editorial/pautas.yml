@@ -870,3 +870,25 @@ pautas:
       - "https://developers.google.com/tag-platform/tag-manager/server-side/consent-mode"
       - "https://developers.google.com/tag-platform/tag-manager/gateway"
     links_com: [23, 27]
+
+  - id: 51
+    tipo: tendencia
+    status: publicada
+    publicado_em: 2026-12-16
+    slug: frete-gratis-valor-minimo-ecommerce
+    revisao: "Publicado em 16/12/2026 após 3 rodadas de revisão independente (a última com um bloqueante de base percentual, corrigido). Corrigidos: dado do Trends restrito à consulta em ascensão frente aos 90 dias anteriores e ligação com a campanha da Shein tratada como provável, base não informada da Opinion Box, 57% da E-Consumidor como citações (não respostas), fórmula da régua como recomendação com o custo dos pedidos que já passam da régua, medição pela margem total, Decreto 7.962 art. 2º IV e VI. Corrigido também o '57% das respostas' em como-aumentar-vendas-online."
+    sinal:
+      termo: "frete grátis (consulta em ascensão: cupom shein frete grátis sem valor mínimo)"
+      valor: "Mais 90% (consulta em ascensão); termo frete grátis com variação de +7% em 90 dias"
+      janela: "90 dias até 16/12/2026, Brasil"
+      link: "https://trends.google.com/trends/explore?date=today+3-m&geo=BR&q=frete+gr%C3%A1tis&hl=pt-BR"
+    causa: "Campanha 12.12 e liquidação de fim de ano da Shein, com frete grátis sem valor mínimo para produtos locais de 11 a 13/12 e com mínimo de R$ 20 nos outros dias (Mercado&Consumo, 08/12/2026)."
+    titulo_provisorio: "Frete grátis com valor mínimo: como definir a régua sem perder margem nem venda"
+    tese: >-
+      Frete grátis sem valor mínimo virou isca de grandes varejistas em datas de pico. Para uma loja própria,
+      o valor mínimo é decisão de preço: sai do ticket médio, da margem e do custo real do frete, aparece antes
+      do checkout e é medido pelo que acontece com os pedidos logo abaixo e logo acima da régua.
+    campo: [C6]
+    palavra_chave: "frete grátis valor mínimo / frete grátis acima de"
+    slug_sugerido: frete-gratis-valor-minimo-ecommerce
+    links_com: [7, 30]

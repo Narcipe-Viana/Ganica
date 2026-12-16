@@ -174,7 +174,7 @@ Para separar uma parte da outra, o Baymard perguntou aos compradores dos Estados
 
 *Fonte: Baymard Institute, motivos de abandono entre compradores dos Estados Unidos, excluindo quem só estava olhando. Coluna de ações: leitura da Ganica.*
 
-No Brasil, o recado é o mesmo. Na pesquisa E-Consumidor, citada no NuvemCommerce 2026, o frete muito caro aparece como o principal motivo para desistir de uma compra online, com 57% das respostas. Por isso, a ordem de correção do checkout costuma ser esta:
+No Brasil, o recado é o mesmo. Na pesquisa E-Consumidor, citada no NuvemCommerce 2026, o frete muito caro aparece como o principal motivo para desistir de uma compra online, com 57% de citações. Por isso, a ordem de correção do checkout costuma ser esta:
 
 1. **Frete à vista desde a página do produto.** Um campo de CEP que mostra valor e data de entrega evita a surpresa no fim. Se for oferecer frete grátis, calcule o valor mínimo sobre a margem do produto, e não por imitação do concorrente.
 2. **Compra sem cadastro obrigatório.** Peça só o que é preciso para entregar e cobrar; a criação de conta pode ser oferecida depois do pedido.
