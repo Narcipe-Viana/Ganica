@@ -36,6 +36,13 @@ usados:
     estudo_ganica: /ia-conectada-ga4-ecommerce.html
     publicado_em: 2026-12-11
 
+  - url: https://cxl.com/blog/form-design-best-practices/
+    titulo_original: "13 Form Design Best Practices for Accessible, Mobile-Friendly Forms"
+    data_original: 2022-12-29
+    atualizado_em: 2026-12-16
+    estudo_ganica: /formulario-checkout-campos-ecommerce.html
+    publicado_em: 2026-12-18
+
 candidatos:
   - url: https://cxl.com/blog/ai-aeo-geo-research-engine/
     titulo_original: "How to build an AI-powered research engine for AEO and GEO"
@@ -69,9 +76,6 @@ candidatos:
 
 # Outros conteúdos da CXL (não IA), para quando nenhum artigo de IA agregar.
 candidatos_outros_temas:
-  - url: https://cxl.com/blog/form-design-best-practices/
-    titulo_original: "Form design best practices"
-    angulo_brasil: "Checkout e cadastro brasileiros: CPF, CEP com preenchimento automático, endereço e o peso de cada campo no celular."
   - url: https://cxl.com/blog/better-way-prioritize-ab-tests/
     titulo_original: "Prioritize A/B tests like a pro"
     angulo_brasil: "Priorizar testes em lojas brasileiras com pouco tráfego e pouca hora de tecnologia."

@@ -892,3 +892,24 @@ pautas:
     palavra_chave: "frete grátis valor mínimo / frete grátis acima de"
     slug_sugerido: frete-gratis-valor-minimo-ecommerce
     links_com: [7, 30]
+
+  - id: 52
+    tipo: cxl
+    status: publicada
+    publicado_em: 2026-12-18
+    slug: formulario-checkout-campos-ecommerce
+    revisao: "Publicado em 18/12/2026 após 3 rodadas de revisão independente (a terceira com bloqueantes de atribuição de fonte, corrigidos). Corrigidos: título real do artigo da CXL, o guia trata de celular e de busca de endereço (lacunas restritas a CPF, CEP e LGPD), dado da TIC Domicílios restrito a celular contra computador, CEP único sem afirmar porte de cidade, aviso do inputmode e recomendação contra type=number com as páginas certas do MDN, comportamento do autocomplete sem afirmar o que o navegador faz, retirada da validação por dígitos verificadores sem fonte, LGPD no texto atualizado do Planalto (art. 6º, I, III e VI)."
+    origem:
+      titulo: "13 Form Design Best Practices for Accessible, Mobile-Friendly Forms (Chad Wyatt, CXL, publicado em 29/12/2022, atualizado em 16/12/2026)"
+      url: https://cxl.com/blog/form-design-best-practices/
+    escolha: "Execução de 18/12/2026. Artigos de IA não usados da CXL ficaram perto demais de estudos já publicados (busca por IA e automação, três estudos e a pauta 36) ou longe de conversão (cursos, produtividade). Escolhido o candidato de outros temas com ângulo brasileiro mais forte."
+    titulo_provisorio: "Formulário de checkout no Brasil: quais campos pedir e como preencher menos no celular"
+    tese: >-
+      As boas práticas de formulário da CXL valem, mas foram pensadas para um endereço e um pagamento que não são
+      os do Brasil. Aqui o formulário é preenchido quase sempre no celular, o CEP pode preencher o endereço (mas não
+      em toda cidade), o CPF precisa de motivo claro e a LGPD pede o mínimo necessário. O ganho está em cortar
+      digitação e campos sem finalidade, e em medir campo a campo onde o cliente desiste.
+    campo: [C1]
+    palavra_chave: "formulário de checkout / campos do checkout e-commerce"
+    slug_sugerido: formulario-checkout-campos-ecommerce
+    links_com: [1, 41]
