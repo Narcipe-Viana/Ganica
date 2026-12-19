@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+
+<!-- ==========================================================
+     GOOGLE TAG MANAGER / GA4 — DATA LAYER
+     O dataLayer precisa existir antes do snippet do GTM.
+     ========================================================== -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  dataLayer.push({
+    event: 'page_data',
+    page_type: 'article',
+    content_group: 'estudo',
+    page_language: 'pt-BR',
+    business_unit: 'ganica_cro'
+  });
+</script>
+<!-- TODO: Colar aqui o snippet padrão do Google Tag Manager -->
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Antifraude e conversão: quando a verificação derruba a venda</title>
+
+<meta name="description" content="Antifraude e conversão andam juntos: a verificação no meio do pagamento com cartão gera dúvida e abandono. Veja os dados, a regra e como medir na sua loja.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="Narcipe Viana">
+<link rel="canonical" href="https://ganica.com.br/antifraude-verificacao-pagamento-abandono.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ganica">
+<meta property="og:title" content="Antifraude e conversão: a segurança que faz o cliente desistir">
+<meta property="og:description" content="Antifraude e conversão andam juntos: a verificação no meio do pagamento com cartão gera dúvida e abandono. Veja os dados, a regra e como medir na sua loja.">
+<meta property="og:url" content="https://ganica.com.br/antifraude-verificacao-pagamento-abandono.html">
+<meta property="og:locale" content="pt_BR">
+<meta property="article:published_time" content="2026-12-14T07:09:00-03:00">
+<meta property="article:modified_time" content="2026-12-14T07:09:00-03:00">
+<meta property="article:author" content="Narcipe Viana">
+<meta property="article:section" content="E-commerce">
+<meta property="article:tag" content="antifraude">
+<meta property="article:tag" content="checkout">
+<meta property="article:tag" content="cartão de crédito">
+<meta property="article:tag" content="meios de pagamento">
+<meta property="article:tag" content="CRO">
+<meta property="og:image" content="https://ganica.com.br/assets/og/antifraude-verificacao-pagamento-abandono.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Antifraude e conversão: quando a segurança do pagamento faz o cliente desistir">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Antifraude e conversão: quando a verificação derruba a venda">
+<meta name="twitter:description" content="Na Serasa Experian, o risco de fraude ficou entre 1,2% e 3,2% dos pedidos em três categorias em 2025. Mas toda barreira de segurança recai sobre todos os compradores.">
+<meta name="twitter:image" content="https://ganica.com.br/assets/og/antifraude-verificacao-pagamento-abandono.png">
+<meta name="theme-color" content="#F5F9F9">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/atom+xml" title="Estudos da Ganica" href="/feed.xml">
+<link rel="preload" href="/assets/fonts/lexend-deca-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add('js');</script>
+
+
+<!-- SCHEMA.ORG: mesmas entidades (@id) do site. FAQPage não é usada de propósito:
+     deixou de gerar rich results em 2026; as perguntas ficam só em HTML. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://ganica.com.br/#organization",
+      "name": "Ganica",
+      "url": "https://ganica.com.br/",
+      "description": "Consultoria independente de CRO (otimização de conversão) para e-commerce, com projetos de escopo e prazo fechados.",
+      "email": "contato@ganica.com.br",
+      "logo": { "@type": "ImageObject", "url": "https://ganica.com.br/logo-ganica.png", "width": 512, "height": 512 },
+      "areaServed": { "@type": "Country", "name": "Brasil" },
+      "knowsAbout": ["CRO", "Otimização de Conversão", "E-commerce", "Google Analytics 4", "Google Tag Manager", "UX", "Análise comportamental"],
+      "founder": { "@id": "https://ganica.com.br/#narcipe-viana" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ganica.com.br/#narcipe-viana",
+      "name": "Narcipe Viana",
+      "jobTitle": "Consultor de CRO",
+      "url": "https://ganica.com.br/sobre/",
+      "sameAs": ["https://www.linkedin.com/in/narcipe-viana"],
+      "image": "https://ganica.com.br/assets/img/narcipe-viana.jpg",
+      "worksFor": { "@id": "https://ganica.com.br/#organization" },
+      "knowsAbout": ["CRO", "Otimização de Conversão", "E-commerce"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ganica.com.br/#website",
+      "url": "https://ganica.com.br/",
+      "name": "Ganica",
+      "inLanguage": "pt-BR",
+      "publisher": { "@id": "https://ganica.com.br/#organization" }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://ganica.com.br/antifraude-verificacao-pagamento-abandono.html#article",
+      "headline": "Antifraude e conversão: quando a segurança do pagamento faz o cliente desistir",
+      "description": "Antifraude e conversão andam juntos: a verificação no meio do pagamento com cartão gera dúvida e abandono. Veja os dados, a regra e como medir na sua loja.",
+      "datePublished": "2026-12-14T07:09:00-03:00",
+      "dateModified": "2026-12-14T07:09:00-03:00",
+      "abstract": "O antifraude tende a derrubar a conversão quando a verificação cai no meio do pagamento e o cliente fica sem saber se a compra foi feita. Como a fraude é uma fatia pequena dos pedidos, a loja ganha ao verificar antes do pagamento e em segundo plano, pedir autenticação só nas compras de risco, confirmar o pedido na hora e medir cada tentativa por resultado.",
+      "image": [{ "@type": "ImageObject", "url": "https://ganica.com.br/assets/og/antifraude-verificacao-pagamento-abandono.png", "width": 1200, "height": 630 }],
+      "wordCount": 1963,
+      "timeRequired": "PT10M",
+      "isAccessibleForFree": true,
+      "citation": ["https://www.serasaexperian.com.br/sala-de-imprensa/prevencao-a-fraude/prevencao-a-fraude-evitou-prejuizos-de-rdollar-24-bilhoes-em-2025-no-e-commerce-brasileiro-aponta-serasa-experian/", "https://www.serasaexperian.com.br/sala-de-imprensa/prevencao-a-fraude/mais-de-80-dos-brasileiros-mantem-rotina-de-compras-online-mas-inseguranca-no-digital-ainda-preocupa-mostra-serasa-experian/", "https://review.visa.com.br/content/dam/VCOM/regional/lac/brazil/visa-conecta/panorama-ecommerce-2026.pdf", "https://centraldovarejo.com.br/pagamento-e-principal-ponto-de-ruptura-na-jornada-digital-diz-visa/", "https://baymard.com/blog/cart-abandonment-rate", "https://planalto.gov.br/ccivil_03/_Ato2011-2014/2013/Decreto/D7962.htm", "https://www.emvco.com/knowledge-hub/optimising-online-payment-authentication-with-emv-3-d-secure/", "https://developers.google.com/recaptcha/docs/v3", "https://developers.google.com/analytics/devguides/collection/ga4/reference/events?client_type=gtm"],
+      "inLanguage": "pt-BR",
+      "author": { "@id": "https://ganica.com.br/#narcipe-viana" },
+      "publisher": { "@id": "https://ganica.com.br/#organization" },
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://ganica.com.br/antifraude-verificacao-pagamento-abandono.html" },
+      "articleSection": "E-commerce",
+      "keywords": ["antifraude e conversão","abandono no pagamento com cartão","verificação no checkout","3D Secure e-commerce","pedido recusado pelo antifraude"],
+      "about": [{ "@type": "Thing", "name": "Prevenção à fraude" }, { "@type": "Thing", "name": "Otimização de conversão (CRO)" }, { "@type": "Thing", "name": "Checkout de e-commerce" }],
+      "isPartOf": { "@id": "https://ganica.com.br/#website" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://ganica.com.br/antifraude-verificacao-pagamento-abandono.html#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://ganica.com.br/" },
+        { "@type": "ListItem", "position": 2, "name": "Estudos", "item": "https://ganica.com.br/estudos/" },
+        { "@type": "ListItem", "position": 3, "name": "Antifraude e conversão" }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+/* Base compartilhada por todas as páginas: marca, tipografia, botões, cabeçalho e rodapé.
+   Cores derivadas da logo. Mobile primeiro. */
+@font-face{
+  font-family:'Lexend Deca';
+  font-style:normal;
+  font-weight:100 900;
+  font-display:swap;
+  src:url('/assets/fonts/lexend-deca-latin-wght-normal.woff2') format('woff2-variations'),
+      url('/assets/fonts/lexend-deca-latin-wght-normal.woff2') format('woff2');
+}
+/* Fallback com métricas próximas: reduz o salto de layout (CLS) quando a fonte carrega */
+@font-face{
+  font-family:'Lexend Fallback';
+  src:local('Arial');
+  size-adjust:112%;
+  ascent-override:89%;
+  descent-override:22%;
+  line-gap-override:0%;
+}
+
+:root{
+  --ink:#0B3842;
+  --ink-hover:#0F4A57;
+  --paper:#F5F9F9;
+  --panel:#E6F1F3;
+  --white:#FFFFFF;
+  --amber:#FAB32B;
+  --amber-hover:#F0A312;
+  --teal:#107088;
+  --teal-bright:#1A8BA3;
+  --body:#2C4A53;
+  --muted:#466069;
+  --line:#C9DEE2;
+  --line-soft:#DCE9EC;
+  --line-strong:#6F8A92;
+  --font:'Lexend Deca','Lexend Fallback',Arial,sans-serif;
+  --max:1440px;
+  --gutter:clamp(20px,5vw,72px);
+  --sombra-card:0 1px 2px rgba(11,56,66,.05),0 14px 32px -22px rgba(11,56,66,.22);
+  --sombra-folha:0 1px 2px rgba(11,56,66,.05),0 28px 64px -28px rgba(11,56,66,.24);
+}
+
+*,*::before,*::after{ box-sizing:border-box; margin:0; padding:0; }
+html{ scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+body{
+  font-family:var(--font);
+  color:var(--ink);
+  background:var(--paper);
+  font-size:16px;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{ font-weight:400; }
+a{ color:inherit; }
+img,svg{ display:block; max-width:100%; }
+ul,ol{ list-style:none; }
+button,input,select,textarea{ font:inherit; color:inherit; }
+[hidden]{ display:none !important; }
+.nw{ white-space:nowrap; }
+.wrap{ max-width:var(--max); margin:0 auto; padding-inline:var(--gutter); }
+
+a:focus-visible,button:focus-visible,summary:focus-visible{
+  outline:2px solid var(--teal-bright);
+  outline-offset:3px;
+}
+.pular{
+  position:absolute; left:12px; top:-60px; z-index:100;
+  padding:10px 16px; background:var(--ink); color:var(--white); border-radius:10px;
+}
+.pular:focus{ top:12px; }
+
+@media (prefers-reduced-motion:reduce){
+  *{ animation:none !important; transition:none !important; scroll-behavior:auto !important; }
+}
+
+/* ---------- Títulos de seção ---------- */
+.rotulo{
+  font-size:.75rem; letter-spacing:.08em; text-transform:uppercase; color:var(--muted);
+}
+
+/* ---------- Botões ---------- */
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:12px;
+  min-height:58px; padding:0 22px;
+  border:1px solid transparent; border-radius:12px;
+  font-weight:600; font-size:1rem; line-height:1.2; text-decoration:none; text-align:center;
+  cursor:pointer;
+  transition:background .15s ease,border-color .15s ease;
+}
+.btn-ambar{ background:var(--amber); color:var(--ink); }
+.btn-ambar:hover{ background:var(--amber-hover); }
+.btn-leve{ background:var(--white); color:var(--ink); font-weight:500; }
+.btn-leve:hover{ background:var(--line-soft); }
+.btn-contorno{ background:transparent; border-color:var(--ink); color:var(--ink); border-radius:10px; font-weight:500; }
+.btn-contorno:hover{ background:var(--panel); }
+.btn-bloco{ display:flex; width:100%; }
+
+/* ---------- Cabeçalho ---------- */
+.site-header{
+  position:sticky; top:0; z-index:50;
+  background:rgba(245,249,249,.96);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex; align-items:center; justify-content:space-between; gap:24px;
+  max-width:var(--max); margin:0 auto; padding-inline:var(--gutter);
+  min-height:64px;
+}
+.marca{ display:flex; align-items:center; min-height:44px; flex-shrink:0; position:relative; z-index:60; }
+.marca img{ height:32px; width:auto; }
+.nav-links{ display:none; }
+.nav-cta{ display:none; }
+.menu-toggle{
+  position:relative; z-index:60;
+  width:44px; height:44px; margin-right:-10px;
+  display:inline-flex; align-items:center; justify-content:center;
+  background:none; border:0; cursor:pointer; flex-shrink:0;
+}
+.menu-icon,.menu-icon::before,.menu-icon::after{
+  display:block; width:22px; height:1.5px; background:var(--ink);
+  transition:transform .2s ease,background .15s ease;
+}
+.menu-icon{ position:relative; }
+.menu-icon::before,.menu-icon::after{ content:""; position:absolute; left:0; }
+.menu-icon::before{ top:-7px; }
+.menu-icon::after{ top:7px; }
+.menu-toggle.open .menu-icon{ background:transparent; }
+.menu-toggle.open .menu-icon::before{ top:0; transform:rotate(45deg); }
+.menu-toggle.open .menu-icon::after{ top:0; transform:rotate(-45deg); }
+
+.mobile-menu{
+  position:fixed; inset:0; z-index:40;
+  display:flex; flex-direction:column; justify-content:center; gap:40px;
+  padding:88px 24px 48px;
+  background:var(--paper);
+  opacity:0; visibility:hidden; transform:translateY(-10px);
+  transition:opacity .25s ease,transform .25s ease,visibility 0s linear .25s;
+}
+.mobile-menu.open{
+  opacity:1; visibility:visible; transform:none;
+  transition:opacity .25s ease,transform .25s ease,visibility 0s;
+}
+.mobile-menu-links{ display:flex; flex-direction:column; }
+.mobile-menu-links a{
+  display:flex; align-items:center; min-height:56px;
+  font-size:1.6rem; text-decoration:none; border-bottom:1px solid var(--line-soft);
+}
+body.menu-open{ overflow:hidden; }
+
+@media (min-width:900px){
+  .nav{ min-height:80px; }
+  .marca img{ height:36px; }
+  .nav-links{ display:flex; gap:32px; font-size:1rem; }
+  .nav-links a{ display:flex; align-items:center; min-height:44px; text-decoration:none; color:var(--body); }
+  .nav-links a:hover{ color:var(--ink); }
+  .nav-cta{ display:inline-flex; min-height:46px; padding:0 18px; }
+  .menu-toggle,.mobile-menu{ display:none; }
+}
+
+/* ---------- Trama da logo (detalhe de fundo, nunca atrás de texto em peso visual) ---------- */
+.com-trama{ position:relative; overflow:hidden; }
+.com-trama::before{
+  content:""; position:absolute; inset:0; pointer-events:none;
+  background:url('/assets/img/trama.svg') center/1200px 900px;
+  opacity:.2;
+  -webkit-mask-image:linear-gradient(to bottom left,#000,transparent 58%);
+  mask-image:linear-gradient(to bottom left,#000,transparent 58%);
+}
+.com-trama > *{ position:relative; }
+@media (min-width:900px){
+  .com-trama::before{
+    left:34%; opacity:.26;
+    -webkit-mask-image:linear-gradient(to right,transparent,#000 62%);
+    mask-image:linear-gradient(to right,transparent,#000 62%);
+  }
+}
+
+/* ---------- Etiqueta "Novo" ---------- */
+.tag-novo{
+  display:inline-flex; align-items:center;
+  padding:4px 10px; border-radius:999px;
+  background:var(--amber); color:var(--ink);
+  font-size:.8125rem; font-weight:600; line-height:1.4;
+}
+
+/* ---------- Sobre (card usado nos estudos) ---------- */
+.foto-autor{ display:block; width:100%; height:auto; }
+
+/* ---------- Rodapé ---------- */
+.site-footer{ border-top:1px solid var(--line); }
+.site-footer .wrap{ padding-block:36px; display:flex; flex-direction:column; gap:20px; }
+.site-footer img{ height:32px; width:auto; align-self:flex-start; }
+.footer-links{ display:flex; flex-wrap:wrap; gap:0 24px; font-size:.9375rem; }
+.footer-links a{ display:inline-flex; align-items:center; min-height:44px; color:var(--body); text-decoration:none; }
+.footer-links a:hover{ color:var(--ink); text-decoration:underline; text-underline-offset:4px; }
+.site-footer p{ font-size:.875rem; color:var(--muted); }
+@media (min-width:900px){
+  .site-footer .wrap{ flex-direction:row; flex-wrap:wrap; align-items:center; justify-content:space-between; }
+  .site-footer img{ align-self:center; }
+  .site-footer p{ flex-basis:100%; }
+}
+
+/* Escala do desktop: conteúdo mais contido em telas grandes (o mobile não é afetado) */
+@media (min-width:900px){
+  :root{ --max:1240px; --gutter:clamp(32px,4vw,56px); }
+  .nav{ min-height:72px; }
+  .marca img{ height:32px; }
+  .nav-links{ gap:28px; font-size:.9375rem; }
+  .nav-cta{ min-height:42px; padding:0 16px; font-size:.9375rem; }
+  .btn{ min-height:52px; font-size:.9375rem; }
+}
+
+/* ---------- Article hero ---------- */
+  .article-hero{ background:var(--paper); color:var(--ink); padding:48px 0 56px; border-bottom:1px solid var(--line); }
+  .article-hero h1{ font-weight:500; letter-spacing:-.015em; line-height:1.15; }
+  .biblioteca-selo{ display:flex; align-items:center; gap:8px; margin-bottom:14px; font-size:.9375rem; font-weight:500; color:var(--teal); }
+  @media (max-width:640px){
+    .article-hero{ padding-top:32px; padding-bottom:40px; }
+  }
+  .article-hero .tag-novo{ margin-bottom:18px; }
+  .breadcrumb{
+    font-size:0.85rem;
+    color:var(--muted);
+    margin-bottom:26px;
+  }
+  .breadcrumb a{ color:var(--muted); }
+  .breadcrumb a:hover{ color:var(--ink); }
+  .breadcrumb .sep{ margin:0 8px; opacity:0.5; }
+  .article-hero h1{
+    font-size:clamp(1.9rem, 4vw, 2.7rem);
+    max-width:30ch;
+  }
+  @media (min-width:900px){
+    .article-hero h1{ max-width:26ch; }
+  }
+  .article-deck{
+    margin-top:20px;
+    font-size:1.08rem;
+    color:var(--body);
+    max-width:62ch;
+    line-height:1.7;
+  }
+  .article-meta{
+    margin-top:28px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px 20px;
+    align-items:center;
+    font-size:0.88rem;
+    color:var(--muted);
+    padding-top:20px;
+    border-top:1px solid var(--line);
+  }
+  .article-meta strong{ color:var(--ink); font-weight:600; }
+  .article-meta .dot{ opacity:0.5; }
+  @media (max-width:640px){ .article-meta{ flex-direction:column; align-items:flex-start; } .article-meta .dot{ display:none; } }
+
+  /* ---------- Article body / prose ---------- */
+  .article-body{ padding-block:56px; }
+  .autor{ }
+  .prose{ max-width:760px; margin:0 auto; padding:0 20px; }
+  .prose h2{
+    font-weight:500; line-height:1.2; letter-spacing:-.01em;
+    font-size:clamp(1.4rem,2.6vw,1.75rem);
+    margin-top:52px;
+    margin-bottom:18px;
+  }
+  .prose > .prose-lead h2:first-of-type,
+  .prose h2:first-child{ margin-top:0; }
+  .prose p{
+    color:var(--body);
+    font-size:1.03rem;
+    margin-bottom:20px;
+    line-height:1.75;
+  }
+  .prose strong{ color:var(--ink); }
+  .prose a{ color:var(--teal); text-decoration:underline; text-underline-offset:3px; }
+  .prose a:hover{ color:var(--ink); }
+
+  /* Resumo rápido */
+  .resumo-box{
+    background:var(--panel);
+    color:var(--ink);
+    border-radius:16px;
+    padding:32px 30px;
+    margin-bottom:48px;
+  }
+  .resumo-box .kicker{
+    font-size:0.8rem;
+    color:var(--teal);
+    font-weight:600;
+    letter-spacing:0.03em;
+    text-transform:uppercase;
+  }
+  .resumo-list{
+    list-style:none;
+    margin-top:18px;
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+  }
+  .resumo-list li{
+    padding-top:14px;
+    border-top:1px solid var(--line);
+    font-size:0.98rem;
+    color:var(--body);
+    line-height:1.65;
+  }
+  .resumo-list li:first-child{ border-top:none; padding-top:0; }
+  .prose .resumo-list strong{ color:var(--ink); }
+  @media (max-width:640px){
+    .resumo-box{ padding:26px 22px; }
+  }
+
+  /* Pull quote */
+  .pull-quote{
+    font-family:var(--font);
+    font-weight:400;
+    font-size:clamp(1.15rem,2vw,1.35rem);
+    line-height:1.5;
+    color:var(--ink);
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+    padding:28px 0;
+    margin:8px 0 36px;
+  }
+
+  /* Data table */
+  .data-table-wrap{
+    overflow-x:auto;
+    margin:8px 0 32px;
+    border:1px solid var(--line);
+    border-radius:12px;
+  }
+  .data-table{ width:100%; border-collapse:collapse; font-size:0.92rem; min-width:520px; }
+  .data-table thead th{
+    background:var(--ink);
+    color:var(--white);
+    font-family:var(--font);
+    font-weight:600;
+    text-align:left;
+    padding:14px 16px;
+    font-size:0.85rem;
+    letter-spacing:0.01em;
+  }
+  .data-table tbody td{
+    padding:13px 16px;
+    border-top:1px solid var(--line);
+    color:var(--body);
+  }
+  .data-table tbody tr:nth-child(even){ background:var(--paper); }
+  .data-table tbody td:first-child{ font-weight:600; color:var(--ink); }
+  .data-table tbody tr.highlight td{ color:var(--teal); font-weight:600; }
+  .table-caption{
+    font-size:0.85rem;
+    color:var(--body);
+    margin:-16px 0 28px;
+    font-style:italic;
+  }
+
+  /* FAQ */
+  .faq-list{ margin-top:8px; }
+  .faq-item{
+    border-top:1px solid var(--line);
+    padding:20px 0;
+  }
+  .faq-item:last-child{ border-bottom:1px solid var(--line); margin-bottom:32px; }
+  .faq-item summary{
+    cursor:pointer;
+    font-family:var(--font);
+    font-size:1.05rem;
+    font-weight:500;
+    color:var(--ink);
+    list-style:none;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:16px;
+  }
+  .faq-item summary::-webkit-details-marker{ display:none; }
+  .faq-item summary::after{
+    content:"+";
+    font-size:1.3rem;
+    color:var(--teal);
+    flex-shrink:0;
+    font-family:var(--font);
+  }
+  .faq-item[open] summary::after{ content:"–"; }
+  .faq-item p{
+    margin-top:14px;
+    margin-bottom:0;
+    color:var(--body);
+    font-size:0.98rem;
+    line-height:1.7;
+  }
+
+  .article-sources{
+    margin-top:8px;
+    padding-top:24px;
+    border-top:1px solid var(--line);
+    font-size:0.85rem;
+    color:var(--body);
+    font-style:italic;
+  }
+
+  .figura{ margin:36px 0; }
+  .figura img{
+    display:block; width:100%; max-width:520px; margin:0 auto; height:auto; border-radius:14px;
+    border:1px solid var(--line-soft); box-shadow:var(--sombra-card); background:var(--white);
+  }
+  .figura-link{ display:block; }
+  .figura figcaption{ max-width:520px; margin:12px auto 0; font-size:0.82rem; line-height:1.5; color:var(--muted); }
+  @media (max-width:640px){ .prose .figura{ margin:28px -8px; } .figura img{ border-radius:10px; } }
+
+  .article-links{ margin-top:20px; }
+  .prose .article-links-titulo,.article-links-titulo{
+    font-size:0.78rem; letter-spacing:.08em; text-transform:uppercase;
+    color:var(--muted); font-weight:600; margin:0 0 10px; line-height:1.4;
+  }
+  .article-links ol{ list-style:none; margin:0; padding:0; counter-reset:fonte; }
+  .article-links li{
+    counter-increment:fonte; position:relative;
+    padding:10px 0 10px 32px; border-top:1px solid var(--line-soft);
+    font-size:0.9rem; line-height:1.45;
+  }
+  .article-links li::before{
+    content:counter(fonte,decimal-leading-zero); position:absolute; left:0; top:11px;
+    font-size:0.75rem; color:var(--muted); font-variant-numeric:tabular-nums;
+  }
+  .article-links a{ color:var(--teal); text-decoration:underline; text-underline-offset:3px; overflow-wrap:anywhere; }
+  .article-links a:hover{ color:var(--ink); }
+  .article-links-dominio{ display:block; font-size:0.75rem; color:var(--muted); margin-top:2px; }
+
+  /* ---------- Sobre (autor) ---------- */
+  .autor{ padding-block:0 56px; }
+  .sobre-card{
+    display:grid; grid-template-columns:1fr; overflow:hidden;
+    background:var(--white); border-radius:18px; box-shadow:var(--sombra-card);
+  }
+  @media (min-width:820px){ .sobre-card{ grid-template-columns:300px 1fr; } }
+  .sobre-photo{ width:100%; height:auto; display:block; }
+  .sobre-caption{ padding:16px 18px; }
+  .sobre-name{ font-size:1.05rem; font-weight:500; color:var(--ink); }
+  .sobre-role{ margin-top:2px; font-size:.85rem; color:var(--muted); }
+  .sobre-text-col{ padding:36px 32px; }
+  .sobre-text-col h2{ margin-bottom:20px; font-size:clamp(1.5rem,3vw,2rem); line-height:1.15; }
+  .sobre-text-col p{ color:var(--body); max-width:60ch; margin-bottom:16px; font-size:1.02rem; }
+  .sobre-text-col p a{ color:var(--teal); text-decoration:underline; text-underline-offset:3px; }
+  .sobre-text-col p a:hover{ color:var(--ink); }
+  @media (max-width:640px){
+    .sobre-text-col{ padding:26px 22px; }
+  }
+
+  /* ---------- CTA final ---------- */
+  .cta-final{ background:var(--panel); color:var(--ink); padding-block:64px; }
+  .cta-final h2{ font-size:clamp(1.8rem,3.6vw,2.6rem); line-height:1.12; letter-spacing:-.015em; max-width:20ch; }
+  .cta-final p{ color:var(--body); margin-top:16px; max-width:52ch; font-size:1.02rem; }
+  .cta-final .hero-ctas{
+    margin-top:32px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:14px;
+    align-items:center;
+  }
+  @media (max-width:479px){
+    .cta-final .hero-ctas{ flex-direction:column; align-items:stretch; }
+    .cta-final .hero-ctas .btn{ width:100%; text-align:center; }
+  }
+
+  /* Resposta direta: o parágrafo que responde a pergunta do título (citável por IA) */
+  .resposta-curta{
+    background:var(--white);
+    border-radius:16px;
+    box-shadow:var(--sombra-card);
+    padding:22px 24px 22px 22px;
+    margin-bottom:28px;
+  }
+  .resposta-curta .kicker{
+    font-size:0.8rem;
+    color:var(--teal);
+    font-weight:600;
+    letter-spacing:0.03em;
+    text-transform:uppercase;
+    margin-bottom:10px;
+  }
+  .resposta-curta p{
+    font-size:1.12rem;
+    line-height:1.6;
+    color:var(--ink);
+    margin:0;
+  }
+  @media (min-width:760px){
+    .resposta-curta{ padding:26px 30px 26px 28px; }
+    .resposta-curta p{ font-size:1.16rem; }
+  }
+
+  /* Listas no corpo do estudo (mobile primeiro): número dentro da coluna de texto,
+     espaço entre itens e antes do parágrafo seguinte */
+  .prose > ul, .prose > ol{
+    color:var(--body);
+    font-size:1.04rem;
+    line-height:1.7;
+    margin:0 0 26px;
+    padding-left:1.45em;
+  }
+  .prose > ul{ list-style:disc; }
+  .prose > ol{ list-style:decimal; }
+  .prose > ol > li, .prose > ul > li{ margin-bottom:12px; padding-left:4px; }
+  .prose > ol > li::marker{ color:var(--teal); font-weight:600; }
+  .prose > ul > li::marker{ color:var(--teal); }
+  .prose li strong{ color:var(--ink); }
+
+  /* Tabelas de 2 colunas cabem na tela do celular sem rolagem lateral */
+  .data-table:not(:has(th:nth-child(3))){ min-width:0; }
+  @media (max-width:479px){
+    .data-table:not(:has(th:nth-child(3))) thead th,
+    .data-table:not(:has(th:nth-child(3))) tbody td{ padding:12px 12px; }
+  }
+
+</style>
+</head>
+<body>
+<!-- TODO: Colar aqui o snippet <noscript> padrão do Google Tag Manager -->
+
+
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header">
+  <div class="nav">
+    <a class="marca" href="/" aria-label="Ganica, página inicial">
+      <img src="/assets/img/logo-ganica.svg" width="787" height="213" alt="Ganica" fetchpriority="high">
+    </a>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="/#metodo">Método</a>
+      <a href="/estudos/">Estudos</a>
+      <a href="/#diagnostico">Diagnóstico</a>
+      <a href="/#principios">Princípios</a>
+      <a href="/sobre/">Sobre</a>
+    </nav>
+    <a href="/#contato" class="btn btn-contorno nav-cta js-cta" data-cta-location="artigo_nav_desktop">Solicitar diagnóstico</a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Abrir menu">
+      <span class="menu-icon"></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <nav class="mobile-menu-links" aria-label="Menu do celular">
+      <a href="/#metodo">Método</a>
+      <a href="/estudos/">Estudos</a>
+      <a href="/#diagnostico">Diagnóstico</a>
+      <a href="/#principios">Princípios</a>
+      <a href="/sobre/">Sobre</a>
+    </nav>
+    <a href="/#contato" class="btn btn-ambar btn-bloco js-cta" data-cta-location="artigo_nav_mobile">Solicitar diagnóstico</a>
+  </div>
+</header>
+
+
+<main id="conteudo">
+<article>
+<section class="article-hero com-trama">
+  <div class="wrap"><span class="tag-novo">Novo</span>
+    <nav aria-label="Trilha de navegação"><p class="breadcrumb">
+      <a href="/">Início</a><span class="sep">/</span><a href="/estudos/">Estudos</a><span class="sep">/</span>Antifraude e conversão
+    </p></nav>
+    <h1>Antifraude e conversão: quando a segurança do pagamento faz o cliente desistir</h1>
+    <p class="article-deck">Toda loja quer barrar a fraude, mas cada barreira de segurança recai sobre todos os compradores, inclusive os honestos. Este estudo mostra onde a verificação vira abandono, o que o decreto do comércio eletrônico pede e como medir o equilíbrio na sua loja.</p>
+    <div class="article-meta">
+      <span>Por <strong>Narcipe Viana</strong></span>
+      <span class="dot">·</span>
+      <span>Atualizado em <time datetime="2026-12-14">14 de dezembro de 2026</time></span>
+      <span class="dot">·</span>
+      <span>10 min de leitura</span>
+    </div>
+  </div>
+</section>
+
+<section class="article-body">
+  <div class="prose">
+    <div class="resposta-curta">
+      <div class="kicker">Resposta direta</div>
+      <p>O antifraude tende a derrubar a conversão quando a verificação cai no meio do pagamento e o cliente fica sem saber se a compra foi feita. Como a fraude é uma fatia pequena dos pedidos, a loja ganha ao verificar antes do pagamento e em segundo plano, pedir autenticação só nas compras de risco, confirmar o pedido na hora e medir cada tentativa por resultado.</p>
+    </div>
+    <div class="resumo-box">
+      <div class="kicker">Resumo rápido</div>
+      <ul class="resumo-list">
+        <li>A conclusão mais intuitiva seria verificar todo comprador. Só que a fraude é uma fatia pequena dos pedidos: na base da Serasa Experian de 2025, a taxa de risco (que inclui suspeitas) ficou entre <strong>1,2%</strong> e <strong>3,2%</strong> em moda, beleza e eletroeletrônicos, e a barreira recai sobre todos.</li>
+        <li>A desconfiança e a fricção também custam: na Visa, entre quem desistiu de uma compra, <strong>37%</strong> saíram na escolha do meio de pagamento e <strong>21%</strong> ao inserir ou confirmar os dados; na Serasa Experian, <strong>48,1%</strong> dizem já ter deixado de concluir um pedido por não confiar no site ou app.</li>
+        <li>O ponto mais frágil é a verificação no meio do pagamento, que deixa o cliente sem saber se a compra passou. O Decreto <strong>7.962/2013</strong> pede ao mesmo tempo segurança eficaz no pagamento e confirmação imediata de que o pedido foi recebido.</li>
+        <li>A recomendação da Ganica é verificar antes do pagamento e em segundo plano, pedir autenticação só nas compras de risco e dizer ao cliente, em cada tela, em que pé está o pedido.</li>
+        <li>Para medir, registre cada tentativa de pagamento com o resultado (aprovada, recusada, desafio abandonado) e compare com os pedidos pagos, por meio de pagamento e por dispositivo.</li>
+      </ul>
+    </div>
+
+<p>Toda loja virtual que aceita cartão precisa se proteger de fraude e costuma acumular camadas de segurança no pagamento: um captcha (o teste que pede para provar que o visitante não é um robô), a análise do antifraude, a verificação pedida pelo banco do cliente. A relação entre antifraude e conversão costuma ser vista só por um lado, o das fraudes evitadas. Só que cada camada recai sobre todos os compradores, e a maioria deles é honesta. Este estudo mostra onde a segurança vira abandono no pagamento com cartão e como equilibrar as duas coisas.</p>
+<p>Conversão, aqui, é a parte dos visitantes que conclui a compra. E o antifraude é o sistema que analisa cada pedido e decide se ele segue, se pede mais verificação ou se é recusado.</p>
+<h2>Por que o antifraude pode derrubar a conversão?</h2>
+<p>O antifraude tende a derrubar a conversão quando trata todo comprador como suspeito, porque a fraude é uma fatia pequena dos pedidos. No levantamento da <a href="https://www.serasaexperian.com.br/sala-de-imprensa/prevencao-a-fraude/prevencao-a-fraude-evitou-prejuizos-de-rdollar-24-bilhoes-em-2025-no-e-commerce-brasileiro-aponta-serasa-experian/">Serasa Experian sobre prevenção à fraude em 2025</a>, feito com os pedidos do varejo digital analisados pelos modelos da empresa, a taxa de risco foi de 3,2% dos pedidos em eletroeletrônicos, 1,3% em beleza, saúde e cuidados pessoais e 1,2% em moda e vestuário.</p>
+<p>Se perto de 1 a 3 pedidos em cada 100 são tentativas de fraude, uma barreira aplicada a todos atrapalha os outros 97 a 99 para pegar poucos. Pelo mesmo motivo, se o antifraude da sua loja recusa muito mais pedidos do que a taxa de risco da categoria (que já inclui os pedidos apenas suspeitos), pode estar recusando clientes legítimos.</p>
+<p>O mesmo levantamento explica por que o lojista tende a apertar a segurança: o ticket médio (o valor médio de cada pedido) das tentativas de fraude foi de R$ 1.057,87, contra R$ 538,79 das compras legítimas (quase o dobro). A fraude mira os pedidos caros, e é justamente neles que uma recusa indevida custa mais.</p>
+<h2>Quanto pesam a fraude e a desconfiança no e-commerce brasileiro?</h2>
+<p>A fraude pesa pouco em número de pedidos, mas a etapa de pagamento pesa muito na decisão do cliente. No <a href="https://review.visa.com.br/content/dam/VCOM/regional/lac/brazil/visa-conecta/panorama-ecommerce-2026.pdf">Panorama e-commerce da Visa do Brasil</a>, com 1.521 entrevistas online feitas entre 18 e 26 de dezembro de 2025, entre os consumidores que desistiram de finalizar uma compra, 37% saíram na escolha do meio de pagamento e 21% ao inserir ou confirmar os dados, segundo a <a href="https://centraldovarejo.com.br/pagamento-e-principal-ponto-de-ruptura-na-jornada-digital-diz-visa/">divulgação na Central do Varejo</a>. A pesquisa não diz por quê. Na escolha de como pagar, a segurança foi o quinto fator mais citado, com 34%.</p>
+<div class="data-table-wrap"><table class="data-table">
+<thead>
+<tr>
+<th>Dado</th>
+<th>Fonte</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Taxa de risco de fraude: 3,2% dos pedidos em eletroeletrônicos, 1,3% em beleza e saúde, 1,2% em moda (2025)</td>
+<td>Serasa Experian</td>
+</tr>
+<tr>
+<td>Ticket médio da fraude: R$ 1.057,87; da compra legítima: R$ 538,79 (2025)</td>
+<td>Serasa Experian</td>
+</tr>
+<tr>
+<td>Entre quem desistiu de uma compra, 37% saíram na escolha do meio de pagamento e 21% ao inserir ou confirmar dados</td>
+<td>Visa, Panorama e-commerce (dezembro de 2025)</td>
+</tr>
+<tr>
+<td>48,1% já deixaram de concluir um pedido por não confiar no site ou app</td>
+<td>Serasa Experian, Relatório de Identidade e Fraude 2025</td>
+</tr>
+<tr>
+<td>10% abandonaram porque o cartão foi recusado; 17% porque o checkout era longo; 19% não confiaram no site com o cartão</td>
+<td>Baymard Institute (compradores dos EUA; amostra não informada)</td>
+</tr>
+</tbody>
+</table></div>
+<p class="table-caption">Fontes: Serasa Experian, Visa do Brasil e Baymard Institute. Organização da Ganica.</p>
+<p>Segundo a <a href="https://www.serasaexperian.com.br/sala-de-imprensa/prevencao-a-fraude/mais-de-80-dos-brasileiros-mantem-rotina-de-compras-online-mas-inseguranca-no-digital-ainda-preocupa-mostra-serasa-experian/">divulgação do Relatório de Identidade e Fraude 2025</a>, da Serasa Experian, 48,1% dos consumidores já deixaram de finalizar um pedido por não confiar no site ou app. A divulgação não informa amostra nem período, então o número serve como sinal, não como medida exata.</p>
+<p>Nos Estados Unidos, a <a href="https://baymard.com/blog/cart-abandonment-rate">Baymard</a>, instituto de pesquisa de usabilidade, lista entre os motivos de abandono do carrinho, sem contar quem estava só olhando, o cartão recusado (10%) e o processo longo ou complicado (17%). A página não informa amostra nem ano da pesquisa: os números indicam onde olhar, não quanto a sua loja perde.</p>
+<h2>Onde a verificação no pagamento vira ponto de abandono?</h2>
+<p>A verificação tende a virar ponto de abandono quando aparece no meio do pagamento e deixa o cliente sem saber se a compra foi feita. No pagamento com cartão, várias camadas podem se somar: um teste contra robôs, a análise do antifraude e uma verificação pedida pelo banco.</p>
+<p>O 3D Secure é o protocolo em que o banco que emitiu o cartão confirma que quem paga é o dono do cartão. Segundo a <a href="https://www.emvco.com/knowledge-hub/optimising-online-payment-authentication-with-emv-3-d-secure/">EMVCo</a>, entidade que mantém a especificação, o banco faz uma análise de risco em tempo real: quando o risco é baixo, aprova sem pedir nada ao cliente (o fluxo sem atrito); quando é alto, abre um desafio, como um código enviado ao celular ou uma aprovação no aplicativo do banco.</p>
+<p>O desafio é o trecho frágil, porque é nele que o cliente precisa agir fora do fluxo da loja, e quem decide se ele aparece é o banco emissor. No celular, isso pode significar sair do navegador para abrir o aplicativo do banco ou buscar um código por mensagem.</p>
+<p>Em diagnósticos de CRO (otimização da conversão) da Ganica, é um padrão frequente que pedidos cancelados e abandonos pesem mais no cartão do que nos meios instantâneos. As etapas de verificação são uma hipótese para isso, a testar em cada loja, e não uma causa comprovada.</p>
+<p class="pull-quote">Segurança que deixa o cliente em dúvida sobre o próprio pedido não protege a venda: só muda o motivo da perda.</p>
+<h2>O que o Decreto 7.962 pede: segurança ou confirmação?</h2>
+<p>O decreto do comércio eletrônico pede as duas coisas ao mesmo tempo. O <a href="https://planalto.gov.br/ccivil_03/_Ato2011-2014/2013/Decreto/D7962.htm">Decreto 7.962/2013</a>, que regulamenta o Código de Defesa do Consumidor na contratação no comércio eletrônico, lista no art. 4º as obrigações da loja para garantir atendimento facilitado ao consumidor. Entre elas estão confirmar imediatamente o recebimento da aceitação da oferta (inciso III) e usar mecanismos de segurança eficazes para pagamento e tratamento de dados (inciso VII).</p>
+<p>Na leitura da Ganica, esses dois incisos, lidos juntos, apontam para um desenho de pagamento: a segurança não pode deixar o cliente sem resposta, e a pressa em confirmar não pode dispensar a proteção. Um checkout que verifica o comprador e, na mesma tela, diz claramente &quot;pedido recebido, pagamento em análise&quot; ou &quot;pagamento recusado, tente outro meio&quot; vai na direção dos dois incisos. Este estudo não é orientação jurídica.</p>
+<h2>Quando a verificação deve vir antes do pagamento?</h2>
+<p>A verificação deve vir antes do pagamento sempre que ela não depender do cartão. Verificar quem é o visitante (login, teste contra robôs) pode acontecer no cadastro, no login ou em segundo plano, longe do botão de compra. O que depende do cartão, como o 3D Secure, só pode acontecer no pagamento, e por isso precisa ser pedido com critério.</p>
+<p>O captcha é o melhor exemplo. A <a href="https://developers.google.com/recaptcha/docs/v3">documentação do reCAPTCHA v3</a>, do Google (hoje marcada como descontinuada e substituída pela documentação do Google Cloud), descreve uma verificação que devolve uma nota de 0,0 a 1,0 (quanto mais perto de 1,0, mais provável que seja uma pessoa) sem pedir nada ao usuário, sugere o limite padrão de 0,5 e recomenda agir nos bastidores em vez de bloquear o tráfego. Para notas baixas, a página sugere verificação extra, como confirmação por e-mail.</p>
+<p>Com o 3D Secure, a lógica é parecida: a análise de risco descrita pela EMVCo existe para que as compras de baixo risco passem sem desafio. A recomendação da Ganica é pedir autenticação por regra de risco (valor alto, cliente novo, endereço de entrega diferente do histórico), e não em toda compra. Pergunte também ao seu intermediador (a empresa que processa o pagamento) se, nas compras autenticadas, a responsabilidade por contestação de fraude (quando o dono do cartão pede ao banco o estorno da compra) passa para o banco emissor.</p>
+<h2>Como equilibrar antifraude e conversão no checkout?</h2>
+<p>A loja equilibra antifraude e conversão quando decide, por faixa de risco, quem passa direto e quem é verificado, e quando conta ao cliente o que está acontecendo. O método que a Ganica recomenda:</p>
+<ol>
+<li><strong>Separe as camadas.</strong> Faça uma compra de teste no celular, com cartão, e anote cada tela entre o clique em comprar e a confirmação: cada verificação, cada carregamento e cada botão.</li>
+<li><strong>Tire do pagamento o que não depende do cartão.</strong> Checagem de robô em segundo plano e login antes do checkout, para quem já é cliente.</li>
+<li><strong>Mande para autenticação só as compras de risco.</strong> Combine com o intermediador regras por valor, histórico e comportamento, em vez de autenticar todas. Se haverá desafio, quem decide é o banco.</li>
+<li><strong>Conclua o pedido na volta da verificação.</strong> Quando o banco devolve o cliente para a loja, a tela seguinte deve mostrar o resultado do pagamento, sem exigir nova ação para concluir a compra.</li>
+<li><strong>Diga em que pé está o pedido.</strong> Em toda tela depois do clique: recebido, em análise, aprovado ou recusado, com o próximo passo. Na recusa, ofereça outro meio de pagamento na mesma tela.</li>
+<li><strong>Compare recusas com a fraude esperada.</strong> Se o antifraude recusa bem mais pedidos do que a taxa de risco publicada para a categoria, e os pedidos aprovados quase não geram contestação por fraude, revise as regras com o fornecedor.</li>
+</ol>
+<p>Um exemplo hipotético ajuda a ler o passo 6. Se uma loja recusa 4% dos pedidos com cartão e a taxa de tentativas de fraude esperada para a categoria é de 1%, pelo menos 3 de cada 4 pedidos recusados seriam de clientes legítimos, mesmo que todas as fraudes estivessem entre eles. A contestação sozinha não serve de régua: ela só mostra a fraude que passou. Os números são ilustrativos e não representam nenhuma loja.</p>
+<h2>Como medir o abandono entre o clique em pagar e a confirmação?</h2>
+<p>A loja mede esse abandono registrando cada tentativa de pagamento com o resultado, e não só a compra concluída. O Google Analytics 4 (GA4), ferramenta de medição do Google, tem o evento (o registro de uma ação do visitante) <code>add_payment_info</code>, cujo parâmetro <code>payment_type</code> indica o meio escolhido, mas é opcional, segundo a <a href="https://developers.google.com/analytics/devguides/collection/ga4/reference/events?client_type=gtm">referência de eventos do GA4</a>. Entre os eventos de e-commerce recomendados não há um para pagamento recusado ou desafio abandonado.</p>
+<p>Por isso, a recomendação da Ganica é criar um evento próprio, com um nome como <code>payment_attempt</code>, disparado a cada tentativa de pagamento, com o resultado em categorias fixas: aprovado, recusado pelo banco, recusado pelo antifraude, desafio abandonado. Confira com o intermediador quais desses estados ele informa, porque nem todo sistema separa a recusa do banco da do antifraude, nem informa o desafio que ficou sem resposta.</p>
+<p>Com o evento no ar, três contas mostram o problema: tentativas sobre pedidos pagos (quantas vezes o cliente precisa tentar), recusas por motivo e abandono depois do desafio, sempre por dispositivo e por meio de pagamento. Envie no evento o mesmo identificador do pedido (o <code>transaction_id</code> que o evento <code>purchase</code> exige), registre o resultado como dimensão personalizada e cruze com a base de pedidos, como mostramos na <a href="/auditoria-rastreamento-ga4-gtm-ecommerce.html">auditoria de rastreamento</a>. Para comparar o cartão com o Pix, o <a href="/desconto-pix-ecommerce-friccao-checkout.html">estudo sobre o desconto no Pix</a> mostra a conta da receita líquida por pedido iniciado.</p>
+<h2>O que ainda não sabemos</h2>
+<p>Não encontramos dado público brasileiro que meça quanto o 3D Secure ou o captcha no checkout mudam a taxa de pedidos pagos, nem quantos pedidos legítimos os antifraudes recusam no país. Os levantamentos disponíveis contam fraudes evitadas, não vendas perdidas.</p>
+<p>Também não sabemos se o cliente recusado volta depois ou compra em outra loja. E levar o cliente para o Pix não elimina a desconfiança: a loja continua precisando mostrar quem recebe o pagamento, tema do <a href="/nome-no-pix-e-na-fatura-ecommerce.html">estudo sobre o nome no Pix e na fatura</a>.</p>
+<p>Se você quer saber quantos clientes honestos ficam pelo caminho no pagamento da sua loja, um <a href="/#diagnostico">diagnóstico da Ganica</a> pode começar por essa medição.</p>
+
+    <h2>Perguntas frequentes</h2>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>O antifraude pode recusar a compra de um cliente honesto?</summary>
+        <p>Sim. Todo sistema antifraude trabalha com probabilidade de risco, e parte dos pedidos barrados é de clientes legítimos. Por isso a loja precisa acompanhar quantos pedidos o antifraude recusa e comparar com a taxa de risco publicada para a categoria, e não só contar as fraudes evitadas.</p>
+
+      </details>
+      <details class="faq-item">
+        <summary>O 3D Secure é obrigatório no Brasil?</summary>
+        <p>Não encontramos lei brasileira que obrigue o 3D Secure em toda compra online. Segundo a EMVCo, que mantém a especificação, é o banco emissor que decide, pela análise de risco, se a compra passa direto ou recebe um desafio. Confirme com o seu intermediador quando a autenticação é exigida e como ela está configurada na sua loja.</p>
+
+      </details>
+      <details class="faq-item">
+        <summary>Captcha no checkout atrapalha a venda?</summary>
+        <p>Pode atrapalhar quando aparece como desafio visível no último passo. A documentação do reCAPTCHA v3, do Google, descreve uma verificação que devolve uma nota sem interação do usuário, e sugere agir nos bastidores em vez de bloquear. A recomendação da Ganica é deixar o desafio visível só para os casos de nota baixa.</p>
+
+      </details>
+      <details class="faq-item">
+        <summary>Mandar o cliente para o Pix resolve o problema da fraude?</summary>
+        <p>Resolve uma parte. O Pix tira do caminho a verificação do cartão e a contestação de compra com cartão, mas o Pix também aparece nas fraudes: no Panorama e-commerce da Visa, entre quem disse já ter sofrido fraude em compra online, o Pix foi o meio usado em 62% dos casos. Por isso a loja precisa mostrar quem vai receber o pagamento e confirmar o pedido na hora.</p>
+
+      </details>
+    </div>
+    <p class="article-sources">Fontes e metodologia: Serasa Experian, levantamento de prevenção à fraude no varejo digital com pedidos de 1º de janeiro a 31 de dezembro de 2025 que passaram pelas soluções antifraude da Serasa Experian, incluindo e-commerce, marketplace, venda direta e delivery, divulgado em maio de 2026; tentativa de fraude definida como pedido com suspeita, fraude confirmada ou contestação. Serasa Experian, Relatório de Identidade e Fraude 2025, conforme divulgação de 13 de maio de 2025; a divulgação não informa amostra nem período de coleta. Visa do Brasil, Panorama e-commerce 2026, 1.521 entrevistas online de 18 a 26 de dezembro de 2025, margem de erro de 2,5 pontos e confiança de 95%; percentuais de desistência por etapa com base em quem desistiu de uma compra, conforme divulgação na Central do Varejo. Baymard Institute, estatísticas de abandono de carrinho, página atualizada em outubro de 2026; a página não informa amostra nem base dos motivos de abandono. Decreto nº 7.962, de 15 de março de 2013, art. 4º, incisos III e VII, consultado em dezembro de 2026; este estudo não é orientação jurídica. EMVCo, artigo sobre autenticação com EMV 3-D Secure (agosto de 2025). Google, documentação do reCAPTCHA v3 e referência de eventos recomendados do GA4, consultadas em dezembro de 2026. O padrão de concentração de cancelamentos no cartão vem de diagnósticos da Ganica (padrão generalizado), tratado como hipótese, sem dado de cliente. A documentação do reCAPTCHA v3 está marcada como descontinuada pelo Google. O exemplo de pedidos barrados usa números hipotéticos.</p>
+    <nav class="article-links" aria-labelledby="links-fontes">
+      <h2 id="links-fontes" class="article-links-titulo">Links das fontes</h2>
+      <ol>
+        <li><a href="https://www.serasaexperian.com.br/sala-de-imprensa/prevencao-a-fraude/prevencao-a-fraude-evitou-prejuizos-de-rdollar-24-bilhoes-em-2025-no-e-commerce-brasileiro-aponta-serasa-experian/" rel="noopener" target="_blank">Prevenção à fraude evitou prejuízos de R$ 2,4 bilhões em 2025 no e-commerce (Serasa Experian)</a><span class="article-links-dominio">serasaexperian.com.br</span></li>
+        <li><a href="https://www.serasaexperian.com.br/sala-de-imprensa/prevencao-a-fraude/mais-de-80-dos-brasileiros-mantem-rotina-de-compras-online-mas-inseguranca-no-digital-ainda-preocupa-mostra-serasa-experian/" rel="noopener" target="_blank">Mais de 80% dos brasileiros mantêm rotina de compras online (Serasa Experian)</a><span class="article-links-dominio">serasaexperian.com.br</span></li>
+        <li><a href="https://review.visa.com.br/content/dam/VCOM/regional/lac/brazil/visa-conecta/panorama-ecommerce-2026.pdf" rel="noopener" target="_blank">Panorama e-commerce 2026 (Visa do Brasil, PDF)</a><span class="article-links-dominio">review.visa.com.br</span></li>
+        <li><a href="https://centraldovarejo.com.br/pagamento-e-principal-ponto-de-ruptura-na-jornada-digital-diz-visa/" rel="noopener" target="_blank">Pagamento é principal ponto de ruptura na jornada digital, diz Visa (Central do Varejo)</a><span class="article-links-dominio">centraldovarejo.com.br</span></li>
+        <li><a href="https://baymard.com/blog/cart-abandonment-rate" rel="noopener" target="_blank">Cart abandonment rate statistics (Baymard Institute)</a><span class="article-links-dominio">baymard.com</span></li>
+        <li><a href="https://planalto.gov.br/ccivil_03/_Ato2011-2014/2013/Decreto/D7962.htm" rel="noopener" target="_blank">Decreto nº 7.962, de 15 de março de 2013 (Presidência da República)</a><span class="article-links-dominio">planalto.gov.br</span></li>
+        <li><a href="https://www.emvco.com/knowledge-hub/optimising-online-payment-authentication-with-emv-3-d-secure/" rel="noopener" target="_blank">Optimising online payment authentication with EMV 3-D Secure (EMVCo)</a><span class="article-links-dominio">emvco.com</span></li>
+        <li><a href="https://developers.google.com/recaptcha/docs/v3" rel="noopener" target="_blank">reCAPTCHA v3 (Google for Developers)</a><span class="article-links-dominio">developers.google.com</span></li>
+        <li><a href="https://developers.google.com/analytics/devguides/collection/ga4/reference/events?client_type=gtm" rel="noopener" target="_blank">Eventos recomendados do GA4 (Google for Developers)</a><span class="article-links-dominio">developers.google.com</span></li>
+      </ol>
+    </nav>
+
+  </div>
+</section>
+
+</article>
+
+<section id="autor" class="autor">
+  <div class="wrap">
+    <div class="sobre-card">
+      <div class="sobre-photo-col">
+        <picture>
+          <source srcset="/assets/img/narcipe-viana.webp" type="image/webp">
+          <img class="sobre-photo" src="/assets/img/narcipe-viana.jpg" width="700" height="822" loading="lazy" decoding="async" alt="Narcipe Viana, consultor de CRO">
+        </picture>
+        <div class="sobre-caption">
+          <p class="sobre-name">Narcipe Viana</p>
+          <p class="sobre-role">Consultor de CRO</p>
+        </div>
+      </div>
+      <div class="sobre-text-col">
+        <h2>Sobre quem escreveu</h2>
+        <p>Sou consultor de CRO focado em e-commerce, com trabalho direto em estrutura de analytics (GTM, GA4, Looker Studio) e auditoria comportamental. Esta análise segue o mesmo processo dos diagnósticos que conduzo: olhar cada etapa do funil separadamente.</p>
+        <p><a href="/sobre/">Conhecer minha trajetória →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="contato" class="cta-final">
+  <div class="wrap">
+    <h2>Você sabe quantos clientes honestos o seu antifraude barra?</h2>
+    <p>Um diagnóstico de CRO pode cruzar as tentativas de pagamento, as recusas e os pedidos pagos da sua loja para mostrar onde a segurança está custando vendas e onde ela é indispensável.</p>
+    <div class="hero-ctas">
+      <a href="/#contato" class="btn btn-ambar js-track-click" data-cta-location="artigo_cta_final">Solicitar diagnóstico</a>
+      <a href="/#diagnostico" class="btn btn-leve js-track-click" data-cta-location="artigo_cta_final_secondary">Ver como funciona</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <img src="/assets/img/logo-ganica.svg" width="787" height="213" alt="Ganica" loading="lazy" decoding="async">
+    <nav class="footer-links" aria-label="Rodapé">
+      <a href="/#metodo">Método</a>
+      <a href="/estudos/">Estudos</a>
+      <a href="/#diagnostico">Diagnóstico</a>
+      <a href="/#principios">Princípios</a>
+      <a href="/sobre/">Sobre</a>
+      <a href="mailto:contato@ganica.com.br">contato@ganica.com.br</a>
+    </nav>
+    <p>Consultoria independente de CRO para <span class="nw">e-commerce</span>. © 2026 Ganica.</p>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var toggle = document.getElementById('menuToggle');
+    var menu = document.getElementById('mobileMenu');
+    if(!toggle || !menu) return;
+
+    function closeMenu(){
+      menu.classList.remove('open');
+      toggle.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      document.body.classList.remove('menu-open');
+    }
+
+    toggle.addEventListener('click', function(){
+      var isOpen = menu.classList.toggle('open');
+      toggle.classList.toggle('open', isOpen);
+      toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      document.body.classList.toggle('menu-open', isOpen);
+      window.dataLayer = window.dataLayer || [];
+      dataLayer.push({ event: 'menu_toggle', menu_action: isOpen ? 'open' : 'close' });
+    });
+
+    menu.querySelectorAll('a').forEach(function(link){
+      link.addEventListener('click', closeMenu);
+    });
+  })();
+</script>
+
+<script>
+  document.querySelectorAll('.js-track-click').forEach(function(el){
+    el.addEventListener('click', function(){
+      window.dataLayer = window.dataLayer || [];
+      dataLayer.push({
+        event: 'cta_click',
+        cta_location: el.dataset.ctaLocation || 'unknown',
+        cta_text: el.textContent.trim()
+      });
+    });
+  });
+</script>
+
+<script>
+  (function(){
+    window.dataLayer = window.dataLayer || [];
+    if(!('IntersectionObserver' in window)) return;
+    var sectionIds = ['autor', 'contato'];
+    var observer = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          dataLayer.push({ event: 'section_view', section_name: entry.target.id });
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.4 });
+    sectionIds.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) observer.observe(el);
+    });
+  })();
+</script>
+
+</body>
+</html>
