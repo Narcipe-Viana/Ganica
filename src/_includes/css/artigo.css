@@ -304,3 +304,13 @@
     .data-table:not(:has(th:nth-child(3))) thead th,
     .data-table:not(:has(th:nth-child(3))) tbody td{ padding:12px 12px; }
   }
+
+  /* ---------- Páginas de artigo em fundo branco (contraste de leitura) ----------
+     Só o layout de artigo recebe .pagina-artigo; /sobre/ e /estudos/ seguem no tom papel.
+     No branco a sombra some, então os cartões ganham um contorno leve. */
+  .pagina-artigo,
+  .pagina-artigo .article-hero,
+  .pagina-artigo .mobile-menu{ background:var(--white); }
+  .pagina-artigo .site-header{ background:rgba(255,255,255,.96); }
+  .pagina-artigo .resposta-curta,
+  .pagina-artigo .sobre-card{ border:1px solid var(--line-soft); }
