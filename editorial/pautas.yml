@@ -215,7 +215,10 @@ pautas:
     links_com: [8, 1]
 
   - id: 9
-    status: fila
+    status: publicada
+    publicado_em: 2026-12-21
+    slug: ga4-ver-carrinho-maior-que-adicionar-ao-carrinho
+    revisao: "Publicado em 21/12/2026 após 3 rodadas de revisão independente. Corrigidos: teste de funil aberto contra fechado, regra de contagem do funil como está na Central de Ajuda (cada pessoa entra uma vez, só a primeira sequência completa), prazo de 24 horas atribuído aos identificadores de clique no link, prevenção de rastreamento ligada por padrão em apps com WKWebView, funis que começam no add_to_cart, ressalva sobre onde o carrinho fica guardado e link do DebugView."
     titulo_provisorio: "Antes de chamar de bug: quando o GA4 mostra mais \"Ver Carrinho\" do que \"Adicionar ao Carrinho\""
     tese: >-
       "Novo usuário" no GA4 é um cookie, não uma pessoa nova. O Safari (ITP) limita cookies de
