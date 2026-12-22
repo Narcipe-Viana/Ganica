@@ -58,3 +58,32 @@
     });
   })();
 </script>
+
+<script>
+  // Botão "Copiar" nos comandos prontos. Sem JavaScript, o texto continua selecionável.
+  (function(){
+    if(!navigator.clipboard) return;
+    document.querySelectorAll('.prose pre').forEach(function(pre, i){
+      var codigo = pre.querySelector('code');
+      if(!codigo) return;
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'copiar';
+      btn.textContent = 'Copiar';
+      btn.setAttribute('aria-live', 'polite');
+      btn.addEventListener('click', function(){
+        navigator.clipboard.writeText(codigo.textContent.trim()).then(function(){
+          btn.textContent = 'Copiado';
+          window.dataLayer = window.dataLayer || [];
+          dataLayer.push({ event: 'copy_prompt', prompt_position: i + 1 });
+        }, function(){
+          btn.textContent = 'Selecione o texto';
+        }).then(function(){
+          setTimeout(function(){ btn.textContent = 'Copiar'; }, 2000);
+        });
+      });
+      pre.classList.add('com-copiar');
+      pre.appendChild(btn);
+    });
+  })();
+</script>
