@@ -916,3 +916,26 @@ pautas:
     palavra_chave: "formulário de checkout / campos do checkout e-commerce"
     slug_sugerido: formulario-checkout-campos-ecommerce
     links_com: [1, 41]
+
+  - id: 53
+    tipo: tecnico
+    status: publicada
+    publicado_em: 2026-12-22
+    slug: venda-sem-origem-ga4-direto-not-set
+    revisao: "Publicado em 22/12/2026 após 3 rodadas de revisão independente (todas com bloqueantes técnicos, corrigidos). Corrigidos: a sessão segue o último clique não direto com janela de 90 dias (o Direto só fica com a venda sem origem anterior), passo 1 trocado por medir o tamanho do problema, session_start conferido no DebugView, Não atribuído descrito como canal, caminho do menu com os nomes em português (Listar indicações indesejadas), session_id criado no servidor descrito como possível perda de origem, (not set) da página de entrada separado do da origem e causa citada pelo Google sem chamar de comum."
+    origem: "Criada pela execução de terça, 22/12/2026, sem pauta técnica na fila. Tema ainda não tratado no site: vendas que caem em Direto, Não atribuído ou (not set) no GA4."
+    titulo_provisorio: "Venda sem origem no GA4: por que a compra aparece como Direto ou (not set)"
+    tese: >-
+      Venda sem origem no GA4 tem causa que dá para achar: relatório de sessão lido como atribuição, gateway
+      de pagamento fora da lista de referências indesejadas, UTM incompleta ou com meio fora das regras de canal,
+      tag do Google fora de ordem e compra enviada pelo servidor sem o client_id e o session_id da visita.
+    campo: [C9]
+    palavra_chave: "venda sem origem no GA4 / tráfego direto e (not set) no GA4"
+    slug_sugerido: venda-sem-origem-ga4-direto-not-set
+    fontes_a_verificar:
+      - "https://support.google.com/analytics/answer/9756891"
+      - "https://support.google.com/analytics/answer/14847402"
+      - "https://support.google.com/analytics/answer/13504892"
+      - "https://support.google.com/analytics/answer/10327750"
+      - "https://developers.google.com/analytics/devguides/collection/protocol/ga4/sending-events"
+    links_com: [23, 50]
