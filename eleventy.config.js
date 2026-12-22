@@ -38,6 +38,28 @@ function toDate(d) {
   return new Date(String(d).length === 10 ? `${d}T12:00:00Z` : d);
 }
 
+// ids já usados pelo layout dos artigos: um título do corpo não pode repeti-los
+const IDS_DO_LAYOUT = ["conteudo", "autor", "contato", "menuToggle", "mobileMenu", "links-fontes", "perguntas-frequentes"];
+
+function ancorar(html) {
+  const usados = new Set(IDS_DO_LAYOUT);
+  const secoes = [];
+  const saida = String(html || "").replace(/<h([23])>([\s\S]*?)<\/h\1>/g, (m, nivel, interno) => {
+    const texto = interno.replace(/<[^>]+>/g, "").trim();
+    const base = texto.replace(/&[a-z#\d]+;/gi, " ").normalize("NFKD").replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "secao";
+    let id = base;
+    for (let n = 2; usados.has(id); n++) id = `${base}-${n}`;
+    usados.add(id);
+    // "e-commerce" não quebra no hífen
+    const item = { id, texto: texto.replace(/[\p{L}\d]+(?:-[\p{L}\d]+)+/gu, '<span class="nw">$&</span>'), itens: [] };
+    if (nivel === "3" && secoes.length) secoes.at(-1).itens.push(item);
+    else secoes.push(item);
+    return `<h${nivel} id="${id}">${interno}</h${nivel}>`;
+  });
+  return { html: saida, secoes };
+}
+
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
   eleventyConfig.addPassthroughCopy({ "src/favicon.svg": "favicon.svg" });
@@ -105,6 +127,24 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("fonteUrl", (s) => fonte(s).url);
   eleventyConfig.addFilter("dimensoes", (src) => dimensoesImagem(src));
   eleventyConfig.addFilter("pad2", (n) => String(n).padStart(2, "0"));
+
+  // Índice dos estudos: dá um id a cada h2/h3 do corpo (comAncoras) e devolve a lista
+  // de seções com as subseções (indiceDe) para a coluna de leitura do desktop.
+  eleventyConfig.addFilter("comAncoras", (html) => ancorar(html).html);
+  eleventyConfig.addFilter("indiceDe", (html) => ancorar(html).secoes);
+  // Estudo inteiro em Markdown (/slug.md), usado pelo "Copiar markdown"
+  eleventyConfig.addFilter("estudoMarkdown", (e, site) => {
+    const d = e.data, url = site.url + e.url;
+    const partes = [`# ${d.title}`, d.deck, `Por ${site.autor}, Ganica. Publicado em ${toDate(d.date).toISOString().slice(0, 10)}. Original: ${url}`];
+    if (d.resposta_curta) partes.push(`**Resposta direta:** ${d.resposta_curta}`);
+    if (d.resumo?.length) partes.push("## Resumo rápido", d.resumo.map((r) => `- ${r}`).join("\n"));
+    partes.push(String(e.rawInput || "").trim());
+    if (d.faq?.length) partes.push("## Perguntas frequentes", ...d.faq.map((f) => `### ${f.pergunta}\n\n${String(f.resposta).trim()}`));
+    if (d.fontes) partes.push(`Fontes e metodologia: ${d.fontes}`);
+    if (d.fontes_urls?.length) partes.push("## Links das fontes", d.fontes_urls.map(fonte).map((f) => `- [${f.titulo}](${f.url})`).join("\n"));
+    // Fora do site, link interno precisa do endereço completo
+    return partes.filter(Boolean).join("\n\n").replace(/\]\(\//g, `](${site.url}/`) + "\n";
+  });
 
   // Coleção de estudos publicados, do mais recente para o mais antigo
   eleventyConfig.addCollection("estudos", (api) =>

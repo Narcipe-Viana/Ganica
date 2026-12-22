@@ -1,0 +1,9 @@
+---
+pagination:
+  data: collections.estudos
+  size: 1
+  alias: estudo
+permalink: "/{{ estudo.data.slug }}.md"
+eleventyExcludeFromCollections: true
+---
+{{ estudo | estudoMarkdown(site) | safe }}
