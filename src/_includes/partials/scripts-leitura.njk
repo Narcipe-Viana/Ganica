@@ -1,0 +1,98 @@
+<script>
+  // Progresso de leitura (todas as telas), seção atual do índice e compartilhamento (desktop)
+  (function(){
+    var prosa = document.querySelector('.article-body .prose');
+    var arvore = document.querySelector('.leitura-arvore');
+    if(!prosa || !arvore) return;
+    var raiz = document.body;
+    var pct = document.querySelector('.leitura-pct');
+    var links = [].slice.call(arvore.querySelectorAll('a'));
+    var titulos = links.map(function(a){ return document.getElementById(a.hash.slice(1)); });
+    var atual = -1, marcado = false;
+    window.dataLayer = window.dataLayer || [];
+
+    function bordas(){
+      arvore.classList.toggle('mais-acima', arvore.scrollTop > 2);
+      arvore.classList.toggle('mais-abaixo', arvore.scrollTop + arvore.clientHeight < arvore.scrollHeight - 2);
+    }
+
+    function marcar(i){
+      if(i === atual) return;
+      atual = i;
+      links.forEach(function(a, n){
+        if(n === i) a.setAttribute('aria-current', 'true');
+        else a.removeAttribute('aria-current');
+      });
+      arvore.querySelectorAll('.aberta').forEach(function(li){ li.classList.remove('aberta'); });
+      if(i < 0){ arvore.scrollTop = 0; return; }
+      var li = links[i].parentNode;
+      while(li && li !== arvore){
+        if(li.tagName === 'LI') li.classList.add('aberta');
+        li = li.parentNode;
+      }
+      // Índice maior que a tela: mantém a seção atual à vista, sem mexer na página
+      var a = links[i].getBoundingClientRect(), c = arvore.getBoundingClientRect();
+      if(a.top < c.top + 40 || a.bottom > c.bottom - 40) arvore.scrollTop += a.top - c.top - c.height / 3;
+    }
+
+    function atualizar(){
+      marcado = false;
+      // 0% no topo da página; 100% quando o fim do texto entra na tela
+      var fim = prosa.getBoundingClientRect().bottom + window.scrollY - window.innerHeight;
+      var p = fim > 0 ? Math.min(1, Math.max(0, window.scrollY / fim)) : 1;
+      var i = -1;
+      titulos.forEach(function(t, n){ if(t && t.getBoundingClientRect().top <= 140) i = n; });
+      raiz.style.setProperty('--lido', p.toFixed(4));
+      pct.textContent = Math.floor(p * 100 + .001) + '%';
+      marcar(i);
+      bordas();
+    }
+    function agendar(){
+      if(marcado) return;
+      marcado = true;
+      requestAnimationFrame(atualizar);
+    }
+    window.addEventListener('scroll', agendar, { passive:true });
+    window.addEventListener('resize', agendar);
+    // Imagens e perguntas abertas mudam a altura do texto
+    if('ResizeObserver' in window) new ResizeObserver(agendar).observe(prosa);
+    arvore.addEventListener('scroll', bordas, { passive:true });
+    atualizar();
+
+    links.forEach(function(a){
+      a.addEventListener('click', function(){
+        dataLayer.push({ event: 'toc_click', toc_section: a.hash.slice(1) });
+      });
+    });
+
+    var aviso = document.querySelector('.leitura-aviso');
+    function copiar(btn){
+      if(!navigator.clipboard) return Promise.reject();
+      if(btn.dataset.url) return navigator.clipboard.writeText(btn.dataset.url);
+      var texto = fetch(btn.dataset.md).then(function(r){
+        if(!r.ok) throw new Error(r.status);
+        return r.text();
+      });
+      // O Safari só aceita copiar depois de um download se a promessa for entregue no próprio clique
+      if(window.ClipboardItem) return navigator.clipboard.write([new ClipboardItem({
+        'text/plain': texto.then(function(t){ return new Blob([t], { type:'text/plain' }); })
+      })]);
+      return texto.then(function(t){ return navigator.clipboard.writeText(t); });
+    }
+    document.querySelectorAll('.leitura-compartilhar [data-canal]').forEach(function(el){
+      var rotulo = el.textContent, espera;
+      el.addEventListener('click', function(){
+        var canal = el.dataset.canal;
+        if(el.tagName === 'A'){ dataLayer.push({ event: 'share', method: canal }); return; }
+        copiar(el).then(function(){
+          dataLayer.push({ event: 'share', method: canal });
+          return 'Copiado';
+        }, function(){ return 'Não foi possível copiar'; }).then(function(msg){
+          el.textContent = aviso.textContent = msg;
+          clearTimeout(espera);
+          espera = setTimeout(function(){ el.textContent = rotulo; aviso.textContent = ''; }, 2000);
+        });
+      });
+    });
+  })();
+</script>

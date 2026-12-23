@@ -138,6 +138,7 @@
 <style>
 {% include "css/base.css" %}
 {% include "css/artigo.css" %}
+{% include "css/leitura.css" %}
 </style>
 </head>
 <body class="pagina-artigo">
@@ -145,6 +146,7 @@
 
 {% set ancora = "/" %}{% set origem = "artigo_" %}
 {% include "partials/header.njk" %}
+<div class="leitura-barra" aria-hidden="true"><span class="leitura-feito"></span><span class="leitura-resto"></span></div>
 
 <main id="conteudo">
 <article>
@@ -167,6 +169,7 @@
 </section>
 
 <section class="article-body">
+  {% include "partials/leitura.njk" %}
   <div class="prose">
 
     {%- if resposta_curta %}
@@ -187,10 +190,10 @@
     </div>
     {%- endif %}
 
-{{ content | safe }}
+{{ content | comAncoras | safe }}
 
     {%- if faq and faq.length %}
-    <h2>Perguntas frequentes</h2>
+    <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
     <div class="faq-list">
       {%- for f in faq %}
       <details class="faq-item">
@@ -237,5 +240,6 @@
 
 {% include "partials/footer.njk" %}
 {% include "partials/scripts-artigo.njk" %}
+{% include "partials/scripts-leitura.njk" %}
 </body>
 </html>

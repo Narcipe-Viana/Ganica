@@ -1,0 +1,46 @@
+{#- Coluna de leitura (só desktop): índice do estudo, progresso e compartilhamento.
+    No celular e no tablet aparece apenas a barra .leitura-barra, sob o cabeçalho. -#}
+{%- set urlCod = urlArtigo | urlencode -%}
+{%- set tituloCod = title | urlencode -%}
+<aside class="leitura" aria-label="Índice e compartilhamento">
+  <div class="leitura-fixa">
+    <p class="leitura-titulo">{{ breadcrumb }}</p>
+    <nav class="leitura-indice" aria-labelledby="leitura-rotulo">
+      <p class="leitura-rotulo" id="leitura-rotulo">Índice</p>
+      <ol class="leitura-arvore">
+        {%- for s in content | indiceDe %}
+        <li><a href="#{{ s.id }}">{{ s.texto | safe }}</a>
+          {%- if s.itens.length %}
+          <ol>
+            {%- for i in s.itens %}
+            <li><a href="#{{ i.id }}">{{ i.texto | safe }}</a></li>
+            {%- endfor %}
+          </ol>
+          {%- endif %}
+        </li>
+        {%- endfor %}
+        {%- if faq and faq.length %}
+        <li><a href="#perguntas-frequentes">Perguntas frequentes</a></li>
+        {%- endif %}
+      </ol>
+    </nav>
+    <div class="leitura-progresso">
+      <div class="leitura-medidor" aria-hidden="true">
+        <span class="leitura-trilho"><span class="leitura-feito"></span><span class="leitura-resto"></span></span>
+        <span class="leitura-pct">0%</span>
+      </div>
+      <p class="leitura-rotulo">{{ minutos }} min de leitura</p>
+    </div>
+    <div class="leitura-compartilhar">
+      <p class="leitura-rotulo" id="compartilhar-rotulo">Compartilhar</p>
+      <ul aria-labelledby="compartilhar-rotulo">
+        <li><a href="https://x.com/intent/post?text={{ tituloCod }}&amp;url={{ urlCod }}" target="_blank" rel="noopener" data-canal="x">X.com</a></li>
+        <li><a href="https://www.linkedin.com/sharing/share-offsite/?url={{ urlCod }}" target="_blank" rel="noopener" data-canal="linkedin">LinkedIn</a></li>
+        <li><a href="mailto:?subject={{ tituloCod }}&amp;body={{ urlCod }}" data-canal="email">E-mail</a></li>
+        <li><button type="button" data-canal="copiar_url" data-url="{{ urlArtigo }}">Copiar URL</button></li>
+        <li><button type="button" data-canal="copiar_markdown" data-md="/{{ slug }}.md">Copiar markdown</button></li>
+      </ul>
+      <span class="leitura-aviso" role="status"></span>
+    </div>
+  </div>
+</aside>
