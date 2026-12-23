@@ -5,11 +5,10 @@ og_title: "Como analisar o seu site com o Claude no Chrome, do primeiro comando 
 description: "Como analisar o seu site com o Claude no Chrome: instalação, comandos prontos, os erros que achamos no nosso teste e como transformar a resposta em hipótese."
 twitter_description: "O Claude abre a sua loja, percorre a compra e aponta o que atrapalha. Testamos no nosso próprio site e mostramos os comandos, as armadilhas e como separar achado de palpite."
 slug: analisar-site-com-claude-no-chrome
-date: '2026-12-24'
-hora: "00:05"
-updated: '2026-12-24'
+date: '2026-12-22'
+hora: "21:21"
+updated: '2026-12-22'
 rascunho: false
-publicar_em: '2026-12-24'
 usa_dado_cliente: false
 breadcrumb: Analisar o site com o Claude
 secao: E-commerce
