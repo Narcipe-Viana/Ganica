@@ -22,6 +22,7 @@
       links.forEach(function(a, n){
         if(n === i) a.setAttribute('aria-current', 'true');
         else a.removeAttribute('aria-current');
+        a.classList.toggle('lida', n < i);
       });
       arvore.querySelectorAll('.aberta').forEach(function(li){ li.classList.remove('aberta'); });
       if(i < 0){ arvore.scrollTop = 0; return; }
@@ -87,7 +88,7 @@
         copiar(el).then(function(){
           dataLayer.push({ event: 'share', method: canal });
           return 'Copiado';
-        }, function(){ return 'Não foi possível copiar'; }).then(function(msg){
+        }, function(){ return 'Não copiou'; }).then(function(msg){
           el.textContent = aviso.textContent = msg;
           clearTimeout(espera);
           espera = setTimeout(function(){ el.textContent = rotulo; aviso.textContent = ''; }, 2000);
