@@ -206,6 +206,11 @@ body.menu-open{ overflow:hidden; }
   .nav{ min-height:72px; }
   .marca img{ height:32px; }
   .nav-links{ gap:28px; font-size:.9375rem; }
-  .nav-cta{ min-height:42px; padding:0 16px; font-size:.9375rem; }
+  .nav-cta{ flex-shrink:0; min-height:42px; padding:0 16px; font-size:.9375rem; }
   .btn{ min-height:52px; font-size:.9375rem; }
+}
+/* Entre 900 e 1079px os seis links do menu precisam de menos respiro para caber ao lado do botão */
+@media (min-width:900px) and (max-width:1079px){
+  .nav{ gap:16px; }
+  .nav-links{ gap:16px; }
 }

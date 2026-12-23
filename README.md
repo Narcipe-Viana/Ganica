@@ -7,6 +7,7 @@ Site estático gerado com [Eleventy](https://www.11ty.dev/) e publicado no GitHu
 - **Design:** `src/_includes/` (template único; mudar aqui muda todos os estudos). Marca e componentes comuns em `css/base.css`; cards da biblioteca em `css/estudos.css`. Coluna de leitura (índice, progresso, compartilhar) e barra do celular em `css/leitura.css`, `partials/leitura.njk` e `partials/scripts-leitura.njk`; o índice é gerado sozinho a partir dos títulos (`##` e `###`) do estudo.
 - **Logo:** `src/assets/img/logo-ganica.svg` e `src/favicon.svg`. Os ícones PNG e as imagens de compartilhamento saem de `python3 scripts/og.py --todas`.
 - **Perguntas frequentes da home:** `src/_data/faqHome.json` (gera a seção visível e o Schema FAQPage; editável no Pages CMS).
+- **Página de consultoria:** `src/consultoria-de-ecommerce.njk` + `css/consultoria.css`; perguntas em `src/_data/faqConsultoria.json` (editável no Pages CMS).
 - **Home:** `src/index.njk` · **Índice de estudos:** `src/estudos.njk` · **Sitemap:** gerado sozinho.
 - **Publicação automática:** `editorial/` (manual editorial e fila de pautas) + tarefa agendada no Claude.
 - **Checagens:** `npx @11ty/eleventy && python3 scripts/qa.py`.
