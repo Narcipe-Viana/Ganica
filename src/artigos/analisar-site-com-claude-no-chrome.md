@@ -38,7 +38,7 @@ deck: "A extensão do Claude abre o seu site no navegador, clica, lê e relata o
 resumo:
   - "O Claude in Chrome é a extensão oficial que deixa o Claude **ver e usar** uma página no navegador. Ela funciona no painel lateral, sem programar, ou ligada ao Claude Code."
   - "Pedir \"analise meu site\" costuma trazer conselho genérico. O pedido que funciona define **um caminho, um tipo de cliente e a prova** que cada achado precisa ter."
-  - "No teste que fizemos em ganica.com.br, a ferramenta informou uma tela de 390 pixels, mas a página continuava em **1.920**: a análise de celular teria sido feita no computador."
+  - "No teste que fizemos em ganica.com.br, a ferramenta informou uma tela de 390 pixels, mas a página ainda media **1.920** logo depois: a análise de celular teria sido feita no computador."
   - "No mesmo teste, **23 das 29** requisições registradas vinham de outras extensões do navegador, e não do site. Por isso, a análise pede um perfil limpo do Chrome."
   - "O que o Claude aponta é **hipótese**. Ela vira decisão quando o funil, a gravação de sessão ou um teste mostra que o problema existe e custa venda."
 faq:
@@ -153,7 +153,7 @@ A última linha é a mais valiosa. Ela obriga a resposta a admitir o que é supo
 
 Antes de recomendar o método, nós o aplicamos em casa. Em 22 de dezembro de 2026, o Claude, ligado à extensão, percorreu ganica.com.br: a home, um estudo e o formulário de contato, sem enviar nada. O teste rendeu uma hipótese útil e duas armadilhas que mudariam a conclusão de quem não conferisse.
 
-**A primeira armadilha foi a tela de celular que não era de celular.** Pedimos uma janela de 390 pixels de largura, medida comum de celular. A ferramenta respondeu que a mudança tinha dado certo, mas a página continuava com 1.920 pixels, a largura de um monitor. Sem essa conferência, o relatório falaria da experiência no celular descrevendo a tela do computador. É por isso que o primeiro comando pede a largura antes de tudo. Se o número vier alto, estreite a janela com o mouse, pergunte de novo e deixe a conferência final para um celular de verdade.
+**A primeira armadilha foi a tela de celular que não era de celular.** Pedimos uma janela de 390 pixels de largura, medida comum de celular. A ferramenta respondeu que a mudança tinha dado certo, mas a página continuava com 1.920 pixels, a largura de um monitor. Sem essa conferência, o relatório falaria da experiência no celular descrevendo a tela do computador. Cerca de duas horas e meia depois, ao abrir o navegador de novo, encontramos a janela com 400 pixels. O mais provável é que a mudança tenha sido aplicada com atraso, mas não conseguimos confirmar a causa. É por isso que o primeiro comando pede a largura antes de tudo. Se o número vier alto, estreite a janela com o mouse, pergunte de novo e deixe a conferência final para um celular de verdade.
 
 **A segunda armadilha foi confundir o navegador com o site.** Pedimos a lista de requisições da home, ou seja, cada arquivo que o navegador busca ao abrir a página. Vieram 29, mas só 5 eram do site.
 
@@ -204,7 +204,7 @@ Com esses limites, o pior resultado provável de uma análise é uma sugestão r
 
 ## O que ainda não sabemos?
 
-Nosso teste foi um só, num computador, num site de serviço e não numa loja com carrinho. Ele mostra que as duas armadilhas acontecem, não com que frequência. Em outro sistema ou versão da extensão, a troca de largura da janela pode funcionar, e por isso a orientação é conferir o número, não desistir do recurso.
+Nosso teste foi um só, num computador, num site de serviço e não numa loja com carrinho. Ele mostra que as duas armadilhas acontecem, não com que frequência. Em outro sistema ou versão da extensão, a troca de largura da janela pode funcionar na hora, e por isso a orientação é conferir o número, não desistir do recurso.
 
 Também não encontramos pesquisa pública que meça o acerto do Claude no Chrome ao apontar problemas em lojas virtuais. Enquanto ela não existe, a medida que vale é a sua: anote quantos achados sobreviveram à conferência nos dados. Depois de algumas análises, você saberá em que tipo de pergunta a ferramenta acerta na sua loja.
 
