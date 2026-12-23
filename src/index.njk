@@ -307,29 +307,6 @@ permalink: /index.html
   </div>
 </section>
 
-<section id="perguntas-frequentes" class="faq secao">
-  <div class="wrap">
-    <div class="faq-topo">
-      <p class="rotulo">Perguntas frequentes</p>
-      <h2 class="titulo-secao">O que perguntam sobre CRO e taxa de conversão.</h2>
-      <p>Respostas diretas às dúvidas mais comuns, com a fonte sempre que há um número de mercado.</p>
-    </div>
-    <div class="faq-grupos">
-      {%- for g in faqHome.grupos %}{% set primeiroGrupo = loop.first %}
-      <div class="faq-grupo">
-        <h3 class="faq-grupo-titulo">{{ g.titulo }}</h3>
-        {%- for f in g.perguntas %}
-        <details class="faq-item"{% if primeiroGrupo and loop.first %} open{% endif %}>
-          <summary><h4>{{ f.pergunta | semQuebraHifen | safe }}</h4><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 10h12"/><path class="faq-haste" d="M10 4v12"/></svg></summary>
-          <div class="faq-resposta">{{ f.resposta | md | safe }}</div>
-        </details>
-        {%- endfor %}
-      </div>
-      {%- endfor %}
-    </div>
-  </div>
-</section>
-
 <section id="contato" class="contato secao">
   <div class="wrap">
     <div>
@@ -406,6 +383,29 @@ permalink: /index.html
         <h3>Pedido enviado.</h3>
         <p>Recebi seus dados e volto por e-mail em breve dizendo se faz sentido começarmos por um diagnóstico.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="perguntas-frequentes" class="faq secao">
+  <div class="wrap">
+    <div class="faq-topo">
+      <p class="rotulo">Perguntas frequentes</p>
+      <h2 class="titulo-secao">O que perguntam sobre CRO e taxa de conversão.</h2>
+      <p>Respostas diretas às dúvidas mais comuns, com a fonte sempre que há um número de mercado.</p>
+    </div>
+    <div class="faq-grupos">
+      {%- for g in faqHome.grupos %}{% set primeiroGrupo = loop.first %}
+      <div class="faq-grupo">
+        <h3 class="faq-grupo-titulo">{{ g.titulo }}</h3>
+        {%- for f in g.perguntas %}
+        <details class="faq-item"{% if primeiroGrupo and loop.first %} open{% endif %}>
+          <summary><h4>{{ f.pergunta | semQuebraHifen | safe }}</h4><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 10h12"/><path class="faq-haste" d="M10 4v12"/></svg></summary>
+          <div class="faq-resposta">{{ f.resposta | md | safe }}</div>
+        </details>
+        {%- endfor %}
+      </div>
+      {%- endfor %}
     </div>
   </div>
 </section>
