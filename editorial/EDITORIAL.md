@@ -208,7 +208,9 @@ de `.qa/` do artigo em 390px antes de publicar: tabela legível, títulos sem qu
 - Uma intenção de busca por estudo; a palavra-chave da pauta aparece no `seo_title`, na
   `description`, no primeiro parágrafo e em pelo menos um `##`.
 - Não repetir tema já publicado (ler `src/artigos/` antes).
-- Schema (BlogPosting + BreadcrumbList) é gerado pelo template. FAQPage não é usado de propósito.
+- Schema (BlogPosting + BreadcrumbList) é gerado pelo template. FAQPage não é usado nos estudos de propósito.
+  A exceção é a home (pedido do Narcipe, 23/12/2026): a FAQ geral de CRO fica em `src/_data/faqHome.json`, que gera a
+  seção visível e a FAQPage juntas. O Google não exibe mais o resultado expandido de FAQ desde 07/05/2026.
 
 ## 8. GEO: escrever para ser citado por IA (ChatGPT, Gemini, AI Overviews/AI Mode, Perplexity, Claude)
 

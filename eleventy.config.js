@@ -95,6 +95,14 @@ export default function (eleventyConfig) {
   eleventyConfig.amendLibrary("md", (lib) => { md = lib; });
   eleventyConfig.addFilter("mdInline", (s) => (md ? md.renderInline(String(s || "")) : s));
   eleventyConfig.addFilter("md", (s) => (md ? md.render(String(s || "")) : s));
+  // Markdown -> texto corrido, para o JSON-LD da FAQ (sem tags nem entidades HTML)
+  const ENTIDADES = { "&quot;": '"', "&lt;": "<", "&gt;": ">", "&amp;": "&" };
+  eleventyConfig.addFilter("mdTexto", (s) => {
+    // As listas numeradas viram "1. ...", para a ordem dos passos não se perder
+    const html = (md ? md.render(String(s || "")) : String(s || ""))
+      .replace(/<ol[^>]*>([\s\S]*?)<\/ol>/g, (m, itens) => { let n = 0; return itens.replace(/<li>/g, () => `${++n}. `); });
+    return html.replace(/<[^>]+>/g, "").replace(/&(?:quot|lt|gt|amp);/g, (e) => ENTIDADES[e]).replace(/\s+/g, " ").trim();
+  });
   eleventyConfig.addFilter("json", (v) => JSON.stringify(v));
   // Títulos: impede quebra de linha no hífen ("e-" numa linha e "commerce" na outra)
   eleventyConfig.addFilter("semQuebraHifen", (s) =>
