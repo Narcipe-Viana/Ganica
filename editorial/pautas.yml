@@ -310,7 +310,10 @@ pautas:
   # conceito: ver editorial/referencias/marketing-3-0.md | campo: ver editorial/conhecimento-campo.md
   - id: 15
     tipo: m30
-    status: fila
+    status: publicada
+    publicado_em: 2026-12-23
+    slug: confianca-horizontal-avaliacoes-prova-social-ecommerce
+    revisao: "Publicado em 23/12/2026 (quarta) como reserva m30: nenhum sinal do tendencias.json passou no critério da seção 9 (consultas de marca, navegação ou sem causa confirmada). 3 rodadas de revisão independente (as duas primeiras com bloqueantes, corrigidos). Corrigidos: Spiegel sem país atribuído (dados de varejistas via PowerReviews), link do Modo IA descrito como dados estruturados, credo 6 sem acréscimo, práticas da Ganica retiradas ou reescritas como recomendação, período de 12 meses no dado do FBSP com Datafolha, retirada da pesquisa O Mapa da Busca no Brasil 2026 (só fonte secundária), título sem promessa sobre selo, medição no GA4 e GTM com links oficiais, menção ao rodapé sem ligar marca nova a nicho sensível."
     titulo_provisorio: "Confiança horizontal: por que a avaliação de outro cliente pesa mais que o selo da marca"
     conceito: "Confiança horizontal (consumidor confia mais em outro consumidor do que na marca); credo 6 (estar disponível e fazer a boa notícia circular)."
     campo: [C5, C14]
