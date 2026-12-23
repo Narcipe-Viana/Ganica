@@ -50,9 +50,12 @@ permalink: /index.html
 {% include "partials/head-comum.njk" %}
 
 <!-- ==========================================================
-     SCHEMA.ORG (JSON-LD): FAQPage e HowTo não geram mais rich
-     results (removidos em 2026), por isso não são usados aqui.
-     O maior ganho é estabelecer a entidade (Organization/Person)
+     SCHEMA.ORG (JSON-LD): a FAQPage sai do mesmo arquivo que a seção
+     visível (src/_data/faqHome.json), então os dois nunca divergem.
+     O Google deixou de exibir o resultado expandido de FAQ em
+     07/05/2026: a marcação serve para descrever o conteúdo a buscadores
+     e IAs, não para ganhar espaço extra na busca.
+     O maior ganho segue sendo estabelecer a entidade (Organization/Person)
      de forma verificável, sinal de confiança em resultados de IA.
      ========================================================== -->
 <script type="application/ld+json">
@@ -101,6 +104,7 @@ permalink: /index.html
       "isPartOf": { "@id": "{{ site.url }}/#website" },
       "about": { "@id": "{{ site.url }}/#organization" },
       "mainEntity": { "@id": "{{ site.url }}/#diagnostico" },
+      "hasPart": { "@id": "{{ site.url }}/#perguntas-frequentes" },
       "primaryImageOfPage": { "@type": "ImageObject", "url": "{{ site.url }}/assets/og/ganica.png", "width": 1200, "height": 630 }{% if ultimo %},
       "dateModified": "{{ (ultimo.data.updated or ultimo.data.date) | dataISO }}"{% endif %}
     },
@@ -113,6 +117,27 @@ permalink: /index.html
       "description": "Diagnóstico fechado que mapeia oportunidades de conversão em e-commerce: verificação de tracking, auditoria de UX e priorização por impacto na receita.",
       "provider": { "@id": "{{ site.url }}/#organization" },
       "areaServed": { "@type": "Country", "name": "Brasil" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "{{ site.url }}/#perguntas-frequentes",
+      "url": "{{ site.url }}/#perguntas-frequentes",
+      "name": "Perguntas frequentes sobre CRO e taxa de conversão",
+      "inLanguage": "pt-BR",
+      "isPartOf": { "@id": "{{ site.url }}/#webpage" },
+      "author": { "@id": "{{ site.url }}/#narcipe-viana" },
+      "publisher": { "@id": "{{ site.url }}/#organization" },
+      "mainEntity": [
+        {%- for g in faqHome.grupos %}{% set ultimoGrupo = loop.last %}
+        {%- for f in g.perguntas %}
+        {
+          "@type": "Question",
+          "name": {{ f.pergunta | json | safe }},
+          "acceptedAnswer": { "@type": "Answer", "text": {{ f.resposta | mdTexto | json | safe }} }
+        }{% if not (ultimoGrupo and loop.last) %},{% endif %}
+        {%- endfor %}
+        {%- endfor %}
+      ]
     }
   ]
 }
@@ -279,6 +304,29 @@ permalink: /index.html
     <p>Trabalho com <span class="nw">e-commerce</span> desde 2019. Comecei pelo SEO, que leva o visitante até a loja, passei pelo growth, onde aprendi a validar ideias com teste A/B, e hoje me dedico ao CRO, que cuida do que acontece depois do clique. Nesse caminho estive em empresas como Leroy Merlin e Printi.</p>
     <p>É essa visão do funil inteiro que eu levo para cada projeto. Eu mesmo trato o dado (GA4, Looker Studio e SQL) e conduzo cada projeto pessoalmente, com escopo e prazo fechados. Assim fica mais fácil avaliar o retorno, para você e para mim.</p>
     <p class="sobre-link"><a class="link-simples js-track-click" href="/sobre/" data-cta-location="home_sobre">Conhecer minha trajetória →</a></p>
+  </div>
+</section>
+
+<section id="perguntas-frequentes" class="faq secao">
+  <div class="wrap">
+    <div class="faq-topo">
+      <p class="rotulo">Perguntas frequentes</p>
+      <h2 class="titulo-secao">O que perguntam sobre CRO e taxa de conversão.</h2>
+      <p>Respostas diretas às dúvidas mais comuns, com a fonte sempre que há um número de mercado.</p>
+    </div>
+    <div class="faq-grupos">
+      {%- for g in faqHome.grupos %}{% set primeiroGrupo = loop.first %}
+      <div class="faq-grupo">
+        <h3 class="faq-grupo-titulo">{{ g.titulo }}</h3>
+        {%- for f in g.perguntas %}
+        <details class="faq-item"{% if primeiroGrupo and loop.first %} open{% endif %}>
+          <summary><h4>{{ f.pergunta | semQuebraHifen | safe }}</h4><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 10h12"/><path class="faq-haste" d="M10 4v12"/></svg></summary>
+          <div class="faq-resposta">{{ f.resposta | md | safe }}</div>
+        </details>
+        {%- endfor %}
+      </div>
+      {%- endfor %}
+    </div>
   </div>
 </section>
 
@@ -471,10 +519,24 @@ permalink: /index.html
     });
   })();
 
+  // Perguntas frequentes: registra cada pergunta na primeira vez que o visitante a abre.
+  // Escuta o clique, e não o evento toggle, que também dispara no item que já nasce aberto.
+  (function(){
+    document.querySelectorAll('.faq-item').forEach(function(item){
+      var registrado = false;
+      item.querySelector('summary').addEventListener('click', function(){
+        if(registrado || item.open) return;
+        registrado = true;
+        window.dataLayer = window.dataLayer || [];
+        dataLayer.push({ event:'faq_open', faq_question:this.textContent.trim() });
+      });
+    });
+  })();
+
   // Profundidade de conteúdo: dispara uma vez por seção quando ela entra na tela.
   (function(){
     window.dataLayer = window.dataLayer || [];
-    var sectionIds = ['diferenciais', 'metodo', 'estudo', 'diagnostico', 'principios', 'sobre'];
+    var sectionIds = ['diferenciais', 'metodo', 'estudo', 'diagnostico', 'principios', 'sobre', 'perguntas-frequentes'];
     if(!('IntersectionObserver' in window)) return;
     var observer = new IntersectionObserver(function(entries){
       entries.forEach(function(entry){

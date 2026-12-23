@@ -1,0 +1,50 @@
+{
+  "grupos": [
+    {
+      "titulo": "CRO",
+      "perguntas": [
+        {
+          "pergunta": "O que é CRO?",
+          "resposta": "CRO é a sigla em inglês para otimização da taxa de conversão (*Conversion Rate Optimization*). É o trabalho de descobrir, com dados, por que parte dos visitantes sai de um site sem comprar ou sem pedir contato, e de corrigir a causa. Numa loja virtual, isso significa vender mais para quem já chega até ela, sem depender só de mais anúncio."
+        },
+        {
+          "pergunta": "Vale mais a pena investir em tráfego ou em CRO?",
+          "resposta": "Depende de onde a venda se perde. Se muita gente com intenção de compra já chega ao site e poucos concluem o pedido, o CRO vem primeiro, porque mais anúncio só levaria mais pessoas ao mesmo obstáculo. Se o site converte bem e recebe poucas visitas, o investimento em tráfego faz mais sentido.\n\nPara descobrir qual é o seu caso, compare a conversão de cada canal e de cada etapa da compra antes de aumentar a verba. O estudo sobre [investir em tráfego sem investir em CRO](/investir-em-cro-ecommerce.html) mostra como essa conta funciona."
+        },
+        {
+          "pergunta": "CRO é a mesma coisa que teste A/B?",
+          "resposta": "Não. O teste A/B compara duas versões de uma página com visitantes reais e é só uma das ferramentas do CRO. Antes dele vêm a conferência dos dados, a análise do funil (as etapas entre a visita e o pedido) e a pesquisa com clientes. Um erro comprovado, como um botão que não funciona no celular, deve ser corrigido, e não testado.\n\nO teste também exige volume. Para enxergar com segurança uma melhora de 10% sobre uma conversão de 2%, são necessários cerca de 80 mil visitantes em cada versão, pela fórmula padrão, com 95% de confiança e 80% de poder estatístico. Lojas com menos tráfego avançam mais com correções e pesquisa, como explica o estudo sobre [quantos testes uma loja aguenta](/ia-cro-testes-ab-ecommerce.html)."
+        },
+        {
+          "pergunta": "Quanto tempo o CRO leva para dar resultado?",
+          "resposta": "Depende do problema encontrado e do volume de visitas. A correção de um erro no checkout pode aparecer nos números assim que houver pedidos suficientes para comparar o antes e o depois. Já um teste A/B precisa atingir a amostra calculada antes do início e rodar por semanas inteiras.\n\nO primeiro passo tem prazo definido: o [Diagnóstico de Conversão](/#diagnostico) da Ganica leva cerca de 14 dias quando a medição do site já está saudável e cerca de 20 dias quando ela precisa de ajustes. No fim, você sabe o que corrigir primeiro e por quê."
+        }
+      ]
+    },
+    {
+      "titulo": "Taxa de conversão",
+      "perguntas": [
+        {
+          "pergunta": "O que é taxa de conversão e como calcular?",
+          "resposta": "Taxa de conversão é a porcentagem de visitas que termina na ação esperada, como uma compra ou um pedido de orçamento. Para calcular, divida o número de conversões pelo número de visitas do mesmo período e multiplique por 100. Por exemplo, 300 pedidos em 20 mil visitas dão uma taxa de conversão de 1,5%.\n\nNo Excel, com as visitas na célula A2 e os pedidos na B2, use a fórmula `=B2/A2` e formate o resultado como porcentagem. Escolha entre contar visitas ou pessoas e mantenha sempre a mesma base, porque os dois cálculos dão números diferentes."
+        },
+        {
+          "pergunta": "Quanto é uma boa taxa de conversão?",
+          "resposta": "Não existe um número bom para todo site, porque a taxa muda com o preço, a categoria e a origem das visitas. Como referência, a conversão média das lojas da Nuvemshop em 2025 foi de 0,75% entre as que faturam até R$ 100 mil por mês e de 1,17% entre as maiores, segundo o [NuvemCommerce 2026](https://site.nuvemshop.com.br/hubfs/%5BBR%5D%20Descarreg%C3%A1veis/NuvemCommerce%202026.pdf).\n\nA comparação que ajuda a decidir é com a sua própria loja: este mês contra o mesmo mês do ano anterior, celular contra computador e um canal contra o outro. É ela que mostra onde existe venda a recuperar."
+        },
+        {
+          "pergunta": "Como aumentar a taxa de conversão de vendas?",
+          "resposta": "Comece por descobrir em qual etapa a venda se perde, e só depois mude o site. Na prática, o caminho tem quatro passos:\n\n1. **Medir:** conferir se os dados estão corretos e separar a conversão por etapa, por aparelho e por canal.\n2. **Entender:** usar gravações de navegação, perguntas do atendimento e pesquisa com clientes para achar o motivo da desistência.\n3. **Corrigir:** começar pelo que mais pesa na receita, como frete que só aparece no fim, cadastro obrigatório ou erro no pagamento.\n4. **Validar:** comparar o resultado em receita por visitante, e não só em cliques.\n\nO passo a passo completo está no guia de [taxa de conversão do e-commerce](/taxa-de-conversao-ecommerce.html)."
+        },
+        {
+          "pergunta": "Como atrair leads e converter em vendas?",
+          "resposta": "Lead é a pessoa que deixou um contato porque se interessou pelo que você oferece. Para atrair leads com chance real de compra, o anúncio, a página e a oferta precisam prometer a mesma coisa, e o formulário deve pedir só o necessário para a primeira conversa. Para converter, responda enquanto o interesse está vivo e retome a dúvida que a pessoa trouxe.\n\nDepois, acompanhe quantos leads de cada canal viraram venda. Um canal que gera muitos cadastros e poucas vendas costuma indicar [tráfego desqualificado](/taxa-de-conversao-nao-sobe-trafego-desqualificado.html), e não falha do site."
+        },
+        {
+          "pergunta": "Quais são as 5 palavras que vendem?",
+          "resposta": "Não há uma lista comprovada de cinco palavras que vendam em qualquer site. Termos como “grátis”, “novo” e “garantido” aparecem em muitas dessas listas, mas a mesma palavra que convence num anúncio pode soar como exagero numa página de produto.\n\nO que ajuda a vender é a informação que tira a dúvida do cliente. “Chega até quinta-feira no seu CEP” diz mais do que “entrega rápida”, desde que a loja cumpra o prazo. Há outros exemplos no estudo sobre [como aumentar as vendas online](/como-aumentar-vendas-online.html)."
+        }
+      ]
+    }
+  ]
+}

@@ -142,3 +142,32 @@ content:
       - name: autor_texto
         label: "Texto \"Sobre quem escreveu\" (opcional)"
         type: text
+
+  - name: faq_home
+    label: "Perguntas frequentes da home"
+    type: file
+    path: src/_data/faqHome.json
+    format: json
+    fields:
+      - name: grupos
+        label: "Grupos de perguntas"
+        type: object
+        list: true
+        fields:
+          - name: titulo
+            label: "Título do grupo"
+            type: string
+            required: true
+          - name: perguntas
+            label: "Perguntas"
+            type: object
+            list: true
+            fields:
+              - name: pergunta
+                label: "Pergunta"
+                type: string
+                required: true
+              - name: resposta
+                label: "Resposta (aceita links e listas em Markdown; o Schema é atualizado junto)"
+                type: text
+                required: true

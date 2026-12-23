@@ -93,6 +93,36 @@
 .sobre-texto p + p:not(.sobre-cargo){ margin-top:14px; }
 .sobre-texto .sobre-link{ margin-top:8px; }
 
+/* Perguntas frequentes */
+.faq{ background:var(--white); }
+.faq-topo{ margin-bottom:36px; }
+.faq-topo h2{ margin-bottom:16px; }
+.faq-topo p:last-child{ color:var(--body); }
+.faq-grupo + .faq-grupo{ margin-top:44px; }
+.faq-grupo-titulo{ padding-bottom:12px; font-size:.9375rem; font-weight:500; color:var(--teal); }
+.faq-item{ border-top:1px solid var(--line); }
+.faq-item:last-child{ border-bottom:1px solid var(--line); }
+.faq-item summary{
+  display:flex; align-items:center; justify-content:space-between; gap:20px;
+  min-height:64px; padding-block:18px; cursor:pointer; list-style:none;
+}
+.faq-item summary::-webkit-details-marker{ display:none; }
+.faq-item h4{ font-size:1.125rem; font-weight:500; line-height:1.35; }
+.faq-item summary:hover h4{ color:var(--teal); }
+.faq-item summary svg{ flex:0 0 20px; color:var(--teal); }
+.faq-haste{ transform-origin:center; transition:transform .2s ease; }
+.faq-item[open] .faq-haste{ transform:scaleY(0); }
+.faq-resposta{ padding-bottom:26px; color:var(--body); max-width:42em; }
+.faq-resposta > * + *{ margin-top:14px; }
+.faq-resposta a{ color:var(--teal); text-underline-offset:4px; }
+.faq-resposta a:hover{ color:var(--ink); }
+.faq-resposta strong{ font-weight:600; color:var(--ink); }
+.faq-resposta em{ font-style:normal; }
+.faq-resposta ol{ counter-reset:passo; display:flex; flex-direction:column; gap:12px; }
+.faq-resposta li{ position:relative; padding-left:30px; counter-increment:passo; }
+.faq-resposta li::before{ content:counter(passo); position:absolute; left:0; font-weight:500; color:var(--teal); }
+.faq-resposta code{ padding:2px 8px; background:var(--panel); border-radius:6px; font-family:inherit; color:var(--ink); white-space:nowrap; }
+
 /* Contato */
 .contato{ background:var(--panel); }
 .contato h2{ margin-bottom:14px; font-size:2.25rem; line-height:1.05; letter-spacing:-.015em; }
@@ -250,6 +280,10 @@
   .sobre-texto{ padding:clamp(32px,5vw,72px) var(--gutter); }
   .sobre-texto h2{ font-size:clamp(2rem,3.2vw,3rem); }
   .sobre-cargo{ margin-bottom:22px; }
+
+  .faq .wrap{ display:grid; grid-template-columns:minmax(0,5fr) minmax(0,7fr); gap:32px 64px; align-items:start; }
+  .faq-topo{ position:sticky; top:112px; margin:0; }
+  .faq-item summary{ padding-block:20px; }
 
   .contato .wrap{ gap:32px 64px; }
   .contato h2{ font-size:clamp(2rem,3.2vw,3rem); line-height:1.06; }
