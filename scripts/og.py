@@ -80,6 +80,7 @@ async def main(todas):
         fixos = [
             (OG / "ganica.png", cartao("Consultoria de CRO para e-commerce", "Seu tráfego já foi conquistado. O problema é o que acontece depois do clique.", "", "ganica.com.br"), 1200, 630),
             (OG / "estudos.png", cartao("Estudos exclusivos de CRO", "Biblioteca de estudos: dado de mercado, heatmap real e funil de conversão.", "", "ganica.com.br/estudos"), 1200, 630),
+            (OG / "consultoria-de-ecommerce.png", cartao("Consultoria de e-commerce", "Consultoria de e-commerce para vender mais a quem já visita a sua loja.", "", "ganica.com.br"), 1200, 630),
             (RAIZ / "src" / "assets" / "img" / "logo-ganica.png", icone(512), 512, 512),
             (RAIZ / "src" / "assets" / "img" / "favicon-48.png", icone(48), 48, 48),
             (RAIZ / "src" / "assets" / "img" / "apple-touch-icon.png", icone(180), 180, 180),

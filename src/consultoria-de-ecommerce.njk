@@ -1,0 +1,413 @@
+---
+permalink: /consultoria-de-ecommerce/index.html
+---
+{%- set pagina = site.url + "/consultoria-de-ecommerce/" -%}
+{%- set titulo = "Consultoria de e-commerce: o que é e quando contratar" -%}
+{%- set descricao = "Consultoria de e-commerce: o que é, o que faz, quando contratar e quais resultados esperar, com dados do Brasil, um caso real e a ligação com o CRO." -%}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<script>
+  window.dataLayer = window.dataLayer || [];
+  dataLayer.push({ event: 'page_data', page_type: 'service', page_language: 'pt-BR', business_unit: 'ganica_cro' });
+</script>
+<!-- TODO: Colar aqui o snippet padrão do Google Tag Manager -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{ titulo }} | Ganica</title>
+<meta name="description" content="{{ descricao }}">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="{{ site.autor }}">
+<link rel="canonical" href="{{ pagina }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.nome }}">
+<meta property="og:title" content="{{ titulo }}">
+<meta property="og:description" content="{{ descricao }}">
+<meta property="og:url" content="{{ pagina }}">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="{{ site.url }}/assets/og/consultoria-de-ecommerce.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Consultoria de e-commerce da Ganica">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ titulo }}">
+<meta name="twitter:description" content="{{ descricao }}">
+<meta name="twitter:image" content="{{ site.url }}/assets/og/consultoria-de-ecommerce.png">
+{% include "partials/head-comum.njk" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "{{ site.url }}/#organization",
+      "name": "{{ site.nome }}",
+      "url": "{{ site.url }}/",
+      "logo": { "@type": "ImageObject", "url": "{{ site.url }}/logo-ganica.png", "width": 512, "height": 512 },
+      "description": {{ site.orgDescricao | json | safe }},
+      "email": "{{ site.email }}",
+      "founder": { "@id": "{{ site.url }}/#narcipe-viana" }
+    },
+    {
+      "@type": "Person",
+      "@id": "{{ site.url }}/#narcipe-viana",
+      "name": "{{ site.autor }}",
+      "jobTitle": "{{ site.autorCargo }}",
+      "url": "{{ site.url }}/sobre/",
+      "worksFor": { "@id": "{{ site.url }}/#organization" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "{{ pagina }}#page",
+      "url": "{{ pagina }}",
+      "name": {{ titulo | json | safe }},
+      "description": {{ descricao | json | safe }},
+      "inLanguage": "pt-BR",
+      "isPartOf": { "@id": "{{ site.url }}/#website" },
+      "mainEntity": { "@id": "{{ pagina }}#servico" },
+      "author": { "@id": "{{ site.url }}/#narcipe-viana" },
+      "publisher": { "@id": "{{ site.url }}/#organization" },
+      "breadcrumb": { "@id": "{{ pagina }}#breadcrumb" }
+    },
+    {
+      "@type": "Service",
+      "@id": "{{ pagina }}#servico",
+      "name": "Consultoria de e-commerce",
+      "serviceType": "Consultoria de e-commerce com foco em CRO",
+      "url": "{{ pagina }}",
+      "description": "Análise da loja virtual para descobrir o que limita as vendas e definir o que corrigir primeiro, com foco em conversão.",
+      "provider": { "@id": "{{ site.url }}/#organization" },
+      "areaServed": { "@type": "Country", "name": "Brasil" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ pagina }}#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Início", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Consultoria de e-commerce", "item": "{{ pagina }}" }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+{% include "css/base.css" %}
+{% include "css/artigo.css" %}
+{% include "css/home.css" %}
+{% include "css/consultoria.css" %}
+</style>
+</head>
+<body>
+<!-- TODO: Colar aqui o snippet <noscript> padrão do Google Tag Manager -->
+
+{% set ancora = "/" %}{% set origem = "consultoria_" %}
+{% include "partials/header.njk" %}
+
+<main id="conteudo">
+
+<section class="cons-hero com-trama">
+  <div class="wrap">
+    <div class="cons-hero-texto">
+      <nav aria-label="Trilha de navegação"><p class="breadcrumb"><a href="/">Início</a><span class="sep">/</span>Consultoria de <span class="nw">e-commerce</span></p></nav>
+      <h1>Consultoria de <span class="nw">e-commerce</span> para vender mais a <em>quem já visita a sua loja.</em></h1>
+      <p class="cons-lead">Você investe para levar pessoas até a loja, e a maior parte delas sai sem comprar. A consultoria mostra, com dados, onde essa venda se perde e o que corrigir primeiro.</p>
+      <div class="hero-ctas">
+        <a href="/#contato" class="btn btn-ambar js-track-click" data-cta-location="consultoria_hero">Solicitar diagnóstico <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 10h14M11 4l6 6-6 6"/></svg></a>
+        <a href="#conta" class="link-simples js-track-click" data-cta-location="consultoria_hero_conta">Fazer a conta da minha loja</a>
+      </div>
+    </div>
+    <div class="folha cons-definicao" id="o-que-e">
+      <h2>O que é consultoria de <span class="nw">e-commerce</span>?</h2>
+      <p>Consultoria de <span class="nw">e-commerce</span> é o trabalho de um especialista que analisa uma loja virtual, descobre o que limita as vendas e orienta o que mudar, em que ordem e por quê.</p>
+      <p>Ela olha a loja inteira: a medição, a origem das visitas, as páginas, o checkout e a recompra. No fim, você tem um plano que o seu time consegue executar, com o efeito de cada mudança medido em pedidos e receita.</p>
+    </div>
+  </div>
+</section>
+
+<section id="o-que-faz" class="cons-branco secao">
+  <div class="wrap cons-dupla">
+    <div class="cons-topo">
+      <h2 class="titulo-secao">O que uma consultoria de <span class="nw">e-commerce</span> faz?</h2>
+      <p>Ela percorre o mesmo caminho do seu cliente e faz uma pergunta em cada etapa. A ordem importa, porque um problema no começo distorce a leitura de tudo o que vem depois.</p>
+    </div>
+    <div>
+      <ol class="percurso">
+        <li>
+          <p class="percurso-etapa">Medição</p>
+          <h3>Os números da loja estão certos?</h3>
+          <p>Antes de qualquer conclusão, é preciso confirmar que cada visita e cada pedido são contados uma vez só. Sem isso, a decisão parte de um número errado.</p>
+          <a href="/auditoria-rastreamento-ga4-gtm-ecommerce.html" class="js-track-click" data-cta-location="consultoria_etapa_medicao">Como auditar o rastreamento</a>
+        </li>
+        <li>
+          <p class="percurso-etapa">Visitas</p>
+          <h3>Quem chega tem intenção de comprar?</h3>
+          <p>A análise separa os canais, e dentro deles quem é novo e quem já conhece a loja. É assim que se descobre se o problema está no site ou no público que ele recebe.</p>
+          <a href="/conversao-por-canal-novo-vs-recorrente.html" class="js-track-click" data-cta-location="consultoria_etapa_visitas">Como ler a conversão por canal</a>
+        </li>
+        <li>
+          <p class="percurso-etapa">Páginas</p>
+          <h3>O cliente encontra o que precisa para decidir?</h3>
+          <p>Preço, prazo, frete, medidas, avaliações e troca precisam aparecer na hora da dúvida. O que falta na página vira desistência ou mensagem no atendimento.</p>
+          <a href="/estrutura-pagina-de-produto-ecommerce.html" class="js-track-click" data-cta-location="consultoria_etapa_paginas">O que uma página de produto precisa ter</a>
+        </li>
+        <li>
+          <p class="percurso-etapa">Checkout</p>
+          <h3>Quem decidiu comprar consegue pagar?</h3>
+          <p>Aqui a intenção é a mais alta da loja, e cada campo ou confirmação a mais pesa. O celular merece uma leitura separada, porque a perda pode estar em um passo só.</p>
+          <a href="/conversao-checkout-mobile-funil-por-dispositivo.html" class="js-track-click" data-cta-location="consultoria_etapa_checkout">Onde o celular perde a venda</a>
+        </li>
+        <li>
+          <p class="percurso-etapa">Recompra</p>
+          <h3>Cada cliente compra o quanto poderia?</h3>
+          <p>A última etapa olha o valor do pedido e a volta do cliente. Vender de novo para quem já comprou dispensa pagar outra vez para ser descoberto.</p>
+          <a href="/crescimento-ecommerce-brasil-receita-por-cliente.html" class="js-track-click" data-cta-location="consultoria_etapa_recompra">De onde vem o crescimento no Brasil</a>
+        </li>
+      </ol>
+      <p class="cons-fecho">As respostas viram uma lista única, ordenada pelo efeito esperado na receita. É essa ordem que diz ao seu time o que fazer na próxima semana e o que pode esperar.</p>
+    </div>
+  </div>
+</section>
+
+<section id="importancia" class="secao">
+  <div class="wrap">
+    <div class="cons-topo cons-topo-largo">
+      <h2 class="titulo-secao">Por que a consultoria é importante para a sua loja?</h2>
+      <div>
+      <p>Porque é comum a loja saber que vende pouco e não saber por quê. No <a href="https://site.nuvemshop.com.br/hubfs/%5BBR%5D%20Descarreg%C3%A1veis/NuvemCommerce%202026.pdf" target="_blank" rel="noopener">NuvemCommerce 2026</a>, pesquisa da Nuvemshop com mais de 1.500 lojistas, a baixa taxa de conversão foi o desafio mais citado, por 57% deles. No mesmo relatório, de cada 100 visitas, cerca de uma terminou em compra: a média de 2025 foi de 0,75% nas lojas que faturam até R$ 100 mil por mês e de 1,17% nas maiores.</p>
+      <p>Mesmo assim, 64% dos lojistas da pesquisa pretendem priorizar anúncios online em 2026, ou seja, trazer mais visitas. Só que existe outro caminho, e a conta abaixo compara os dois com os números da sua loja.</p>
+      </div>
+    </div>
+    <div class="conta" id="conta">
+      <form class="conta-campos" id="contaForm" autocomplete="off">
+        <h3>Quanto vale converter um pouco melhor?</h3>
+        <div class="conta-linha">
+          <label for="contaVisitas">Visitas por mês</label>
+          <input id="contaVisitas" type="text" inputmode="numeric" value="50.000" maxlength="11">
+        </div>
+        <div class="conta-linha">
+          <label for="contaPedidos">Pedidos por mês</label>
+          <input id="contaPedidos" type="text" inputmode="numeric" value="500" maxlength="9">
+        </div>
+        <div class="conta-linha">
+          <label for="contaTicket">Valor médio do pedido, em reais</label>
+          <input id="contaTicket" type="text" inputmode="numeric" value="200" maxlength="7">
+        </div>
+        <fieldset class="conta-cenario">
+          <legend>E se a conversão subisse</legend>
+          <div>
+            <label><input type="radio" name="ganho" value="0.1"><span>0,1 ponto</span></label>
+            <label><input type="radio" name="ganho" value="0.2" checked><span>0,2 ponto</span></label>
+            <label><input type="radio" name="ganho" value="0.3"><span>0,3 ponto</span></label>
+          </div>
+        </fieldset>
+      </form>
+      <div class="conta-saida" id="contaSaida" aria-live="polite">
+        <p class="conta-rotulo">A mais por mês, com as mesmas visitas</p>
+        <p class="conta-valor" id="contaValor">R$ 20.000</p>
+        <p id="contaConversao">A conversão iria de 1,00% para 1,20%, com 100 pedidos a mais.</p>
+        <p class="conta-trafego" id="contaTrafego">Para chegar ao mesmo valor só com tráfego, a loja precisaria de 10.000 visitas a mais todo mês.</p>
+        <p class="conta-nota">É uma simulação, não uma promessa. Ela supõe que o valor médio do pedido não muda e que as visitas novas comprariam como as atuais.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="quando-contratar" class="cons-branco secao">
+  <div class="wrap">
+    <div class="cons-topo cons-topo-largo">
+      <h2 class="titulo-secao">Por que contratar, e quando ainda não é a hora?</h2>
+      <div>
+      <p>Contratar uma consultoria faz sentido quando a loja já vende, mas ninguém consegue apontar com segurança o que impede que ela venda mais. Um olhar de fora ajuda porque não tem apego às decisões antigas.</p>
+      </div>
+    </div>
+    <div class="momento">
+      <div class="momento-sim">
+        <h3>Sinais de que chegou a hora</h3>
+        <ul>
+          <li>A verba de anúncio sobe e os pedidos não acompanham.</li>
+          <li>O celular traz muitas visitas e converte bem menos que o computador.</li>
+          <li>Cada relatório mostra um número diferente para as mesmas vendas.</li>
+          <li>As mudanças no site são decididas por opinião.</li>
+          <li>A lista de melhorias é longa e ninguém sabe por onde começar.</li>
+        </ul>
+      </div>
+      <div class="momento-nao">
+        <h3>Quando é melhor esperar</h3>
+        <ul>
+          <li>A loja acabou de abrir e quase não recebe visitas.</li>
+          <li>O produto ou o preço ainda estão sendo definidos.</li>
+          <li>Não há ninguém disponível para colocar as correções no ar.</li>
+        </ul>
+        <p>Nesses casos, o dinheiro rende mais em outro lugar. Se for o seu, a Ganica diz isso já na primeira conversa.</p>
+      </div>
+    </div>
+
+    <h3 class="comparar-titulo">Consultoria, agência ou time interno?</h3>
+    <p class="comparar-intro">As três opções resolvem problemas diferentes e podem trabalhar juntas. A escolha depende do que falta hoje na sua operação.</p>
+    <div class="comparar">
+      <div>
+        <h4>Consultoria</h4>
+        <dl>
+          <dt>Quando falta</dt><dd>Saber o que está travando as vendas.</dd>
+          <dt>O que entrega</dt><dd>Diagnóstico, prioridades e leitura dos resultados.</dd>
+          <dt>O que considerar</dt><dd>Parte das correções depende do time técnico da loja.</dd>
+        </dl>
+      </div>
+      <div>
+        <h4>Agência</h4>
+        <dl>
+          <dt>Quando falta</dt><dd>Gente para operar campanhas, conteúdo ou criação todo mês.</dd>
+          <dt>O que entrega</dt><dd>Execução contínua nos canais contratados.</dd>
+          <dt>O que considerar</dt><dd>Rende mais quando o problema a resolver já está claro.</dd>
+        </dl>
+      </div>
+      <div>
+        <h4>Time interno</h4>
+        <dl>
+          <dt>Quando falta</dt><dd>Dedicação diária e conhecimento profundo do negócio.</dd>
+          <dt>O que entrega</dt><dd>Continuidade e resposta rápida no dia a dia.</dd>
+          <dt>O que considerar</dt><dd>Leva tempo para contratar e formar cada especialidade.</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="resultados" class="secao">
+  <div class="wrap">
+    <div class="cons-topo cons-topo-largo">
+      <h2 class="titulo-secao">Quais resultados uma consultoria de <span class="nw">e-commerce</span> entrega?</h2>
+      <div>
+      <p>O primeiro resultado é clareza, e ele chega com o diagnóstico. O segundo aparece nas vendas, depois que as correções vão ao ar, e o tamanho dele depende do problema encontrado.</p>
+      </div>
+    </div>
+    <ul class="entrega-lista">
+      <li><h3>Um número em que dá para confiar</h3><p>A medição conferida, para que a reunião discuta o que fazer, e não qual relatório está certo.</p></li>
+      <li><h3>Uma ordem de prioridade</h3><p>Cada oportunidade com o efeito esperado na receita. O time sabe o que vem primeiro e por quê.</p></li>
+      <li><h3>Mais receita por visita</h3><p>O ganho é medido em pedidos e receita, comparando o antes e o depois, e não em cliques.</p></li>
+    </ul>
+    <div class="caso">
+      <div class="caso-texto">
+        <h3>Um caso real: o checkout no celular</h3>
+        <p>Num <span class="nw">e-commerce</span> brasileiro, o celular acompanhava o computador até a entrada no checkout e perdia a venda no último passo. O diagnóstico localizou essa perda e estimou quanto ela custava. O cliente, então, trocou o checkout.</p>
+        <a href="/case-cro-checkout-mobile-conversao.html" class="btn btn-leve js-track-click" data-cta-location="consultoria_caso">Ler o caso completo</a>
+      </div>
+      <div class="caso-dado">
+        <div class="caso-linha">
+          <p>Antes</p>
+          <div class="caso-pontos" aria-hidden="true"><i class="cheio"></i><i></i><i></i><i></i><i></i></div>
+          <p><strong>Cerca de 1 em cada 5</strong> concluía o pedido</p>
+        </div>
+        <div class="caso-linha">
+          <p>Depois</p>
+          <div class="caso-pontos" aria-hidden="true"><i class="cheio"></i><i class="cheio"></i><i></i><i></i><i></i></div>
+          <p><strong>Perto de 2 em cada 5</strong> concluem o pedido</p>
+        </div>
+        <p class="caso-nota">Pessoas que iniciaram o checkout no celular. Dados anonimizados de um único caso, comparando o período anterior e o posterior à mudança. Cada loja tem o seu ponto de partida.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="perguntas-frequentes" class="faq secao">
+  <div class="wrap">
+    <div class="faq-topo">
+      <h2 class="titulo-secao">Dúvidas de quem está pensando em contratar.</h2>
+      <p>Preço, prazo e o que esperar, respondidos sem rodeio.</p>
+    </div>
+    <div class="faq-grupo">
+      {%- for f in faqConsultoria.perguntas %}
+      <details class="faq-item"{% if loop.first %} open{% endif %}>
+        <summary><h3>{{ f.pergunta | semQuebraHifen | safe }}</h3><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 10h12"/><path class="faq-haste" d="M10 4v12"/></svg></summary>
+        <div class="faq-resposta">{{ f.resposta | md | safe }}</div>
+      </details>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section id="cro" class="cons-cro">
+  <div class="wrap">
+    <div class="cons-cro-texto">
+      <h2 class="titulo-secao">Onde a consultoria de <span class="nw">e-commerce</span> encontra o CRO.</h2>
+      <div>
+        <p>Existem consultorias para abrir a loja, para logística, para a parte fiscal e para mídia. A Ganica escolheu uma especialidade: o que acontece depois do clique.</p>
+        <p>Esse trabalho se chama CRO, sigla em inglês para otimização da taxa de conversão. Ele descobre por que parte das visitas sai sem comprar e corrige a causa. A melhora vale para todas as visitas da loja, venham elas de anúncio, do Google ou de indicação.</p>
+        <p>Por isso, na Ganica, a consultoria de <span class="nw">e-commerce</span> começa pela conversão. O restante do site mostra como isso funciona na prática.</p>
+      </div>
+    </div>
+    <ul class="caminhos">
+      <li><a href="/#metodo" class="js-track-click" data-cta-location="consultoria_caminho_metodo"><strong>O método</strong><span>As quatro etapas de todo projeto: diagnóstico, priorização, execução e validação.</span></a></li>
+      <li><a href="/#diagnostico" class="js-track-click" data-cta-location="consultoria_caminho_diagnostico"><strong>O Diagnóstico de Conversão</strong><span>O ponto de entrada: o que você recebe e em quantos dias.</span></a></li>
+      <li><a href="/estudos/" class="js-track-click" data-cta-location="consultoria_caminho_estudos"><strong>Os estudos</strong><span>{{ collections.estudos | length }} análises abertas, com dado e fonte, para aplicar na sua loja.</span></a></li>
+      <li><a href="/sobre/" class="js-track-click" data-cta-location="consultoria_caminho_sobre"><strong>Quem conduz</strong><span>Sou Narcipe Viana, trabalho com <span class="nw">e-commerce</span> desde 2019 e cuido do projeto com você do início ao fim.</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section id="contato" class="cta-final">
+  <div class="wrap">
+    <h2>Vamos descobrir onde a sua loja perde a venda?</h2>
+    <p>O primeiro passo é uma conversa sobre a sua operação. A partir dela eu digo, com franqueza, se um diagnóstico faz sentido agora.</p>
+    <div class="hero-ctas">
+      <a href="/#contato" class="btn btn-ambar js-track-click" data-cta-location="consultoria_cta_final">Solicitar diagnóstico</a>
+      <a href="/investir-em-cro-ecommerce.html" class="btn btn-leve js-track-click" data-cta-location="consultoria_cta_final_secondary">Ler sobre tráfego e CRO</a>
+    </div>
+  </div>
+</section>
+</main>
+
+{% include "partials/footer.njk" %}
+{% include "partials/scripts-artigo.njk" %}
+<script>
+  // Simulação de conversão. Sem JavaScript, o exemplo inicial continua na tela e correto.
+  (function(){
+    var form = document.getElementById('contaForm');
+    if(!form) return;
+    var campos = ['contaVisitas', 'contaPedidos', 'contaTicket'].map(function(id){ return document.getElementById(id); });
+    var saida = {};
+    ['contaValor', 'contaConversao', 'contaTrafego'].forEach(function(id){ saida[id] = document.getElementById(id); });
+    var numero = new Intl.NumberFormat('pt-BR', { maximumFractionDigits:0 });
+    var taxa = new Intl.NumberFormat('pt-BR', { minimumFractionDigits:2, maximumFractionDigits:2 });
+    var usado = false;
+
+    function ler(campo){ return parseInt(campo.value.replace(/\D/g, ''), 10) || 0; }
+
+    function calcular(){
+      var visitas = ler(campos[0]), pedidos = ler(campos[1]), ticket = ler(campos[2]);
+      var ganho = parseFloat(form.querySelector('[name="ganho"]:checked').value);
+      var aviso = '';
+      if(!visitas || !pedidos || !ticket) aviso = 'Preencha os três campos para ver a conta.';
+      else if(pedidos > visitas) aviso = 'O número de pedidos está maior que o de visitas. Confira os dois campos.';
+      if(aviso){
+        saida.contaValor.textContent = 'R$ 0';
+        saida.contaConversao.textContent = aviso;
+        saida.contaTrafego.hidden = true;
+        return;
+      }
+      var atual = pedidos / visitas * 100;
+      var aMais = visitas * ganho / 100;
+      saida.contaValor.textContent = 'R$ ' + numero.format(aMais * ticket);
+      saida.contaConversao.textContent = 'A conversão iria de ' + taxa.format(atual) + '% para ' + taxa.format(atual + ganho) + '%, com ' +
+        (Math.round(aMais) === 1 ? '1 pedido' : numero.format(aMais) + ' pedidos') + ' a mais.';
+      saida.contaTrafego.textContent = 'Para chegar ao mesmo valor só com tráfego, a loja precisaria de ' + numero.format(aMais / (pedidos / visitas)) + ' visitas a mais todo mês.';
+      saida.contaTrafego.hidden = false;
+    }
+
+    form.addEventListener('submit', function(e){ e.preventDefault(); });
+    campos.forEach(function(campo){
+      campo.addEventListener('blur', function(){ var n = ler(campo); campo.value = n ? numero.format(n) : ''; });
+    });
+    form.addEventListener('input', function(){
+      calcular();
+      if(usado) return;
+      usado = true;
+      // Só registra o uso; os números digitados não são enviados.
+      window.dataLayer = window.dataLayer || [];
+      dataLayer.push({ event:'calculator_use', calculator_name:'consultoria_conversao' });
+    });
+    calcular();
+  })();
+</script>
+</body>
+</html>

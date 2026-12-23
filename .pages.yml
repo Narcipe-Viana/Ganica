@@ -171,3 +171,23 @@ content:
                 label: "Resposta (aceita links e listas em Markdown; o Schema é atualizado junto)"
                 type: text
                 required: true
+
+  - name: faq_consultoria
+    label: "Perguntas frequentes da página de consultoria"
+    type: file
+    path: src/_data/faqConsultoria.json
+    format: json
+    fields:
+      - name: perguntas
+        label: "Perguntas"
+        type: object
+        list: true
+        fields:
+          - name: pergunta
+            label: "Pergunta"
+            type: string
+            required: true
+          - name: resposta
+            label: "Resposta (aceita links em Markdown)"
+            type: text
+            required: true

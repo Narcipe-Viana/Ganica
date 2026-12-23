@@ -1,0 +1,24 @@
+{
+  "perguntas": [
+    {
+      "pergunta": "Quanto custa uma consultoria de e-commerce?",
+      "resposta": "O preço depende do escopo do trabalho e do tamanho da operação, por isso não existe uma tabela única no mercado. Na Ganica, o projeto tem escopo e prazo fechados, e o investimento é dimensionado pela receita mensal da loja. O valor é enviado depois de uma conversa inicial, sem mensalidade e sem cobrança por hora."
+    },
+    {
+      "pergunta": "Quanto tempo dura a consultoria?",
+      "resposta": "O primeiro passo da Ganica é o [Diagnóstico de Conversão](/#diagnostico). Ele leva cerca de 14 dias quando a medição da loja já está saudável e cerca de 20 dias quando ela precisa de ajustes. O tempo das correções depende do que o diagnóstico encontrar e da disponibilidade do time técnico da loja."
+    },
+    {
+      "pergunta": "Uma consultoria pode garantir aumento de vendas?",
+      "resposta": "Não com seriedade. O resultado depende do problema encontrado, do volume de visitas e de as correções irem ao ar. O que dá para exigir de uma consultoria é método: a perda localizada, uma estimativa de quanto ela custa e a comparação do antes e do depois em pedidos e receita."
+    },
+    {
+      "pergunta": "Vale a pena para uma loja com pouco tráfego?",
+      "resposta": "Depende do que falta. Se quase ninguém visita a loja, atrair as primeiras visitas vem antes. Se as visitas já chegam, ainda que em volume modesto, o trabalho se apoia em análise do funil, gravações de navegação e conversa com clientes, porque o teste A/B exige muito tráfego. O estudo sobre [quantos testes uma loja aguenta](/ia-cro-testes-ab-ecommerce.html) mostra essa conta."
+    },
+    {
+      "pergunta": "Preciso trocar de plataforma para começar?",
+      "resposta": "Não. A análise parte da loja como ela está hoje. A troca de plataforma só deve entrar na conversa quando um limite dela impede uma correção importante, e mesmo assim depois de comparar o custo da mudança com a venda que se espera recuperar."
+    }
+  ]
+}
