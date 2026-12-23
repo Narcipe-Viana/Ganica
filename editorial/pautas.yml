@@ -942,13 +942,13 @@ pautas:
 
   - id: 54
     tipo: base
-    status: pronta
-    publicar_em: 2026-12-24
+    status: publicada
+    publicado_em: 2026-12-22
     arquivo: src/artigos/analisar-site-com-claude-no-chrome.md
     slug: analisar-site-com-claude-no-chrome
     usa_dado_cliente: false
     origem: "Pedido do Narcipe em 22/12/2026: ensinar a usar a extensão de navegador do Claude Code para analisar o próprio site e extrair insights."
-    revisao: "Escrito em 22/12/2026 e revisado contra a documentação oficial do mesmo dia. Agendado com rascunho: false e publicar_em: 2026-12-24 (quinta, sem execução da tarefa): o build diário das 00:05 publica sozinho e avisa o IndexNow. Na próxima execução da tarefa, conferir que está no sitemap no ar e marcar status: publicada."
+    revisao: "Escrito em 22/12/2026 e revisado contra a documentação oficial do mesmo dia. Estava agendado para 24/12/2026; antecipado a pedido do Narcipe."
     titulo_provisorio: "Como analisar o seu site com o Claude no Chrome e sair com hipóteses, não com palpites"
     tese: >-
       A extensão do Claude percorre o site como um visitante e mostra onde olhar, mas a ferramenta também erra
