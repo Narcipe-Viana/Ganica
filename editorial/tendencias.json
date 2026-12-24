@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T15:45:01+00:00",
+ "gerado_em": "2026-12-24T15:39:14+00:00",
  "geo": "BR",
  "janela_explore": "últimos 90 dias",
  "aviso": "Índices do Google Trends são relativos (0 a 100) e variações percentuais; não são volume de buscas.",
@@ -7,223 +7,239 @@
   {
    "data": "2026-12-25",
    "evento": "Natal",
-   "dias_ate": 2
+   "dias_ate": 1
   }
  ],
  "em_alta_hoje": [
   {
-   "pesquisa": "alanyaspor x 1461 trabzon fk",
-   "trafego_aprox": "200+",
-   "publicado": "Wed, 23 Dec 2026 07:20:00 -0800",
-   "relevante_ecommerce": false,
-   "noticias": []
-  },
-  {
-   "pesquisa": "uol carros",
-   "trafego_aprox": "200+",
-   "publicado": "Wed, 23 Dec 2026 07:20:00 -0800",
-   "relevante_ecommerce": false,
-   "noticias": [
-    {
-     "titulo": "Brasil terá 10 novas marcas chinesas de carro em 2027; veja quais chegam",
-     "url": "https://autoesporte.globo.com/setor-automotivo/mercado-automotivo/noticia/2026/12/brasil-10-novas-marcas-chinesas-carro-2027-veja-quais-chegam.ghtml",
-     "fonte": "Autoesporte"
-    },
-    {
-     "titulo": "Invasão segue em 2027: 10 carros chineses que devem chegar no próximo ano",
-     "url": "https://www.uol.com.br/carros/noticias/redacao/2026/12/22/vai-trocar-de-carro-em-2027-veja-10-chineses-que-devem-chegar-ao-brasil.htm",
-     "fonte": "UOL"
-    },
-    {
-     "titulo": "De Dolphin GT a nova Amarok: 10 carros mais aguardados no Brasil para 2027",
-     "url": "https://www.estadao.com.br/jornal-do-carro/produto-e-lancamentos/de-dolphin-gt-a-nova-amarok-10-carros-mais-aguardados-no-brasil-para-2027/",
-     "fonte": "Estadão"
-    }
-   ]
-  },
-  {
-   "pesquisa": "temperatura agora",
-   "trafego_aprox": "200+",
-   "publicado": "Wed, 23 Dec 2026 07:20:00 -0800",
-   "relevante_ecommerce": false,
-   "noticias": [
-    {
-     "titulo": "Previsão para os próximos 5 dias",
-     "url": "https://defesacivil.sc.gov.br/previsao-para-os-proximos-5-dias-6/",
-     "fonte": "Defesa Civil - SC"
-    },
-    {
-     "titulo": "Previsão 5 dias",
-     "url": "https://ciram.epagri.sc.gov.br/index.php/2026/12/22/previsao-5-dias/",
-     "fonte": "Epagri/Ciram"
-    },
-    {
-     "titulo": "Calor pode levar Criciúma aos 37°C e sensação térmica passar dos 40°C nesta quarta",
-     "url": "https://www.4oito.com.br/noticia/calor-pode-levar-criciuma-aos-37-c-e-sensacao-termica-passar-dos-40-c-nesta-quarta-90613",
-     "fonte": "4oito"
-    }
-   ]
-  },
-  {
-   "pesquisa": "graus",
-   "trafego_aprox": "100+",
-   "publicado": "Wed, 23 Dec 2026 07:20:00 -0800",
-   "relevante_ecommerce": false,
-   "noticias": [
-    {
-     "titulo": "VÍDEO: bebê com 14 graus de miopia viraliza ao enxergar a mãe com nitidez pela primeira vez",
-     "url": "https://g1.globo.com/saude/noticia/2026/12/22/video-bebe-com-14-graus-de-miopia-viraliza-ao-enxergar-a-mae-com-nitidez-pela-primeira-vez.ghtml",
-     "fonte": "G1"
-    },
-    {
-     "titulo": "Bebê descobre 14 graus de miopia e viraliza ao enxergar com nitidez pela primeira vez",
-     "url": "https://www.cnnbrasil.com.br/comportamento/bebe-descobre-14-graus-de-miopia-e-viraliza-ao-enxergar-com-nitidez-pela-primeira-vez/",
-     "fonte": "CNN Brasil"
-    },
-    {
-     "titulo": "Com 14 graus de miopia, menino de dois anos emociona ao enxergar o sorriso da mãe com nitidez",
-     "url": "https://testonoticias.com.br/destaques/com-14-graus-de-miopia-menino-de-dois-anos-emociona-ao-enxergar-o-sorriso-da-mae-com-nitidez/",
-     "fonte": "Testo Notícias"
-    }
-   ]
-  },
-  {
-   "pesquisa": "olympiacos",
-   "trafego_aprox": "100+",
-   "publicado": "Wed, 23 Dec 2026 07:10:00 -0800",
-   "relevante_ecommerce": false,
-   "noticias": [
-    {
-     "titulo": "Olympiacos x AEK Atenas: onde assistir ao vivo e horário do clássico na Grécia",
-     "url": "https://www.r7.com/lance/onde-assistir/olympiacos-x-aek-atenas-onde-assistir-ao-vivo-e-horario-do-classico-na-grecia-23122026/",
-     "fonte": "R7"
-    },
-    {
-     "titulo": "Olympiakos Piraeus: jogos, resultados e jogadores",
-     "url": "https://www.tufutbolero.com/pt/equipa/olympiakos-piraeus",
-     "fonte": "Tu Futbolero"
-    },
-    {
-     "titulo": "Olympiakos x AEK Atenas prognóstico & odds | 23.12.2026",
-     "url": "https://www.futbol24.com/pt/apostas-palpites/previa/23-12-2026-olympiakos-aek-atenas-dica/",
-     "fonte": "Futbol24"
-    }
-   ]
-  },
-  {
-   "pesquisa": "ricardo nunes",
+   "pesquisa": "sharjah fc x al ain",
    "trafego_aprox": "500+",
-   "publicado": "Wed, 23 Dec 2026 07:10:00 -0800",
-   "relevante_ecommerce": true,
+   "publicado": "Thu, 24 Dec 2026 07:20:00 -0800",
+   "relevante_ecommerce": false,
    "noticias": [
     {
-     "titulo": "Nunes exonera secretário de Cultura após polêmicas da decoração em SP",
-     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/23/nunes-exonera-secretario-de-cultura-de-sp-apos-escandalo-da-decoracao-de-natal-e-dos-manequins-milionarios-do-parque-da-luz.ghtml",
-     "fonte": "G1"
+     "titulo": "Today's match schedule and broadcast channels.. Sharjah face Al Ain and Egypt's Al Ahli meet Ceramica",
+     "url": "https://www.voiceofemirates.com/en/sport/2026/12/24/todays-match-schedule-and-broadcast-channels-sharjah-face-al-ain-and-egypts-al-ahli-meet-ceramica/",
+     "fonte": "صوت الإمارات"
     },
     {
-     "titulo": "Mônica Bergamo: Totó deixa secretaria de Cultura de Ricardo Nunes em São Paulo",
-     "url": "https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/toto-deixa-secretaria-de-cultura-de-ricardo-nunes-em-sao-paulo.shtml",
-     "fonte": "Folha de S.Paulo"
-    },
-    {
-     "titulo": "Nunes demite secretário de Cultura após críticas por decoração de Natal",
-     "url": "https://www.poder360.com.br/poder-brasil/nunes-demite-secretario-de-cultura-apos-criticas-por-decoracao-de-natal/",
-     "fonte": "Poder360"
+     "titulo": "Sharjah v Al Ain head to head: thirteen heavy goals before Thursday",
+     "url": "https://jadwallive.com/en/news/20919",
+     "fonte": "jadwallive.com"
     }
    ]
   },
   {
-   "pesquisa": "elaine mickely",
+   "pesquisa": "al ahly",
    "trafego_aprox": "100+",
-   "publicado": "Wed, 23 Dec 2026 07:10:00 -0800",
+   "publicado": "Thu, 24 Dec 2026 07:20:00 -0800",
+   "relevante_ecommerce": false,
+   "noticias": [
+    {
+     "titulo": "Preview: Al Ahly take on Ceramica Cleopatra in Egyptian Premier League",
+     "url": "https://www.alahlyegypt.com/en/news/article/preview-al-ahly-aim-to-strengthen-league-campaign-against-ceramica-cleopatra",
+     "fonte": "الموقع الرسمي للنادي الأهلي المصري"
+    },
+    {
+     "titulo": "Al Ahly can cut Pyramids’ lead to five points without Emam Ashour",
+     "url": "https://sportnewsafrica.com/en/news/al-ahly-can-cut-pyramids-lead-to-five-points-without-emam-ashour/",
+     "fonte": "Sport News Africa"
+    },
+    {
+     "titulo": "Mahmoud Nagy to officiate Al Ahly vs Cleopatra FC… | Yalla Shoot",
+     "url": "https://www.ysscores.com/en/news/14132093/mahmoud-nagy-to-officiate-al-ahly-vs-cleopatra-fc-in-egyptian-league",
+     "fonte": "YSscores"
+    }
+   ]
+  },
+  {
+   "pesquisa": "quem ama cuida?",
+   "trafego_aprox": "1000+",
+   "publicado": "Thu, 24 Dec 2026 07:10:00 -0800",
    "relevante_ecommerce": true,
    "noticias": [
     {
-     "titulo": "Elaine Mickely fala do primeiro Natal como avó e explica ausência do neto na celebração: 'Os dois vão estar no coração'",
-     "url": "https://gshow.globo.com/cultura-pop/famosos/noticia/elaine-mickely-fala-do-primeiro-natal-como-avo-e-explica-ausencia-do-neto-na-celebracao-os-dois-vao-estar-no-coracao.ghtml",
+     "titulo": "Quem Ama Cuida: Carmita passa noite de Natal com Ademir",
+     "url": "https://gshow.globo.com/novelas/quem-ama-cuida/vem-por-ai/noticia/quem-ama-cuida-carmita-passa-noite-de-natal-com-ademir.ghtml",
      "fonte": "Gshow"
     },
     {
-     "titulo": "Elaine Mickely revela como será o primeiro Natal como avó e conta ausência de um dos netos",
-     "url": "https://www.otempo.com.br/super-noticia/famosos/2026/12/23/elaine-mickely-revela-como-sera-o-primeiro-natal-como-avo-e-conta-ausencia-de-um-dos-netos",
+     "titulo": "'Quem Ama Cuida': de malas na mão, Bruna faz aviso importante a Heitor",
+     "url": "https://www.otempo.com.br/entretenimento/novelas/quem-ama-cuida/2026/12/23/quem-ama-cuida-de-malas-na-mao-bruna-faz-aviso-importante-a-heitor",
      "fonte": "O Tempo"
+    },
+    {
+     "titulo": "Quem Ama Cuida: Ademir passa a noite de Natal com Ademir",
+     "url": "https://ofuxico.com.br/novelas/quem-ama-cuida/quem-ama-cuida-ademir-passa-a-noite-de-natal-com-ademir/",
+     "fonte": "OFuxico"
     }
    ]
   },
   {
-   "pesquisa": "luciano hang",
-   "trafego_aprox": "5000+",
-   "publicado": "Wed, 23 Dec 2026 07:00:00 -0800",
+   "pesquisa": "harry kane",
+   "trafego_aprox": "100+",
+   "publicado": "Thu, 24 Dec 2026 07:10:00 -0800",
    "relevante_ecommerce": false,
    "noticias": [
     {
-     "titulo": "Funcionária da Havan decide sair da empresa e decisão emociona Luciano Hang: \"Eu sei que é uma decisão difícil e eu nunca conseguiria fazer isso\"",
-     "url": "https://www.diariodolitoral.com.br/brasil/funcionaria-da-havan-decide-sair-da-empresa-e-decisao-emociona-luciano-hang-eu-sei-que-e-uma-decisao-dificil-e-eu-nunca-conseguiria-fazer-isso/",
-     "fonte": "Diário do Litoral"
-    },
-    {
-     "titulo": "OPINIÃO. Nos supermercados, heróis e vilões",
-     "url": "https://braziljournal.com/opiniao-nos-supermercados-herois-e-viloes",
-     "fonte": "Brazil Journal"
-    },
-    {
-     "titulo": "Governo Lula gastou R$ 170 mil com viagens de membros do grupo que invadiu mercados",
-     "url": "https://www.gazetadopovo.com.br/republica/governo-lula-gastou-r-170-mil-em-viagens-de-grupo-que-invadiu-mercados-por-kit-ceia/",
-     "fonte": "Gazeta do Povo"
-    }
-   ]
-  },
-  {
-   "pesquisa": "al-ahli saudi x al-nassr",
-   "trafego_aprox": "5000+",
-   "publicado": "Wed, 23 Dec 2026 06:50:00 -0800",
-   "relevante_ecommerce": false,
-   "noticias": [
-    {
-     "titulo": "Ao vivo: Al-Ahli x Al-Nassr | Final | Supercopa da Arábia Saudita",
-     "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-saudita/jogo/23-12-2026/ah-ahli-arabia-al-nassr-sau.ghtml",
+     "titulo": "Jornal elege Kane como melhor jogador do mundo em 2026; Raphinha é o melhor brasileiro do top-100",
+     "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/24/jornal-ingles-elege-kane-como-melhor-jogador-do-mundo-em-2026-raphinha-termina-em-12o.ghtml",
      "fonte": "ge"
     },
     {
-     "titulo": "Al-Ahli Saudi x Al-Nassr pela Supercopa Saudita: onde assistir ao vivo, horário e escalação",
-     "url": "https://www.estadao.com.br/esportes/futebol/al-ahli-saudi-x-al-nassr-pela-supercopa-saudita-onde-assistir-ao-vivo-horario-e-escalacao/",
+     "titulo": "Jornal inglês elege os 100 melhores jogadores do ano sem nenhum brasileiro no Top 10",
+     "url": "https://www.estadao.com.br/esportes/futebol/jornal-ingles-elege-os-100-melhores-jogadores-do-ano-sem-nenhum-brasileiro-no-top-10/",
      "fonte": "Estadão"
     },
     {
-     "titulo": "Sem gol de Cristiano, Al-Nassr vence e vai à final da Supercopa Saudita",
-     "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/20/sem-gol-de-cristiano-al-nassr-vence-e-vai-a-final-na-arabia.ghtm",
+     "titulo": "Jornal monta top-100 com Kane melhor do mundo e Raphinha melhor brasileiro",
+     "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/24/jornal-monta-top-100-com-kane-melhor-do-mundo-e-raphinha-melhor-brasileiro.ghtm",
      "fonte": "UOL"
     }
    ]
   },
   {
-   "pesquisa": "temperatura rio de janeiro",
-   "trafego_aprox": "2000+",
-   "publicado": "Wed, 23 Dec 2026 06:50:00 -0800",
+   "pesquisa": "sensacao termica",
+   "trafego_aprox": "100+",
+   "publicado": "Thu, 24 Dec 2026 07:10:00 -0800",
    "relevante_ecommerce": false,
    "noticias": [
     {
-     "titulo": "Rio entra no nível 4 de calor pela segunda vez, quase dois anos após o primeiro registro",
-     "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/23/rio-nivel-4-de-calor.ghtml",
+     "titulo": "Sensação térmica: entenda como é medida e por que ela pode variar de pessoa para pessoa",
+     "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/24/sensacao-termica-entenda-como-e-medida-e-por-que-ela-pode-variar-de-pessoa-para-pessoa.ghtml",
      "fonte": "G1"
     },
     {
-     "titulo": "Em dia de calor intenso, Baixada Fluminense tem chuva de granizo",
-     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/23/em-dia-de-calor-intenso-baixada-fluminense-tem-chuva-de-granizo.ghtm",
-     "fonte": "UOL Notícias"
+     "titulo": "Calor em Itaperuna nesta terça (22): sensação térmica de até 43°C, termômetros de rua em 43,06°C, máxima de 37°C pelo Inmet e alerta da Defesa Civil.",
+     "url": "https://www.portalviu.com.br/cidades/sensacao-termica-itaperuna-termometros-rua-43-graus/attachment/foto-destacada-700x350-237",
+     "fonte": "www.portalviu.com.br"
     },
     {
-     "titulo": "Defesa Civil emite alerta de calor extremo no Rio; temperaturas podem chegar aos 40°C",
-     "url": "https://veja.abril.com.br/agenda-verde/defesa-civil-emite-alerta-de-calor-extremo-no-rio-temperaturas-podem-chegar-aos-40c/",
-     "fonte": "VEJA"
+     "titulo": "Onda de calor eleva sensação térmica a 46°C em Itaperuna - Campos 24 Horas | Seu Jornal Online",
+     "url": "https://campos24horas.com.br/noticia/onda-de-calor-eleva-sensacao-termica-a-46c-em-itaperuna",
+     "fonte": "Campos 24Horas | Seu jornal na internet!"
+    }
+   ]
+  },
+  {
+   "pesquisa": "americano",
+   "trafego_aprox": "100+",
+   "publicado": "Thu, 24 Dec 2026 07:00:00 -0800",
+   "relevante_ecommerce": false,
+   "noticias": [
+    {
+     "titulo": "FERJ confirma jogos de Flamengo e Vasco no Kleber Andrade pelo Carioca 2027",
+     "url": "https://ge.globo.com/es/futebol/noticia/2026/12/23/ferj-confirma-jogos-de-flamengo-e-vasco-no-kleber-andrade-pelo-carioca-2027.ghtml",
+     "fonte": "ge"
+    },
+    {
+     "titulo": "Ingressos para Flamengo x Americano no Kleber Andrade vão custar R$ 250",
+     "url": "https://www.agazeta.com.br/futebol/ingressos-para-flamengo-x-americano-no-kleber-andrade-vao-custar-r-250-1226",
+     "fonte": "A Gazeta"
+    },
+    {
+     "titulo": "Ingressos para Flamengo x Americano em Cariacica começam a ser vendidos nesta quinta",
+     "url": "https://tribunaonline.com.br/esportes/futebol/ingressos-para-flamengo-x-americano-em-cariacica-comecam-a-ser-vendidos-nesta-quinta/",
+     "fonte": "Tribuna Online"
+    }
+   ]
+  },
+  {
+   "pesquisa": "covid-19",
+   "trafego_aprox": "2000+",
+   "publicado": "Thu, 24 Dec 2026 06:40:00 -0800",
+   "relevante_ecommerce": false,
+   "noticias": [
+    {
+     "titulo": "Covid-19: Ministério da Saúde reforça importância da vacinação de crianças e idosos",
+     "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/covid-19-ministerio-da-saude-reforca-importancia-da-vacinacao-de-criancas-e-idosos",
+     "fonte": "Governo Federal"
+    },
+    {
+     "titulo": "Covid-19: mais de 95% de idosos e gestantes estão sem vacina em dia",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/covid-19-mais-de-95-de-idosos-e-gestantes-estao-sem-vacina-em-dia",
+     "fonte": "SBT News"
+    },
+    {
+     "titulo": "Mesmo com alta de casos de Covid-19, vacinação está abaixo da meta",
+     "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/saude/audio/2026-12/mesmo-com-alta-de-casos-de-covid-19-vacinacao-esta-abaixo-da-meta",
+     "fonte": "Agência Brasil"
+    }
+   ]
+  },
+  {
+   "pesquisa": "irmão",
+   "trafego_aprox": "200+",
+   "publicado": "Thu, 24 Dec 2026 06:40:00 -0800",
+   "relevante_ecommerce": false,
+   "noticias": [
+    {
+     "titulo": "Morre homem de 31 anos esfaqueado pelo irmão de 15 anos em Campina Grande",
+     "url": "https://g1.globo.com/pb/paraiba/noticia/2026/12/24/morre-homem-de-31-anos-esfaqueado-pelo-irmao-de-15-anos-em-campina-grande.ghtml",
+     "fonte": "G1"
+    },
+    {
+     "titulo": "Homem de 31 anos morre após ser esfaqueado pelo próprio irmão adolescente em Campina",
+     "url": "https://blogdomarciorangel.com.br/2026/12/24/homem-de-31-anos-morre-apos-ser-esfaqueado-pelo-proprio-irmao-adolescente-em-campina/",
+     "fonte": "Blog do Márcio Rangel"
+    },
+    {
+     "titulo": "Homem esfaqueado pelo irmão morre no Hospital de Trauma Campina Grande, após 10 dias",
+     "url": "https://www.reporterpb.com.br/noticia/policial/2026/12/24/homem-esfaqueado-pelo-irmao-morre-no-hospital-de-trauma-campina-grande-apos-10-dias/196190.html",
+     "fonte": "Repórter PB"
+    }
+   ]
+  },
+  {
+   "pesquisa": "companhia siderúrgica nacional",
+   "trafego_aprox": "100+",
+   "publicado": "Thu, 24 Dec 2026 06:40:00 -0800",
+   "relevante_ecommerce": false,
+   "noticias": [
+    {
+     "titulo": "CSN assina contrato para venda da alemã SWT ao grupo Megasa por 550 milhões de euros",
+     "url": "https://valor.globo.com/empresas/noticia/2026/12/24/csn-assina-contrato-para-venda-da-alem-swt-ao-grupo-megasa-por-550-milhes-de-euros.ghtml",
+     "fonte": "Valor Econômico"
+    },
+    {
+     "titulo": "CSN vende ações da Stahlwerk Thüringen à Megasa por 550 milhões de euros",
+     "url": "https://www.infomoney.com.br/mercados/csn-vende-acoes-da-stahlwerk-thuringen-a-megasa-por-550-milhoes-de-euros/",
+     "fonte": "InfoMoney"
+    },
+    {
+     "titulo": "CSN fecha acordo para vender siderúrgica alemã ao grupo espanhol Megasa",
+     "url": "https://economia.uol.com.br/noticias/reuters/2026/12/24/csn-fecha-acordo-para-vender-siderurgica-alema-ao-grupo-espanhol-megasa.htm",
+     "fonte": "UOL Economia"
+    }
+   ]
+  },
+  {
+   "pesquisa": "paapa essiedu",
+   "trafego_aprox": "200+",
+   "publicado": "Thu, 24 Dec 2026 06:40:00 -0800",
+   "relevante_ecommerce": false,
+   "noticias": [
+    {
+     "titulo": "HBO's 'Harry Potter' series director shares plans for Triwizard Tournament and season two timeline",
+     "url": "https://www.foxnews.com/outkick-culture/hbo-harry-potter-series-director-shares-plans-triwizard-tournament-season-two-timeline",
+     "fonte": "Fox News"
+    },
+    {
+     "titulo": "Severus Snape: From Alan Rickman to Paapa Essiedu",
+     "url": "https://miscelana.com/2026/12/24/severus-snape-from-alan-rickman-to-paapa-essiedu/",
+     "fonte": "MiscelAna"
+    },
+    {
+     "titulo": "Two 'Harry Potter' stars reveal different approaches to their HBO roles",
+     "url": "https://www.thenews.com.pk/latest/1428888-two-harry-potter-stars-and-two-different-approaches-to-roles-in-hbo-show",
+     "fonte": "The News International"
     }
    ]
   }
  ],
  "categoria_compras": {
-  "variacao_90d_pct": 5,
-  "indice_atual": 64,
+  "variacao_90d_pct": 6,
+  "indice_atual": 58,
   "base_baixa": false,
   "principais": [
    {
@@ -232,7 +248,7 @@
    },
    {
     "consulta": "canva",
-    "valor": "65"
+    "valor": "68"
    },
    {
     "consulta": "vestido",
@@ -240,19 +256,19 @@
    },
    {
     "consulta": "nike",
-    "valor": "56"
-   },
-   {
-    "consulta": "amazon",
-    "valor": "54"
+    "valor": "59"
    },
    {
     "consulta": "netflix",
-    "valor": "54"
+    "valor": "55"
+   },
+   {
+    "consulta": "amazon",
+    "valor": "53"
    },
    {
     "consulta": "adidas",
-    "valor": "51"
+    "valor": "49"
    },
    {
     "consulta": "caixa",
@@ -260,26 +276,26 @@
    },
    {
     "consulta": "relogio",
-    "valor": "36"
+    "valor": "34"
    },
    {
     "consulta": "renner",
-    "valor": "31"
-   },
-   {
-    "consulta": "pje",
     "valor": "30"
    },
    {
-    "consulta": "paraguai",
-    "valor": "26"
+    "consulta": "pje",
+    "valor": "29"
    },
    {
     "consulta": "google",
-    "valor": "25"
+    "valor": "26"
    },
    {
     "consulta": "xbox",
+    "valor": "25"
+   },
+   {
+    "consulta": "paraguai",
     "valor": "25"
    },
    {
@@ -294,31 +310,31 @@
    },
    {
     "consulta": "riachuelo brinde",
-    "valor": "Mais 2.300%"
+    "valor": "Mais 2.350%"
    },
    {
     "consulta": "black friday",
-    "valor": "Mais 850%"
-   },
-   {
-    "consulta": "felca",
-    "valor": "Mais 450%"
+    "valor": "Mais 1.000%"
    },
    {
     "consulta": "mercado li",
-    "valor": "Mais 350%"
+    "valor": "Mais 400%"
+   },
+   {
+    "consulta": "felca",
+    "valor": "Mais 400%"
    },
    {
     "consulta": "tiktok coins",
-    "valor": "Mais 150%"
+    "valor": "Mais 140%"
    },
    {
     "consulta": "cacau show",
-    "valor": "Mais 120%"
+    "valor": "Mais 130%"
    },
    {
     "consulta": "playstation 5",
-    "valor": "Mais 110%"
+    "valor": "Mais 120%"
    },
    {
     "consulta": "ri happy",
@@ -333,19 +349,19 @@
     "valor": "Mais 70%"
    },
    {
-    "consulta": "vivara life",
-    "valor": "Mais 70%"
+    "consulta": "xbox series s",
+    "valor": "Mais 60%"
    },
    {
     "consulta": "mochila",
     "valor": "Mais 60%"
    },
    {
-    "consulta": "ps5",
+    "consulta": "jbl boombox 4",
     "valor": "Mais 60%"
    },
    {
-    "consulta": "xbox series s",
+    "consulta": "sandalia",
     "valor": "Mais 50%"
    }
   ],
@@ -353,17 +369,13 @@
  },
  "sementes": {
   "e-commerce": {
-   "variacao_90d_pct": 35,
-   "indice_atual": 37,
+   "variacao_90d_pct": 43,
+   "indice_atual": 33,
    "base_baixa": false,
    "principais": [
     {
-     "consulta": "ecommerce",
+     "consulta": "e commerce",
      "valor": "100"
-    },
-    {
-     "consulta": "shopify",
-     "valor": "28"
     }
    ],
    "em_ascensao": [],
@@ -371,7 +383,7 @@
   },
   "loja virtual": {
    "variacao_90d_pct": 75,
-   "indice_atual": 79,
+   "indice_atual": 73,
    "base_baixa": false,
    "principais": [
     {
@@ -384,51 +396,51 @@
     },
     {
      "consulta": "loja virtual grátis",
-     "valor": "55"
+     "valor": "58"
     },
     {
      "consulta": "plataforma de loja virtual",
-     "valor": "51"
+     "valor": "47"
+    },
+    {
+     "consulta": "criar uma loja virtual",
+     "valor": "32"
     },
     {
      "consulta": "loja virtual tim",
      "valor": "30"
     },
     {
-     "consulta": "loja virtual sptrans",
-     "valor": "26"
+     "consulta": "loja virtual juntos somos mais",
+     "valor": "28"
     },
     {
-     "consulta": "loja virtual peter paiva",
+     "consulta": "loja virtual sptrans",
      "valor": "25"
     },
     {
-     "consulta": "loja virtual juntos somos mais",
-     "valor": "24"
-    },
-    {
      "consulta": "como criar uma loja virtual",
-     "valor": "24"
+     "valor": "23"
     },
     {
      "consulta": "loja virtual pronta",
-     "valor": "22"
+     "valor": "21"
     },
     {
      "consulta": "pagseguro loja virtual",
-     "valor": "19"
+     "valor": "21"
     },
     {
      "consulta": "loja virtual vivo",
-     "valor": "18"
-    },
-    {
-     "consulta": "loja virtual nuvem",
-     "valor": "16"
+     "valor": "19"
     },
     {
      "consulta": "como montar uma loja virtual",
      "valor": "15"
+    },
+    {
+     "consulta": "loja virtual nuvem",
+     "valor": "14"
     },
     {
      "consulta": "como abrir uma loja virtual",
@@ -436,6 +448,10 @@
     }
    ],
    "em_ascensao": [
+    {
+     "consulta": "loja virtual pronta",
+     "valor": "Aumento repentino"
+    },
     {
      "consulta": "pagseguro loja virtual",
      "valor": "Aumento repentino"
@@ -445,11 +461,15 @@
      "valor": "Aumento repentino"
     },
     {
-     "consulta": "vidaecor com br loja virtual",
+     "consulta": "eletrokasa loja virtual",
      "valor": "Aumento repentino"
     },
     {
-     "consulta": "loja virtual editora do brasil",
+     "consulta": "editora do brasil loja virtual",
+     "valor": "Aumento repentino"
+    },
+    {
+     "consulta": "vidaecor com br loja virtual",
      "valor": "Aumento repentino"
     },
     {
@@ -457,64 +477,48 @@
      "valor": "Aumento repentino"
     },
     {
-     "consulta": "joyaly loja virtual",
-     "valor": "Mais 1.200%"
-    },
-    {
      "consulta": "litoarte loja virtual",
-     "valor": "Mais 800%"
-    },
-    {
-     "consulta": "linhas e cores loja virtual",
-     "valor": "Mais 800%"
+     "valor": "Mais 850%"
     },
     {
      "consulta": "scene loja virtual",
-     "valor": "Mais 800%"
-    },
-    {
-     "consulta": "loja virtual pronta",
-     "valor": "Mais 600%"
-    },
-    {
-     "consulta": "melhor site para criar loja virtual grátis",
-     "valor": "Mais 450%"
+     "valor": "Mais 550%"
     },
     {
      "consulta": "loja virtual grátis",
-     "valor": "Mais 350%"
+     "valor": "Mais 450%"
     },
     {
      "consulta": "plataforma de loja virtual",
-     "valor": "Mais 200%"
+     "valor": "Mais 190%"
     },
     {
      "consulta": "uol host loja virtual",
      "valor": "Mais 140%"
-    },
-    {
-     "consulta": "loja virtual peter paiva",
-     "valor": "Mais 40%"
     }
    ],
    "link": "https://trends.google.com/trends/explore?date=today+3-m&geo=BR&q=loja+virtual&hl=pt-BR"
   },
   "marketplace": {
-   "variacao_90d_pct": -8,
-   "indice_atual": 74,
+   "variacao_90d_pct": -5,
+   "indice_atual": 58,
    "base_baixa": false,
    "principais": [
     {
-     "consulta": "marketplace facebook",
+     "consulta": "facebook marketplace",
      "valor": "100"
     },
     {
      "consulta": "marketplace no facebook",
-     "valor": "17"
+     "valor": "16"
     },
     {
      "consulta": "marketplace do facebook",
      "valor": "15"
+    },
+    {
+     "consulta": "olx",
+     "valor": "13"
     },
     {
      "consulta": "o que é marketplace",
@@ -522,18 +526,18 @@
     },
     {
      "consulta": "mercado livre marketplace",
-     "valor": "7"
+     "valor": "6"
     },
     {
-     "consulta": "minecraft marketplace",
-     "valor": "7"
-    },
-    {
-     "consulta": "magalu marketplace",
-     "valor": "4"
+     "consulta": "marketplace minecraft",
+     "valor": "6"
     },
     {
      "consulta": "marketplace shopee",
+     "valor": "4"
+    },
+    {
+     "consulta": "magalu marketplace",
      "valor": "4"
     },
     {
@@ -549,23 +553,23 @@
      "valor": "4"
     },
     {
+     "consulta": "webcontinental marketplace",
+     "valor": "3"
+    },
+    {
      "consulta": "pix marketplace",
      "valor": "3"
     },
     {
      "consulta": "marketplace shopping",
      "valor": "3"
-    },
-    {
-     "consulta": "webcontinental marketplace",
-     "valor": "3"
-    },
-    {
-     "consulta": "roblox marketplace",
-     "valor": "3"
     }
    ],
    "em_ascensao": [
+    {
+     "consulta": "best seo tool",
+     "valor": "Aumento repentino"
+    },
     {
      "consulta": "ngc marketplace ltda",
      "valor": "Aumento repentino"
@@ -575,35 +579,39 @@
      "valor": "Aumento repentino"
     },
     {
-     "consulta": "blow marketplace",
-     "valor": "Mais 170%"
-    },
-    {
-     "consulta": "americanas marketplace",
-     "valor": "Mais 170%"
+     "consulta": "westbridge marketplace ltda",
+     "valor": "Mais 4.600%"
     },
     {
      "consulta": "blow marketplace ltda",
-     "valor": "Mais 150%"
+     "valor": "Mais 130%"
+    },
+    {
+     "consulta": "blow marketplace",
+     "valor": "Mais 120%"
+    },
+    {
+     "consulta": "xbox series s",
+     "valor": "Mais 110%"
     },
     {
      "consulta": "webcontinental marketplace",
-     "valor": "Mais 100%"
+     "valor": "Mais 110%"
     },
     {
-     "consulta": "vr marketplace",
+     "consulta": "superbid marketplace",
      "valor": "Mais 70%"
     },
     {
-     "consulta": "marketplace no facebook",
+     "consulta": "marketplace compra e venda",
      "valor": "Mais 40%"
     }
    ],
    "link": "https://trends.google.com/trends/explore?date=today+3-m&geo=BR&q=marketplace&hl=pt-BR"
   },
   "mercado livre": {
-   "variacao_90d_pct": 18,
-   "indice_atual": 51,
+   "variacao_90d_pct": 27,
+   "indice_atual": 40,
    "base_baixa": false,
    "principais": [
     {
@@ -612,15 +620,15 @@
     },
     {
      "consulta": "shopee",
-     "valor": "68"
+     "valor": "60"
     },
     {
      "consulta": "mercado livre brasil",
-     "valor": "37"
+     "valor": "39"
     },
     {
      "consulta": "mercado livre entrar",
-     "valor": "24"
+     "valor": "23"
     },
     {
      "consulta": "cupom mercado livre hoje",
@@ -628,22 +636,18 @@
     },
     {
      "consulta": "cupom desconto mercado livre",
-     "valor": "18"
+     "valor": "17"
     },
     {
-     "consulta": "site mercado livre",
+     "consulta": "mercado pago",
      "valor": "16"
     },
     {
+     "consulta": "mercado livre site",
+     "valor": "15"
+    },
+    {
      "consulta": "entregador mercado livre",
-     "valor": "14"
-    },
-    {
-     "consulta": "agencia mercado livre",
-     "valor": "13"
-    },
-    {
-     "consulta": "mercado livre afiliado",
      "valor": "13"
     },
     {
@@ -651,11 +655,11 @@
      "valor": "13"
     },
     {
-     "consulta": "cupons mercado livre",
+     "consulta": "agencia mercado livre",
      "valor": "12"
     },
     {
-     "consulta": "vender no mercado livre",
+     "consulta": "afiliado mercado livre",
      "valor": "12"
     },
     {
@@ -663,7 +667,11 @@
      "valor": "12"
     },
     {
-     "consulta": "mercado livre vendedor",
+     "consulta": "cupons mercado livre",
+     "valor": "11"
+    },
+    {
+     "consulta": "vender no mercado livre",
      "valor": "11"
     }
    ],
@@ -680,8 +688,8 @@
    "link": "https://trends.google.com/trends/explore?date=today+3-m&geo=BR&q=mercado+livre&hl=pt-BR"
   },
   "shopee": {
-   "variacao_90d_pct": -10,
-   "indice_atual": 48,
+   "variacao_90d_pct": -9,
+   "indice_atual": 41,
    "base_baixa": false,
    "principais": [
     {
@@ -690,7 +698,7 @@
     },
     {
      "consulta": "mercado livre",
-     "valor": "21"
+     "valor": "20"
     },
     {
      "consulta": "entrega shopee",
@@ -701,23 +709,23 @@
      "valor": "8"
     },
     {
-     "consulta": "shopee brasil",
+     "consulta": "seller shopee",
      "valor": "8"
     },
     {
-     "consulta": "seller shopee",
+     "consulta": "shopee afiliado",
      "valor": "7"
     },
     {
-     "consulta": "afiliado shopee",
+     "consulta": "shopee brasil",
      "valor": "7"
     },
     {
-     "consulta": "cupom shopee",
+     "consulta": "shopee entregador",
      "valor": "6"
     },
     {
-     "consulta": "entregador shopee",
+     "consulta": "cupom shopee",
      "valor": "5"
     },
     {
@@ -733,15 +741,15 @@
      "valor": "4"
     },
     {
-     "consulta": "site shopee",
-     "valor": "3"
-    },
-    {
      "consulta": "shopee rastreio",
      "valor": "3"
     },
     {
-     "consulta": "afiliados shopee",
+     "consulta": "shopee site",
+     "valor": "3"
+    },
+    {
+     "consulta": "site shopee",
      "valor": "3"
     }
    ],
@@ -752,11 +760,7 @@
     },
     {
      "consulta": "mercado li",
-     "valor": "Mais 450%"
-    },
-    {
-     "consulta": "shopee vip",
-     "valor": "Mais 80%"
+     "valor": "Mais 500%"
     },
     {
      "consulta": "criadores e afiliados shopee",
@@ -764,35 +768,31 @@
     },
     {
      "consulta": "shopee seller login",
-     "valor": "Mais 60%"
+     "valor": "Mais 70%"
     },
     {
      "consulta": "seller shopee",
      "valor": "Mais 50%"
-    },
-    {
-     "consulta": "tiktok seller",
-     "valor": "Mais 40%"
     }
    ],
    "link": "https://trends.google.com/trends/explore?date=today+3-m&geo=BR&q=shopee&hl=pt-BR"
   },
   "amazon": {
-   "variacao_90d_pct": 25,
-   "indice_atual": 40,
+   "variacao_90d_pct": 22,
+   "indice_atual": 34,
    "base_baixa": false,
    "principais": [
     {
-     "consulta": "prime",
+     "consulta": "amazon prime",
      "valor": "100"
     },
     {
-     "consulta": "amazon prime",
-     "valor": "99"
+     "consulta": "prime",
+     "valor": "97"
     },
     {
      "consulta": "amazon video",
-     "valor": "32"
+     "valor": "31"
     },
     {
      "consulta": "prime video amazon",
@@ -804,7 +804,7 @@
     },
     {
      "consulta": "cupom amazon",
-     "valor": "27"
+     "valor": "26"
     },
     {
      "consulta": "amazon brasil",
@@ -812,26 +812,26 @@
     },
     {
      "consulta": "kindle amazon",
-     "valor": "18"
+     "valor": "17"
     },
     {
      "consulta": "kindle",
-     "valor": "18"
-    },
-    {
-     "consulta": "site amazon",
-     "valor": "10"
+     "valor": "17"
     },
     {
      "consulta": "amazon livros",
      "valor": "10"
     },
     {
-     "consulta": "amazon music",
-     "valor": "9"
+     "consulta": "amazon site",
+     "valor": "10"
     },
     {
      "consulta": "cartao amazon",
+     "valor": "9"
+    },
+    {
+     "consulta": "amazon music",
      "valor": "9"
     },
     {
@@ -846,38 +846,38 @@
    "em_ascensao": [
     {
      "consulta": "black friday amazon",
-     "valor": "Mais 1.000%"
+     "valor": "Mais 1.050%"
     },
     {
      "consulta": "ps5 amazon",
-     "valor": "Mais 40%"
+     "valor": "Mais 60%"
     }
    ],
    "link": "https://trends.google.com/trends/explore?date=today+3-m&geo=BR&q=amazon&hl=pt-BR"
   },
   "frete grátis": {
-   "variacao_90d_pct": 3,
-   "indice_atual": 44,
+   "variacao_90d_pct": -15,
+   "indice_atual": 34,
    "base_baixa": false,
    "principais": [
     {
-     "consulta": "mercado livre frete grátis",
+     "consulta": "frete grátis mercado livre",
      "valor": "100"
     },
     {
      "consulta": "cupom frete grátis",
-     "valor": "68"
+     "valor": "70"
     },
     {
      "consulta": "shopee frete grátis",
-     "valor": "33"
+     "valor": "34"
     },
     {
-     "consulta": "shein frete grátis",
+     "consulta": "cupom frete grátis mercado livre",
      "valor": "18"
     },
     {
-     "consulta": "cupom mercado livre frete grátis",
+     "consulta": "frete grátis shein",
      "valor": "18"
     },
     {
@@ -890,14 +890,10 @@
     },
     {
      "consulta": "cupom frete grátis shopee",
-     "valor": "10"
+     "valor": "9"
     },
     {
      "consulta": "cupom shein frete grátis",
-     "valor": "7"
-    },
-    {
-     "consulta": "frete grátis aliexpress",
      "valor": "7"
     },
     {
@@ -905,70 +901,82 @@
      "valor": "6"
     },
     {
+     "consulta": "frete grátis aliexpress",
+     "valor": "6"
+    },
+    {
      "consulta": "guarda roupa frete grátis",
-     "valor": "5"
+     "valor": "4"
     },
     {
      "consulta": "promoção mercado livre frete grátis",
      "valor": "4"
     },
     {
-     "consulta": "cupom de frete grátis shein",
+     "consulta": "cupom aliexpress frete grátis",
      "valor": "4"
     },
     {
-     "consulta": "cupom mercado livre frete grátis hoje",
-     "valor": "3"
+     "consulta": "cupom de frete grátis shein",
+     "valor": "4"
     }
    ],
    "em_ascensao": [
     {
+     "consulta": "cupom netshoes frete grátis",
+     "valor": "Aumento repentino"
+    },
+    {
      "consulta": "voucher arezzo frete grátis",
-     "valor": "Mais 4.400%"
+     "valor": "Aumento repentino"
     },
     {
      "consulta": "ventilador mercado livre frete grátis",
-     "valor": "Mais 170%"
-    },
-    {
-     "consulta": "cupom de desconto mercado livre frete grátis",
-     "valor": "Mais 170%"
+     "valor": "Mais 160%"
     },
     {
      "consulta": "frete grátis amazon",
      "valor": "Mais 60%"
+    },
+    {
+     "consulta": "cupom mercado livre frete grátis hoje",
+     "valor": "Mais 50%"
     }
    ],
    "link": "https://trends.google.com/trends/explore?date=today+3-m&geo=BR&q=frete+gr%C3%A1tis&hl=pt-BR"
   },
   "pix": {
-   "variacao_90d_pct": 72,
-   "indice_atual": 29,
+   "variacao_90d_pct": 54,
+   "indice_atual": 24,
    "base_baixa": false,
    "principais": [
     {
-     "consulta": "chave pix",
+     "consulta": "pix mei",
      "valor": "100"
     },
     {
-     "consulta": "pix mei",
+     "consulta": "chave pix",
      "valor": "99"
     },
     {
      "consulta": "como fazer pix",
-     "valor": "79"
-    },
-    {
-     "consulta": "taxa pix",
-     "valor": "35"
+     "valor": "81"
     },
     {
      "consulta": "qr code pix",
      "valor": "33"
     },
     {
+     "consulta": "taxa pix",
+     "valor": "32"
+    },
+    {
      "consulta": "pix 5 mil mei",
      "valor": "31"
+    },
+    {
+     "consulta": "imposto pix",
+     "valor": "29"
     },
     {
      "consulta": "pix parcelado",
@@ -983,15 +991,11 @@
      "valor": "22"
     },
     {
-     "consulta": "pix para mei",
-     "valor": "22"
-    },
-    {
      "consulta": "pix fora do ar",
-     "valor": "21"
+     "valor": "20"
     },
     {
-     "consulta": "pix de 5 mil",
+     "consulta": "pix para mei",
      "valor": "19"
     },
     {
@@ -1033,47 +1037,47 @@
      "valor": "Aumento repentino"
     },
     {
-     "consulta": "o pix vai ser taxado em 2027",
-     "valor": "Aumento repentino"
-    },
-    {
      "consulta": "pt pede pix de 13 reais é verdade",
      "valor": "Aumento repentino"
     },
     {
+     "consulta": "pix vai ser taxado em 2027",
+     "valor": "Aumento repentino"
+    },
+    {
      "consulta": "lula pede pix de 13 reais",
-     "valor": "Mais 4.500%"
+     "valor": "Mais 4.400%"
     },
     {
      "consulta": "como vai funcionar o pix mei",
-     "valor": "Mais 4.200%"
+     "valor": "Mais 4.350%"
     },
     {
-     "consulta": "pix vai ser taxado em 2027",
-     "valor": "Mais 3.900%"
+     "consulta": "o pix vai ser taxado em 2027",
+     "valor": "Mais 3.450%"
     },
     {
      "consulta": "pix mei",
-     "valor": "Mais 1.750%"
+     "valor": "Mais 1.700%"
     },
     {
      "consulta": "ventmear brasil s.a. recebi um pix",
-     "valor": "Mais 1.600%"
+     "valor": "Mais 1.500%"
     },
     {
      "consulta": "pix vai ser taxado",
-     "valor": "Mais 1.150%"
+     "valor": "Mais 1.200%"
     },
     {
      "consulta": "pix para mei",
-     "valor": "Mais 1.100%"
+     "valor": "Mais 950%"
     }
    ],
    "link": "https://trends.google.com/trends/explore?date=today+3-m&geo=BR&q=pix&hl=pt-BR"
   },
   "cupom de desconto": {
-   "variacao_90d_pct": 18,
-   "indice_atual": 39,
+   "variacao_90d_pct": 12,
+   "indice_atual": 35,
    "base_baixa": false,
    "principais": [
     {
@@ -1081,28 +1085,24 @@
      "valor": "100"
     },
     {
-     "consulta": "cupom mercado livre",
-     "valor": "100"
-    },
-    {
-     "consulta": "cupom desconto mercado livre",
-     "valor": "100"
-    },
-    {
      "consulta": "amazon cupom de desconto",
-     "valor": "71"
+     "valor": "69"
+    },
+    {
+     "consulta": "cupom desconto amazon",
+     "valor": "69"
+    },
+    {
+     "consulta": "cupom amazon",
+     "valor": "69"
     },
     {
      "consulta": "cupom de desconto shopee",
-     "valor": "22"
+     "valor": "21"
     },
     {
      "consulta": "cupom de desconto mercado livre hoje",
-     "valor": "20"
-    },
-    {
-     "consulta": "cupom mercado livre hoje",
-     "valor": "20"
+     "valor": "19"
     },
     {
      "consulta": "cupom de desconto netshoes",
@@ -1114,7 +1114,7 @@
     },
     {
      "consulta": "cupom de desconto renner",
-     "valor": "16"
+     "valor": "17"
     },
     {
      "consulta": "cupom de desconto magalu",
@@ -1135,6 +1135,10 @@
     {
      "consulta": "cupom de desconto adidas",
      "valor": "12"
+    },
+    {
+     "consulta": "cupom de desconto amazon hoje",
+     "valor": "12"
     }
    ],
    "em_ascensao": [
@@ -1148,23 +1152,19 @@
     },
     {
      "consulta": "cupom de desconto havaianas",
-     "valor": "Mais 180%"
-    },
-    {
-     "consulta": "cupom de desconto ri happy",
-     "valor": "Mais 170%"
+     "valor": "Mais 160%"
     },
     {
      "consulta": "cupom de desconto saint germain",
-     "valor": "Mais 140%"
+     "valor": "Mais 150%"
     },
     {
      "consulta": "cupom de desconto brae",
-     "valor": "Mais 130%"
+     "valor": "Mais 140%"
     },
     {
-     "consulta": "cupom de desconto ferreira costa",
-     "valor": "Mais 80%"
+     "consulta": "cupom de desconto ri happy",
+     "valor": "Mais 90%"
     },
     {
      "consulta": "cupom de desconto sephora",
@@ -1175,22 +1175,26 @@
      "valor": "Mais 60%"
     },
     {
-     "consulta": "cupom de desconto privalia",
-     "valor": "Mais 50%"
-    },
-    {
-     "consulta": "cupom de desconto pneustore",
+     "consulta": "cupom de desconto ferreira costa",
      "valor": "Mais 50%"
     },
     {
      "consulta": "cupom de desconto stanley",
+     "valor": "Mais 50%"
+    },
+    {
+     "consulta": "cupom de desconto carrefour",
+     "valor": "Mais 50%"
+    },
+    {
+     "consulta": "cupom de desconto privalia",
      "valor": "Mais 40%"
     }
    ],
    "link": "https://trends.google.com/trends/explore?date=today+3-m&geo=BR&q=cupom+de+desconto&hl=pt-BR"
   },
   "black friday": {
-   "variacao_90d_pct": -33,
+   "variacao_90d_pct": -20,
    "indice_atual": 1,
    "base_baixa": false,
    "principais": [
@@ -1200,43 +1204,47 @@
     },
     {
      "consulta": "dia black friday",
-     "valor": "84"
+     "valor": "77"
     },
     {
-     "consulta": "quando é black friday",
-     "valor": "44"
+     "consulta": "black friday quando é",
+     "valor": "45"
     },
     {
      "consulta": "black friday brasil",
-     "valor": "30"
-    },
-    {
-     "consulta": "promoção black friday",
-     "valor": "29"
+     "valor": "31"
     },
     {
      "consulta": "quando é a black friday",
-     "valor": "29"
+     "valor": "31"
+    },
+    {
+     "consulta": "promoção black friday",
+     "valor": "30"
     },
     {
      "consulta": "dia da black friday",
-     "valor": "26"
+     "valor": "28"
     },
     {
-     "consulta": "black friday ps5",
+     "consulta": "ps5 black friday",
+     "valor": "24"
+    },
+    {
+     "consulta": "black friday data",
      "valor": "21"
     },
     {
      "consulta": "black friday amazon",
-     "valor": "20"
+     "valor": "21"
     },
     {
-     "consulta": "black friday data",
-     "valor": "19"
+     "consulta": "amazon black friday",
+     "valor": "21"
     },
     {
      "consulta": "black friday iphone",
-     "valor": "17"
+     "valor": "18"
     },
     {
      "consulta": "quando começa black friday",
@@ -1244,22 +1252,14 @@
     },
     {
      "consulta": "que dia é black friday",
-     "valor": "16"
+     "valor": "15"
     },
     {
-     "consulta": "tv black friday",
+     "consulta": "black friday tv",
      "valor": "14"
-    },
-    {
-     "consulta": "black friday mercado livre",
-     "valor": "12"
     }
    ],
    "em_ascensao": [
-    {
-     "consulta": "que dia é a black friday no brasil",
-     "valor": "Aumento repentino"
-    },
     {
      "consulta": "arezzo black friday",
      "valor": "Aumento repentino"
@@ -1269,35 +1269,39 @@
      "valor": "Aumento repentino"
     },
     {
-     "consulta": "dia da black friday no brasil",
-     "valor": "Mais 1.650%"
+     "consulta": "samsung galaxy s25 ultra black friday",
+     "valor": "Aumento repentino"
     },
     {
-     "consulta": "dia oficial da black friday",
-     "valor": "Mais 700%"
-    },
-    {
-     "consulta": "vivara life black friday",
-     "valor": "Mais 700%"
-    },
-    {
-     "consulta": "qual o dia da black friday no brasil",
-     "valor": "Mais 700%"
+     "consulta": "pandora",
+     "valor": "Mais 1.150%"
     },
     {
      "consulta": "boticario black friday",
-     "valor": "Mais 450%"
-    },
-    {
-     "consulta": "zara black friday",
-     "valor": "Mais 350%"
+     "valor": "Mais 850%"
     },
     {
      "consulta": "pandora black friday",
-     "valor": "Mais 350%"
+     "valor": "Mais 650%"
     },
     {
-     "consulta": "cupom amazon black friday",
+     "consulta": "netshoes black friday",
+     "valor": "Mais 600%"
+    },
+    {
+     "consulta": "dia oficial da black friday",
+     "valor": "Mais 550%"
+    },
+    {
+     "consulta": "vivara life black friday",
+     "valor": "Mais 500%"
+    },
+    {
+     "consulta": "black friday zara",
+     "valor": "Mais 500%"
+    },
+    {
+     "consulta": "granado black friday",
      "valor": "Mais 300%"
     },
     {
@@ -1305,7 +1309,7 @@
      "valor": "Mais 250%"
     },
     {
-     "consulta": "qual o dia da black friday",
+     "consulta": "que dia e a black friday no brasil",
      "valor": "Mais 250%"
     },
     {
@@ -1313,76 +1317,76 @@
      "valor": "Mais 250%"
     },
     {
-     "consulta": "qual dia da black friday",
+     "consulta": "cupom amazon black friday",
      "valor": "Mais 250%"
     }
    ],
    "link": "https://trends.google.com/trends/explore?date=today+3-m&geo=BR&q=black+friday&hl=pt-BR"
   },
   "checkout": {
-   "variacao_90d_pct": 5,
-   "indice_atual": 69,
+   "variacao_90d_pct": -5,
+   "indice_atual": 59,
    "base_baixa": false,
    "principais": [
     {
-     "consulta": "checkin checkout",
+     "consulta": "self checkout",
      "valor": "100"
+    },
+    {
+     "consulta": "checkin checkout",
+     "valor": "99"
     },
     {
      "consulta": "checkout hotel",
      "valor": "98"
     },
     {
-     "consulta": "self checkout",
-     "valor": "97"
-    },
-    {
      "consulta": "git checkout",
      "valor": "82"
     },
     {
-     "consulta": "checkin e checkout",
+     "consulta": "checkout mercado",
      "valor": "79"
     },
     {
-     "consulta": "checkout mercado",
-     "valor": "78"
+     "consulta": "checkout o que é",
+     "valor": "77"
     },
     {
-     "consulta": "o que é checkout",
-     "valor": "74"
+     "consulta": "checkin e checkout",
+     "valor": "77"
     },
     {
      "consulta": "mercado pago checkout",
-     "valor": "54"
+     "valor": "57"
     },
     {
      "consulta": "checkout de pagamento",
-     "valor": "42"
+     "valor": "45"
     },
     {
      "consulta": "checkout transparente",
-     "valor": "40"
+     "valor": "38"
     },
     {
      "consulta": "checkout supermercado",
-     "valor": "32"
+     "valor": "33"
     },
     {
-     "consulta": "git checkout branch",
-     "valor": "29"
+     "consulta": "checkout pro",
+     "valor": "27"
     },
     {
      "consulta": "stripe checkout",
-     "valor": "24"
-    },
-    {
-     "consulta": "stripe",
      "valor": "23"
     },
     {
      "consulta": "late checkout",
      "valor": "22"
+    },
+    {
+     "consulta": "samsung checkout",
+     "valor": "18"
     }
    ],
    "em_ascensao": [
@@ -1392,34 +1396,34 @@
     },
     {
      "consulta": "checkout token is required and can't be blank.",
-     "valor": "Aumento repentino"
+     "valor": "Mais 3.800%"
     },
     {
-     "consulta": "o'que é checkout",
-     "valor": "Aumento repentino"
+     "consulta": "checkout ingressos",
+     "valor": "Mais 160%"
     },
     {
      "consulta": "self checkout",
-     "valor": "Mais 80%"
+     "valor": "Mais 90%"
     },
     {
-     "consulta": "checkin checkout",
+     "consulta": "checkout supermercado",
      "valor": "Mais 60%"
     },
     {
      "consulta": "checkin e checkout",
-     "valor": "Mais 60%"
+     "valor": "Mais 50%"
     },
     {
-     "consulta": "checkout supermercado",
+     "consulta": "checkin checkout",
      "valor": "Mais 50%"
     }
    ],
    "link": "https://trends.google.com/trends/explore?date=today+3-m&geo=BR&q=checkout&hl=pt-BR"
   },
   "taxa de conversão": {
-   "variacao_90d_pct": 33,
-   "indice_atual": 23,
+   "variacao_90d_pct": 58,
+   "indice_atual": 18,
    "base_baixa": true,
    "principais": [
     {
@@ -1428,7 +1432,7 @@
     },
     {
      "consulta": "conversão de taxa anual para mensal",
-     "valor": "8"
+     "valor": "10"
     }
    ],
    "em_ascensao": [],
@@ -1436,32 +1440,32 @@
   },
   "tiktok shop": {
    "variacao_90d_pct": -8,
-   "indice_atual": 58,
+   "indice_atual": 49,
    "base_baixa": false,
    "principais": [
     {
-     "consulta": "seller tiktok",
+     "consulta": "tiktok seller",
      "valor": "100"
     },
     {
      "consulta": "seller tiktok shop",
-     "valor": "100"
+     "valor": "99"
     },
     {
      "consulta": "tiktok shop seller",
-     "valor": "100"
+     "valor": "99"
     },
     {
      "consulta": "shopee",
-     "valor": "72"
+     "valor": "71"
     },
     {
      "consulta": "vender no tiktok shop",
-     "valor": "65"
+     "valor": "64"
     },
     {
      "consulta": "tik",
-     "valor": "59"
+     "valor": "60"
     },
     {
      "consulta": "tiktok shop brasil",
@@ -1473,7 +1477,7 @@
     },
     {
      "consulta": "tik tok shop",
-     "valor": "49"
+     "valor": "48"
     },
     {
      "consulta": "tik tok",
@@ -1492,37 +1496,29 @@
      "valor": "38"
     },
     {
-     "consulta": "seller center tiktok shop",
+     "consulta": "tiktok seller center",
      "valor": "35"
     },
     {
-     "consulta": "tiktok seller center",
+     "consulta": "seller center tiktok shop",
      "valor": "35"
     }
    ],
    "em_ascensao": [
     {
      "consulta": "tiktok coins",
-     "valor": "Mais 250%"
-    },
-    {
-     "consulta": "cupom tiktok shop hoje",
-     "valor": "Mais 100%"
-    },
-    {
-     "consulta": "rastrear pedido tiktok shop j&t express",
-     "valor": "Mais 90%"
-    },
-    {
-     "consulta": "cupom tiktok shop primeira compra",
-     "valor": "Mais 90%"
+     "valor": "Mais 110%"
     },
     {
      "consulta": "cupom frete gratis tiktok shop",
-     "valor": "Mais 80%"
+     "valor": "Mais 70%"
     },
     {
-     "consulta": "codigo promocional tiktok shop",
+     "consulta": "cupom tiktok shop primeira compra",
+     "valor": "Mais 60%"
+    },
+    {
+     "consulta": "cupom tiktok shop hoje",
      "valor": "Mais 60%"
     },
     {
@@ -1530,19 +1526,23 @@
      "valor": "Mais 50%"
     },
     {
+     "consulta": "j&t express",
+     "valor": "Mais 50%"
+    },
+    {
      "consulta": "como ser entregador do tiktok shop",
      "valor": "Mais 50%"
     },
     {
-     "consulta": "comprar conta tiktok shop",
-     "valor": "Mais 40%"
+     "consulta": "código promocional tiktok shop hoje",
+     "valor": "Mais 50%"
     }
    ],
    "link": "https://trends.google.com/trends/explore?date=today+3-m&geo=BR&q=tiktok+shop&hl=pt-BR"
   },
   "vender online": {
-   "variacao_90d_pct": 24,
-   "indice_atual": 55,
+   "variacao_90d_pct": 13,
+   "indice_atual": 71,
    "base_baixa": false,
    "principais": [
     {
@@ -1551,11 +1551,15 @@
     },
     {
      "consulta": "como vender drogas online",
-     "valor": "19"
+     "valor": "21"
     },
     {
      "consulta": "como vender produtos online",
-     "valor": "11"
+     "valor": "10"
+    },
+    {
+     "consulta": "vender carro online",
+     "valor": "6"
     },
     {
      "consulta": "vender cursos online",
@@ -1566,24 +1570,12 @@
      "valor": "5"
     },
     {
-     "consulta": "vender carro online",
-     "valor": "5"
-    },
-    {
      "consulta": "vender fotos online",
      "valor": "5"
     },
     {
-     "consulta": "serie como vender drogas online",
+     "consulta": "como vender drogas online serie",
      "valor": "4"
-    },
-    {
-     "consulta": "como vender cursos online",
-     "valor": "3"
-    },
-    {
-     "consulta": "plataformas para vender online",
-     "valor": "3"
     },
     {
      "consulta": "como vender online sem estoque",
@@ -1591,6 +1583,14 @@
     },
     {
      "consulta": "como vender drogas online vai ter 5 temporada",
+     "valor": "3"
+    },
+    {
+     "consulta": "plataformas para vender online",
+     "valor": "3"
+    },
+    {
+     "consulta": "como vender cursos online",
      "valor": "2"
     },
     {
@@ -1598,8 +1598,8 @@
      "valor": "2"
     },
     {
-     "consulta": "vender livros usados online",
-     "valor": "<1"
+     "consulta": "vender vr online",
+     "valor": "1"
     },
     {
      "consulta": "como vender drogas online rapido serie",
@@ -1608,20 +1608,16 @@
    ],
    "em_ascensao": [
     {
-     "consulta": "vender livros usados online",
+     "consulta": "vender vr online",
      "valor": "Aumento repentino"
     },
     {
      "consulta": "como vender drogas online rapido serie",
-     "valor": "Aumento repentino"
+     "valor": "Mais 3.400%"
     },
     {
-     "consulta": "como vender drogas online tem quantas temporadas",
-     "valor": "Mais 3.650%"
-    },
-    {
-     "consulta": "como vender online sem estoque",
-     "valor": "Mais 40%"
+     "consulta": "vender fotos online",
+     "valor": "Mais 60%"
     }
    ],
    "link": "https://trends.google.com/trends/explore?date=today+3-m&geo=BR&q=vender+online&hl=pt-BR"
