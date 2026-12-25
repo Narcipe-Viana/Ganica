@@ -959,3 +959,23 @@ pautas:
       e nos dados da loja.
     palavra_chave: "analisar site com Claude / Claude no Chrome"
     links_com: [21, 23, 24, 25]
+
+  - id: 54
+    tipo: cxl
+    status: publicada
+    publicado_em: 2026-12-25
+    slug: descricao-produto-ia-checar-antes-de-publicar
+    revisao: "Publicado em 25/12/2026 após 3 rodadas de revisão independente (todas com bloqueantes, corrigidos). Corrigidos: passos reescritos com estrutura própria (do cadastro à página, com exemplo hipotético), definição do eval da CXL sem paráfrase próxima, CXL já tem pergunta sobre a oferta (preço só de passagem), números da CXL descritos como testes pontuais, informação suficientemente precisa (art. 30) na resposta curta, art. 35 com perdas e danos, marketing ou vendas como área de uso mais citada (não aplicação mais citada, que é automação com 68%), comércio de 10% para 17% (H9 2024 e 2025), FAQ de SEO com orientação do Google e campo structured_description do Merchant Center."
+    titulo_provisorio: "Descrição de produto feita com IA: como checar antes de publicar na sua loja"
+    origem:
+      titulo: "Evals for marketers: how to check AI output before it goes out (Hesh Fekry, CXL, 21/12/2026)"
+      url: https://cxl.com/blog/ai-evals-for-marketers/
+    escolha: "Artigo de IA mais recente da CXL ainda não usado com ligação direta a conversão de e-commerce (texto de produto feito por IA). Os outros quatro de 21/12/2026 tratam de carreira, certificações e agentes, mais distantes de conversão."
+    tese: >-
+      O método da CXL (perguntas de sim ou não, código para o que dá para contar, fonte da verdade) foi feito para
+      marketing de conteúdo. No e-commerce brasileiro, a fonte da verdade é o cadastro do produto, e o Código de
+      Defesa do Consumidor faz da informação precisa parte da oferta: preço, medidas, composição, prazo e garantia
+      reprovam a descrição sozinhos.
+    palavra_chave: "descrição de produto com IA / checar texto gerado por IA"
+    slug_sugerido: descricao-produto-ia-checar-antes-de-publicar
+    links_com: [47]
