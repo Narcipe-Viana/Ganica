@@ -205,8 +205,8 @@ de `.qa/` do artigo em 390px antes de publicar: tabela legível, títulos sem qu
   `funil-de-conversao-por-etapa.webp`), salvo em `src/assets/img/estudos/<tema>/`;
 - inserida em Markdown com texto alternativo (alt) que descreve o que a imagem mostra, com a
   palavra-chave de forma natural, e legenda com o crédito (`"Imagem: Ganica."`);
-- o site cuida do resto: largura e altura reais, carregamento preguiçoso (a primeira imagem
-  carrega com prioridade), dados estruturados (ImageObject) e sitemap de imagens.
+- o site cuida do resto: largura e altura reais, carregamento preguiçoso (só a imagem
+  que vem antes do primeiro título carrega com prioridade), dados estruturados (ImageObject) e sitemap de imagens.
 
 **Imagens geradas (Nano Banana).** Quando um infográfico ajudar o leitor a entender uma conta, um
 processo ou uma comparação do estudo, criar `editorial/imagens/fila/<slug>.yml` no mesmo push do
