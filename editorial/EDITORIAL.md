@@ -208,6 +208,15 @@ de `.qa/` do artigo em 390px antes de publicar: tabela legível, títulos sem qu
 - o site cuida do resto: largura e altura reais, carregamento preguiçoso (a primeira imagem
   carrega com prioridade), dados estruturados (ImageObject) e sitemap de imagens.
 
+**Imagens geradas (Nano Banana).** Quando um infográfico ajudar o leitor a entender uma conta, um
+processo ou uma comparação do estudo, criar `editorial/imagens/fila/<slug>.yml` no mesmo push do
+estudo, seguindo o modelo de `frete-gratis-valor-minimo-ecommerce.yml`. O workflow "Gerar imagens"
+cria a imagem, confere os textos, insere no estudo e publica. Sem ganho real para o leitor, não criar.
+- No prompt, tudo que deve aparecer escrito na imagem vai entre aspas duplas, uma vez cada, e nada
+  mais vai entre aspas: a conferência recusa texto que falte, sobre ou esteja diferente.
+- Só usar números que já estão no estudo; exemplo hipotético leva esse aviso na imagem e na legenda.
+- Conferir a fila antes do push: `python3 scripts/imagens.py --conferir <slug>` (não tem custo).
+
 - Uma intenção de busca por estudo; a palavra-chave da pauta aparece no `seo_title`, na
   `description`, no primeiro parágrafo e em pelo menos um `##`.
 - Não repetir tema já publicado (ler `src/artigos/` antes).

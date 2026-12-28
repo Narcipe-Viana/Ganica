@@ -6,7 +6,7 @@ name: Gerar imagens
 
 on:
   push:
-    branches: [main, "claude/project-thread-qi1vis"]   # TESTE: tirar o ramo antes do merge
+    branches: [main]
     paths: ["editorial/imagens/fila/*.yml"]
   workflow_dispatch:
     inputs:
@@ -24,7 +24,7 @@ permissions:
   actions: write   # para chamar o "Publicar site" no modo automático
 
 env:
-  MODO: revisao
+  MODO: automatico
 
 concurrency:
   group: imagens
