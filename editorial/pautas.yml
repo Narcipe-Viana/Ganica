@@ -237,13 +237,16 @@ pautas:
     restricoes: "Caso contado sem números e sem segmento além de 'um e-commerce'. Duração do carrinho só com fonte pública ou como faixa genérica."
 
   - id: 5
-    status: fila
+    status: publicada
+    publicado_em: 2026-12-28
+    slug: busca-interna-termo-mais-buscado-nao-vende
+    revisao: "Publicado em 28/12/2026 após 3 rodadas de revisão independente. Corrigidos: período do caso retirado e segmento generalizado para e-commerce brasileiro, fatia de compras pelo relatório Compras de e-commerce (Categoria do item), contagem de buscas por sessões, tabela hipotética de fatias com índice, limite da medição aprimorada sem parâmetro na URL, meta-análises descritas com cautela e tese da pauta generalizada."
     usa_dado_cliente: true
     titulo_provisorio: "O termo mais buscado do seu site não é o que mais vende"
     tese: >-
       A categoria que concentra a maior fatia das buscas internas entrega proporcionalmente bem menos
-      em compras. Causa provável: paradoxo da escolha (variações de dosagem, formato e finalidade
-      misturadas sem diferenciação para o leigo).
+      em compras. Causa provável: paradoxo da escolha (variações parecidas misturadas sem
+      diferenciação para o leigo).
     pontos:
       - "Tabela de % de buscas x % de compras para achar gaps (com números do exemplo anonimizado ou hipotético)."
       - "Soluções: filtro por objetivo, selo 'Mais vendido', kits por público."
