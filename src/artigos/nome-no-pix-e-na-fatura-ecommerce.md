@@ -85,6 +85,8 @@ Um nome diferente não prova golpe, e um nome conhecido não garante que a cobra
 4. **Pergunte pelo canal oficial.** Use o atendimento que está no próprio site ou app, nunca o contato enviado junto com a cobrança.
 5. **Na dúvida, não pague.**
 
+![Nome no Pix diferente da loja: veja onde a cobrança foi gerada, leia nome e CNPJ no banco, compare com a loja e, na dúvida, não pague](/assets/img/estudos/nome-no-pix/nome-no-pix-diferente-o-que-conferir.webp "O que conferir antes de pagar. Imagem: Ganica.")
+
 ## Que nome aparece no Pix da Shopee?
 
 Segundo o [blog da Shopee](https://shopee.com.br/blog/metodos-de-pagamento/), em página atualizada em junho de 2026, o recebedor aparece no app do banco como Shpp Brasil Instituição de Pagamento e Serviços de Pagamentos Ltda. A empresa hoje se chama Maree Instituição de Pagamento Ltda: o [Portal da Transparência](https://portaldatransparencia.gov.br/cartoes/consulta/pessoa-juridica/38372267000182) mostra o CNPJ 38.372.267/0001-82 com esse nome e traz Shpp Brasil no histórico. Por isso você pode encontrar um nome ou o outro.
