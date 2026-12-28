@@ -126,6 +126,8 @@ A forma de revisar o formulário é medir primeiro, cortar depois e só então r
 
 Quando a loja quiser ver em que campo a pessoa para, ferramentas de gravação de sessão ajudam, com os cuidados de privacidade descritos no estudo sobre [gravação de sessão e LGPD](/gravacao-de-sessao-lgpd-ecommerce.html). E um [diagnóstico de CRO](/#diagnostico) cruza o funil com o comportamento do cliente para mostrar onde o formulário pesa. O formulário nem sempre é o único ponto de atrito; veja como a [consultoria de CRO](/consultoria-de-ecommerce/) da Ganica olha o checkout inteiro.
 
+![Formulário de checkout no celular: pedir só o necessário, explicar cada dado, usar teclado numérico e preencher o endereço pelo CEP](/assets/img/estudos/formulario-checkout/formulario-de-checkout-campos-celular.webp "Quatro ajustes para o celular. Imagem: Ganica.")
+
 ## O que a Ganica conclui sobre o formulário de checkout?
 
 A Ganica conclui que, no Brasil, o formulário de checkout é antes de tudo um problema de celular e de confiança, e só depois um problema de layout. O guia da CXL acerta ao dizer que menos campos e menos digitação ajudam; o que ele não trata é o CPF, que, na nossa hipótese, pode ser lido como exigência normal ou como invasão, conforme a loja explique o motivo, nem o CEP, que pode poupar boa parte do endereço ou deixar o cliente sem saída.

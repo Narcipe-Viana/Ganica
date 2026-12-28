@@ -96,6 +96,8 @@ O tráfego de uma loja com algumas dezenas de milhares de visitas por mês aguen
 
 *Exemplo hipotético da Ganica. Fórmula padrão para duas proporções, 95% de confiança e 80% de poder, sem ajuste para várias versões comparadas ao mesmo tempo; semanas arredondadas para cima.*
 
+![IA no CRO não encurta o teste A/B: com 50 mil visitantes por mês, enxergar melhora de 10% leva 14 semanas e de 20%, 4 semanas](/assets/img/estudos/ia-cro/ia-no-cro-quanto-tempo-dura-teste-ab.webp "50 mil visitantes por mês e conversão de 2%. Exemplo hipotético. Imagem: Ganica.")
+
 Em números: buscando melhora de 20%, essa página comporta cerca de 13 testes A/B por ano; buscando 10%, menos de 4 (conta da Ganica). A tabela mostra duas coisas. A primeira: na leitura da Ganica, é pouco provável que um ajuste pequeno, como trocar a cor de um botão ou uma palavra do título, produza uma melhora de 20%, e uma melhora de 5% leva mais de um ano para ser confirmada nessa loja. A segunda: as quatro versões que a IA cria em minutos dobram o tempo do teste. E, como comparar três versões com o controle aumenta a chance de um falso vencedor, a análise precisa de um critério mais rígido; com o mais simples deles, a correção de Bonferroni, a conta sobe para cerca de 113 mil visitantes, perto de 10 semanas (conta da Ganica). A explicação completa de amostra e duração está no nosso guia de [taxa de conversão do e-commerce](/taxa-de-conversao-ecommerce.html).
 
 ## Como as empresas brasileiras usam IA hoje?

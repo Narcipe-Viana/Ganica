@@ -116,6 +116,8 @@ A comparação se lê como um mapa de onde o interesse se perde, e não como um 
 
 *Tabela: exemplo hipotético da Ganica, números ilustrativos; não descreve nenhuma loja real.*
 
+![Busca interna no e-commerce: furadeiras com 40% das buscas e só 12% das compras têm índice 30, sinal de categoria a investigar](/assets/img/estudos/busca-interna/busca-interna-ecommerce-indice-busca-compra.webp "A conta do índice de busca. Exemplo hipotético. Imagem: Ganica.")
+
 O índice é a fatia de compras dividida pela fatia de buscas, vezes 100. Perto de 100, a categoria vende na proporção do interesse; bem abaixo de 100, o interesse se perde; bem acima, a venda vem de outro caminho. Nesse exemplo, as furadeiras ficam em 30, ou seja, vendem cerca de um terço do que a fatia de buscas sugere, bem abaixo das outras categorias, e por isso são a primeira candidata a investigar. Já as brocas ficam em 300 e vendem muito mais do que são buscadas, um sinal de que o cliente as encontra navegando ou junto com outra compra. Para saber o que está por trás de cada desencontro, a tabela abaixo ajuda a ler os sinais.
 
 | Sinal na comparação | O que pode significar |

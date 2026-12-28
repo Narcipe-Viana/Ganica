@@ -102,6 +102,8 @@ Diferente do caso anterior, aqui existe uma explicação óbvia à primeira vist
 
 A explicação mais simples que dá conta dos três conjuntos de dado ao mesmo tempo (os sete marketplaces, o heatmap do produto técnico e o heatmap do produto configurável) é esta: o clique na listagem vai para onde está a próxima decisão real do usuário, não necessariamente para o botão de compra. Usando o Modelo de Fogg (Motivação, Habilidade, Gatilho) para nomear o que acontece em cada caso: no catálogo técnico, a motivação já existe (o visitante sabe o que precisa), mas o gatilho oferecido pela home, um banner de desconto genérico, não é o que ele busca, então ele vai direto para o gatilho certo, que é a busca. No produto configurável, a motivação também existe, mas falta habilidade de decisão: ele precisa resolver qual variante é a certa antes de estar pronto para o gatilho de compra. Na Kabum, a exceção acontece justamente quando os três elementos já estão alinhados de saída: baixa consideração, decisão já tomada, gatilho de urgência funcionando como reforço, não como ponto de partida.
 
+![Botão de comprar na listagem: nos heatmaps, o clique foi para busca, imagens e escolha de variante, e 6 de 7 marketplaces não usam](/assets/img/estudos/botao-comprar/botao-de-comprar-na-listagem-heatmap.webp "Dois heatmaps e uma varredura de 7 marketplaces. Imagem: Ganica.")
+
 Essa é uma explicação mais estreita, e por isso mais útil, do que "grandes sites não usam CTA na listagem, então você também não deveria". Ela não prescreve uma regra de design. Ela aponta para uma pergunta de diagnóstico.
 
 ## O que isso muda na prática

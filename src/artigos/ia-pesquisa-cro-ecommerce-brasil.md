@@ -109,6 +109,8 @@ No Brasil, essa voz do cliente está no WhatsApp, nos chamados de atendimento, n
 
 A Ganica propõe decidir com três perguntas para cada tarefa. Sim nas três, a tarefa pode ir para a IA; não em qualquer uma, ela fica com uma pessoa, com a IA no máximo como apoio. O critério parte de duas recomendações da CXL (ligar cada achado à sua fonte e deixar com pessoas a revisão de impacto e esforço) e as transforma num teste rápido.
 
+![IA para CRO: deixe com a IA agrupar dúvidas e avaliações, e com pessoas confirmar no comportamento e definir a prioridade](/assets/img/estudos/ia-pesquisa/ia-para-cro-o-que-delegar.webp "A divisão do trabalho na pesquisa. Imagem: Ganica.")
+
 1. **Dá para conferir o resultado por amostragem?** Se uma pessoa consegue abrir dez itens ao acaso e ver se a IA acertou, o erro aparece rápido.
 2. **O erro é barato antes da validação?** Um tema mal agrupado é corrigido antes de virar decisão. Uma prioridade errada vira semanas de tecnologia gastas no lugar errado.
 3. **A tarefa dispensa saber receita e esforço?** Tudo o que depende de quanto um problema custa em vendas e de quantas horas a correção consome exige dados que estão na operação, não no texto enviado à IA.

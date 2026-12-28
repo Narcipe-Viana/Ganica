@@ -102,6 +102,8 @@ O tráfego desqualificado esconde o problema porque a média soma grupos de trá
 
 *Exemplo hipotético da Ganica, com números ilustrativos. Não representa os números do caso nem de nenhuma loja real.*
 
+![Taxa de conversão cai sem o site piorar: visitas dobram de 50 para 100 mil, pedidos vão de 1.000 a 1.050 e a taxa cai de 2% para 1%](/assets/img/estudos/trafego-desqualificado/taxa-de-conversao-nao-sobe-trafego.webp "Exemplo hipotético da Ganica. Imagem: Ganica.")
+
 A loja vendeu mais, e a taxa caiu quase pela metade. Quem olha só a média conclui que o site piorou e começa a mexer em páginas que estão funcionando. Pior: se uma mudança no site entra no ar na mesma semana em que as campanhas começam, ela leva a culpa pela queda.
 
 > Antes de perguntar o que mudou no site, pergunte o que mudou no tráfego.

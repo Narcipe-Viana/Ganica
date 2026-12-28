@@ -120,6 +120,8 @@ O último caso é a compra enviada pelo servidor da loja, pelo Measurement Proto
 
 *Tabela: leitura da Ganica, com base na documentação do Google Analytics citada no texto.*
 
+![Venda sem origem no GA4: retorno do gateway de pagamento, link sem UTM, tag fora de ordem ou compra enviada sem a sessão](/assets/img/estudos/venda-sem-origem/venda-sem-origem-no-ga4-causas.webp "As quatro causas mais comuns. Imagem: Ganica.")
+
 ## Qual é a ordem para investigar a venda sem origem no GA4?
 
 A ordem que a Ganica recomenda começa pelo que não exige programador e parte de uma pergunta de negócio: quanto da receita do mês está em Direto, Não atribuído e (not set) no relatório de atribuição.

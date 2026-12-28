@@ -128,6 +128,8 @@ Há também um efeito de diagnóstico. Em lojas que analisamos, é um padrão fr
 
 O checkout se prepara para a falha do Pix com quatro decisões que não dependem de nenhum banco. A ordem abaixo é a que a Ganica recomenda: começa pelo que mais preserva venda e termina na medição.
 
+![Pix fora do ar no e-commerce: QR Code de validade longa, outro meio de pagamento, recuperação do pedido e medição por meio](/assets/img/estudos/pix-fora-do-ar/pix-fora-do-ar-e-commerce-quatro-defesas.webp "As quatro defesas do checkout. Imagem: Ganica.")
+
 1. **Revise a validade do QR Code.** Na API Pix, o padrão definido pelo Banco Central e adotado por muitos bancos, o tempo de vida da cobrança é definido em segundos no campo `calendario.expiracao`, segundo a [documentação da Efí (antiga Gerencianet)](https://gerencianet.github.io/documentation/docs/PIX/Endpoints). Se a sua loja usa uma validade curta, uma falha de uma hora vence o código antes de o banco voltar. A recomendação da Ganica é escolher uma validade maior que a duração das falhas recentes mais longas e alinhar a reserva de estoque a essa decisão.
 2. **Mostre outro meio de pagamento na tela de espera do Pix.** A tela do QR Code é o lugar onde o cliente descobre que o banco não está funcionando. Um botão para pagar com cartão no mesmo pedido, sem refazer o carrinho, segura a venda. Se a loja dá desconto no Pix, a mensagem precisa ser clara sobre o que muda no valor.
 3. **Recupere o pedido pendente com uma mensagem útil.** Depois de algum tempo sem pagamento, envie ao cliente, pelo canal que ele autorizou, o mesmo código ainda válido e um link para trocar o meio de pagamento. A mensagem deve dizer que o pedido continua reservado e até quando. Nada de cancelar automaticamente antes do vencimento do código.

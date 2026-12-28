@@ -65,6 +65,8 @@ O problema é que esse tipo de número, sozinho, não diz a quem vende online on
 
 Olhando a série histórica da Abiacom entre 2020 e 2025, dá para separar o crescimento do faturamento em duas fontes possíveis: mais gente comprando, ou as mesmas pessoas comprando mais.
 
+![Crescimento do e-commerce brasileiro de 2020 a 2025: faturamento subiu 86,2%, compradores 22,4% e receita por comprador 52,2%](/assets/img/estudos/crescimento-ecommerce/crescimento-do-e-commerce-brasileiro-receita.webp "Dados: Abiacom, 2020 a 2025. Imagem: Ganica.")
+
 Os números mostram claramente qual das duas pesou mais:
 
 <div class="data-table-wrap">

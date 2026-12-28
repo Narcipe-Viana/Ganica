@@ -102,6 +102,8 @@ As pesquisas mostram que o cupom pesa na decisão e que a falta de um cupom vál
 
 *Fontes: Serasa (comunicado de agosto de 2026), Reclame AQUI e Baymard Institute. Organização da Ganica.*
 
+![Campo de cupom no checkout: 73% dos consumidores já desistiram de uma compra por não encontrar um cupom válido](/assets/img/estudos/campo-de-cupom/campo-de-cupom-no-checkout-desistencia.webp "Dados: Opinion Box para a Serasa, maio de 2026. Imagem: Ganica.")
+
 Dois cuidados na leitura. O comunicado da Serasa não informa a base de cada percentual (se é sobre todos os entrevistados ou só sobre quem usa cupom), e a própria Serasa divulga cupons no mesmo comunicado, o que é um interesse no tema. Mesmo com esses limites, o achado combina com o que a Baymard observa em testes de usabilidade: o campo de cupom leva parte das pessoas a sair para procurar código.
 
 ## Quando o cupom vira bagunça de benefícios na loja?

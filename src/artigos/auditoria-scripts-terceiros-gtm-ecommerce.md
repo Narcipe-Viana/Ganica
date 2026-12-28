@@ -101,6 +101,8 @@ Uma auditoria de GTM verifica o que está no contêiner (o pacote onde ficam tod
 
 *Tabela: roteiro da Ganica.*
 
+![Auditoria de GTM em cinco frentes: tags, scripts de terceiros, consentimento, acessos e versões do contêiner](/assets/img/estudos/auditoria-gtm/auditoria-gtm-o-que-verifica.webp "O que uma auditoria de GTM verifica. Imagem: Ganica.")
+
 O próprio Tag Manager ajuda em três delas. A [visão geral de consentimento](https://support.google.com/tagmanager/answer/10718549?hl=en) mostra num só lugar a configuração de consentimento das tags, depois de ativada nas configurações do contêiner. A [gestão de usuários](https://support.google.com/tagmanager/answer/6107011?hl=en-GB) define quem pode ver, editar e publicar, e vale retirar o acesso de quem saiu da equipe ou de uma agência anterior. E cada publicação fica guardada como uma [versão do contêiner](https://support.google.com/tagmanager/answer/6107163?hl=en), com data e autor, e dá para voltar a uma versão anterior.
 
 A auditoria do contêiner não confere sozinha se os números estão certos. Para evento duplicado, compra que não aparece ou receita diferente da do sistema de pedidos, o caminho é a [auditoria de rastreamento do GA4](/auditoria-rastreamento-ga4-gtm-ecommerce.html).
@@ -159,6 +161,8 @@ O momento do disparo é a alavanca mais barata. Segundo o guia de boas práticas
 | Coleta identificadores para publicidade | Conferir finalidade e base legal antes de manter, e se a tag só dispara depois do consentimento quando essa for a base escolhida |
 
 *Tabela: leitura da Ganica, com base na documentação do Google e do web.dev citada no texto.*
+
+![Como decidir o destino de cada tag na auditoria de GTM: pausar a que não tem dono, adiar a que dispara cedo, trocar ou manter](/assets/img/estudos/auditoria-gtm/auditoria-gtm-manter-adiar-remover-tag.webp "Decisão por tag, na leitura da Ganica. Imagem: Ganica.")
 
 Duas proteções evitam que o problema volte. A primeira é olhar o indicador de tamanho do contêiner: segundo a [Central de Ajuda do Tag Manager](https://support.google.com/tagmanager/answer/2772488?hl=en), ele aparece nas páginas de versões quando o contêiner fica grande, e acima de 70% a recomendação do Google é otimizar a configuração. A segunda é restringir o que pode rodar na página. O [guia para desenvolvedores do Tag Manager](https://developers.google.com/tag-manager/web/restrict) documenta listas de permissão e de bloqueio enviadas pela camada de dados antes de qualquer tag disparar; bloquear a classe `customScripts` impede tags que rodam código livre, e o bloqueio sempre prevalece sobre a permissão. Há um cuidado: segundo o mesmo guia, quando existe lista de bloqueio, os modelos personalizados da galeria também deixam de rodar, a menos que a classe `sandboxedScripts` esteja na lista de permissão. O próprio Google recomenda hoje usar modelos personalizados com políticas de modelo no lugar dessas listas.
 

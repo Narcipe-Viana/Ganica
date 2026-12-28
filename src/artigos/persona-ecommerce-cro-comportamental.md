@@ -69,6 +69,8 @@ A persona de e-commerce que serve para CRO é outra coisa. Ela responde três pe
 2. **O que ela precisa sentir para comprar**: confiança, clareza, rapidez, sensação de bom negócio.
 3. **Onde exatamente ela desiste**: em que etapa do funil, em que tela, diante de qual decisão.
 
+![Persona de e-commerce para CRO responde três perguntas: quem é pelo comportamento, o que precisa sentir e onde desiste da compra](/assets/img/estudos/persona/persona-e-commerce-tres-perguntas.webp "As três perguntas da persona comportamental. Imagem: Ganica.")
+
 Sem essas três respostas, o time otimiza para uma média. E a média de um e-commerce quase nunca descreve uma pessoa real.
 
 ## Persona demográfica e persona comportamental

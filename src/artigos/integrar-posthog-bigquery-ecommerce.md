@@ -98,6 +98,8 @@ São cinco caminhos práticos: PostHog para o BigQuery, BigQuery para o PostHog,
 | **4. BigQuery para o Looker Studio** | Painéis para o time e a diretoria, a partir de tabelas tratadas. |
 | **5. IA conectada por MCP ao BigQuery e ao PostHog** | Fazer perguntas em linguagem natural, com o assistente consultando os dados. |
 
+![Como integrar PostHog, GA4 e BigQuery: os dados das ferramentas e os pedidos da loja vão para o BigQuery e chegam aos painéis e à IA](/assets/img/estudos/posthog-bigquery/integrar-posthog-bigquery-ga4-caminhos.webp "O caminho do dado entre as ferramentas. Imagem: Ganica.")
+
 **Exportação em lote do PostHog.** Segundo a [documentação do PostHog](https://posthog.com/docs/data-pipelines/batch-exports), as exportações em lote enviam dados com frequências que vão de 5 minutos até semanal, para destinos como BigQuery, Snowflake, Redshift, Postgres e S3. Os modelos principais são eventos, que são imutáveis, pessoas, que mudam com o tempo, e sessões. No BigQuery, a tabela de eventos é criada particionada por dia na coluna `timestamp`.
 
 **BigQuery como fonte do PostHog.** O caminho inverso usa uma conta de serviço do Google Cloud com permissão de leitura e escrita num conjunto de dados. A [documentação do PostHog](https://posthog.com/docs/data-pipelines/sources/bigquery) alerta que o teste de conexão só valida a leitura, de modo que uma permissão de escrita faltando passa no teste e falha na primeira sincronização. A mesma documentação informa que o modo sandbox do BigQuery não é suportado nesse caminho.
@@ -138,6 +140,8 @@ A recomendação da Ganica é transformar esses pontos numa camada de tabelas tr
 ## Como ligar o comportamento do PostHog ao pedido e ao GA4?
 
 A recomendação da Ganica é ligar comportamento e venda pelo ID do pedido, usado como chave comum, com a base de pedidos da loja também no BigQuery. Por padrão, as duas ferramentas não compartilham identificador: segundo a documentação de cada uma, o GA4 usa `user_pseudo_id` e o PostHog usa `distinct_id`. Na leitura da Ganica, um visitante anônimo vira dois registros sem ligação.
+
+![O ID do pedido é a chave que liga o comportamento no PostHog, a compra no GA4 e o pedido da loja dentro do BigQuery](/assets/img/estudos/posthog-bigquery/posthog-bigquery-id-do-pedido-chave.webp "A chave comum entre as três fontes. Imagem: Ganica.")
 
 Há três formas de ligar as pontas, da mais confiável à mais frágil, na avaliação da Ganica:
 

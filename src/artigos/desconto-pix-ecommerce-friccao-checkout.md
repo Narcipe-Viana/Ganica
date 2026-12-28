@@ -131,6 +131,8 @@ A receita líquida por pedido iniciado é quanto a loja recebe, já descontados 
 
 *Exemplo hipotético elaborado pela Ganica. Taxas de conclusão e custos não representam nenhuma loja nem nenhum intermediador.*
 
+![Desconto no Pix de 5%: com 90% pagos rende R$ 84,65 a cada R$ 100, e com 70% rende R$ 65,84, contra R$ 76,80 no cartão](/assets/img/estudos/desconto-pix/desconto-no-pix-receita-por-pedido-iniciado.webp "Receita líquida a cada R$ 100 iniciados. Exemplo hipotético. Imagem: Ganica.")
+
 Com o mesmo desconto, o Pix pode render mais ou menos que o cartão. Nesse exemplo, o Pix com 5% de desconto só empata com o cartão quando cerca de 82% dos Pix gerados são pagos (76,80 dividido por 94,05). Se o Pix da loja perde muita gente na troca de aplicativo, um desconto maior empurra clientes para o caminho que mais perde.
 
 Com essa conta em mãos, uma escada simples tem três degraus: o Pix à vista com desconto, o cartão à vista e o cartão parcelado. O desconto no Pix pode crescer só enquanto a receita líquida do Pix por pedido iniciado continuar acima da do cartão. Passou desse ponto, a loja paga a mais para quem já ia comprar. Em produtos caros, vale decidir de propósito se o parcelamento sem juros continua disponível, porque é ali que o cartão tende a ser preferido.

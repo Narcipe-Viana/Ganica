@@ -100,6 +100,8 @@ Dois termos ajudam a ler a tabela. Gravação de sessão é o registro da visita
 
 *Tabela: leitura da Ganica, com base na documentação oficial de cada ferramenta citada no texto.*
 
+![Ferramentas de analytics para e-commerce: GA4 mostra a origem, Clarity e Hotjar o clique, PostHog o teste e LogRocket o erro técnico](/assets/img/estudos/ferramentas-analytics/ferramentas-de-analytics-para-e-commerce.webp "Escolha a ferramenta pela pergunta. Imagem: Ganica.")
+
 ## Por que o GA4 continua sendo a base, e onde ele para?
 
 O GA4 continua sendo a base porque é ele que liga visita, canal e compra num mesmo relatório, e a versão padrão não cobra licença: na página oficial do [Google Analytics no Google Business](https://business.google.com/en-all/google-analytics/), ele aparece entre as soluções sem custo. O limite do GA4 é que ele conta eventos, mas não mostra a página do ponto de vista de quem navegou.

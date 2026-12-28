@@ -136,6 +136,8 @@ A loja equilibra antifraude e conversão quando decide, por faixa de risco, quem
 
 Um exemplo hipotético ajuda a ler o passo 6. Se uma loja recusa 4% dos pedidos com cartão e a taxa de tentativas de fraude esperada para a categoria é de 1%, pelo menos 3 de cada 4 pedidos recusados seriam de clientes legítimos, mesmo que todas as fraudes estivessem entre eles. A contestação sozinha não serve de régua: ela só mostra a fraude que passou. Os números são ilustrativos e não representam nenhuma loja.
 
+![Antifraude e conversão: verificar antes do pagamento, autenticar só a compra de risco e confirmar o pedido na hora](/assets/img/estudos/antifraude/antifraude-conversao-checkout-verificacao.webp "Onde colocar cada verificação. Imagem: Ganica.")
+
 ## Como medir o abandono entre o clique em pagar e a confirmação?
 
 A loja mede esse abandono registrando cada tentativa de pagamento com o resultado, e não só a compra concluída. O Google Analytics 4 (GA4), ferramenta de medição do Google, tem o evento (o registro de uma ação do visitante) `add_payment_info`, cujo parâmetro `payment_type` indica o meio escolhido, mas é opcional, segundo a [referência de eventos do GA4](https://developers.google.com/analytics/devguides/collection/ga4/reference/events?client_type=gtm). Entre os eventos de e-commerce recomendados não há um para pagamento recusado ou desafio abandonado.
