@@ -1,0 +1,175 @@
+#!/usr/bin/env python3
+"""Gera as imagens dos estudos com o Nano Banana (API do Gemini) e insere no Markdown.
+
+Uso:
+  python3 scripts/imagens.py --conferir SLUG   # valida a fila, sem chamar a API (sem custo)
+  python3 scripts/imagens.py SLUG [SLUG ...]   # gera o que falta e insere no estudo
+  python3 scripts/imagens.py --refazer SLUG    # gera de novo as imagens do estudo
+
+Antes de salvar, um modelo de texto lê a imagem pronta. Ela só é aceita se tiver exatamente os
+textos que estão entre aspas no prompt; se não tiver, é gerada de novo, até TENTATIVAS vezes.
+
+Lê editorial/imagens/fila/SLUG.yml. A chave vem da variável de ambiente GEMINI_API_KEY.
+"""
+import argparse
+import base64
+import io
+import os
+import re
+import sys
+from pathlib import Path
+
+import yaml
+
+RAIZ = Path(os.environ.get("GANICA_RAIZ") or Path(__file__).resolve().parent.parent)
+FILA = RAIZ / "editorial" / "imagens" / "fila"
+MODELO = os.environ.get("MODELO_IMAGEM") or "gemini-nano-banana-2.1"
+MODELO_LEITURA = os.environ.get("MODELO_LEITURA") or "gemini-3.8-flash"
+TENTATIVAS = 3
+MAX_POR_ESTUDO = 6          # trava de custo
+LARGURA_MAX = 1400
+PROPORCOES = {"1:1", "4:5", "3:4", "4:3", "3:2", "16:9"}
+
+
+def ler_fila(slug):
+    """Devolve (caminho do estudo, itens validados). Levanta ValueError com todos os problemas."""
+    if not re.fullmatch(r"[a-z0-9-]+", slug):
+        raise ValueError(f"slug inválido: {slug}")
+    fila, estudo = FILA / f"{slug}.yml", RAIZ / "src" / "artigos" / f"{slug}.md"
+    for p in (fila, estudo):
+        if not p.exists():
+            raise ValueError(f"não existe: {p.relative_to(RAIZ)}")
+    dados = yaml.safe_load(fila.read_text(encoding="utf-8")) or {}
+    itens, erros = dados.get("imagens") or [], []
+    pasta = str(dados.get("pasta") or "")
+    if not re.fullmatch(r"[a-z0-9-]+", pasta):
+        erros.append("'pasta' deve ter só minúsculas, números e hífens")
+    if not 1 <= len(itens) <= MAX_POR_ESTUDO:
+        erros.append(f"a fila deve ter de 1 a {MAX_POR_ESTUDO} imagens")
+    _, corpo = separar(estudo.read_text(encoding="utf-8"))
+    for n, it in enumerate(itens, 1):
+        faltam = [c for c in ("arquivo", "proporcao", "depois_de", "alt", "legenda", "prompt") if not it.get(c)]
+        if faltam:
+            erros.append(f"imagem {n}: falta {', '.join(faltam)}")
+            continue
+        if not re.fullmatch(r"[a-z0-9-]+\.webp", it["arquivo"]):
+            erros.append(f"imagem {n}: nome de arquivo inválido ({it['arquivo']})")
+        if it["proporcao"] not in PROPORCOES:
+            erros.append(f"imagem {n}: proporção inválida ({it['proporcao']})")
+        if re.search(r'["\[\]\n]', it["alt"] + it["legenda"]):
+            erros.append(f"imagem {n}: alt e legenda não podem ter aspas duplas, colchetes ou quebra de linha")
+        vezes = corpo.count(it["depois_de"])
+        if vezes != 1:
+            erros.append(f"imagem {n}: o trecho 'depois_de' aparece {vezes} vezes no estudo (precisa ser 1)")
+        it["src"] = f"/assets/img/estudos/{pasta}/{it['arquivo']}"
+        it["destino"] = RAIZ / "src" / it["src"].lstrip("/")
+    if erros:
+        raise ValueError("\n  - ".join([f"{slug}:"] + erros))
+    return estudo, itens
+
+
+def separar(texto):
+    """Separa o front matter do corpo."""
+    m = re.match(r"---\n.*?\n---\n", texto, re.S)
+    return (texto[:m.end()], texto[m.end():]) if m else ("", texto)
+
+
+def inserir(texto, it):
+    """Insere a imagem depois do bloco que contém o trecho. Não duplica."""
+    if it["src"] in texto:
+        return texto
+    cabeca, corpo = separar(texto)
+    fim = corpo.find("\n\n", corpo.index(it["depois_de"]))
+    fim = len(corpo.rstrip("\n")) if fim < 0 else fim
+    figura = f'![{it["alt"]}]({it["src"]} "{it["legenda"]}")'
+    return cabeca + corpo[:fim] + "\n\n" + figura + corpo[fim:]
+
+
+def problemas_no_texto(prompt, lido):
+    """Compara o texto lido na imagem com os textos entre aspas do prompt. Lista vazia = confere."""
+    def limpo(t):
+        return re.sub(r"\s+", " ", t).strip().casefold()
+    esperados = [limpo(t) for t in re.findall(r'"([^"]+)"', prompt) if re.search(r"\w", t)]
+    resto, problemas = limpo(lido), []
+    for t in sorted(esperados, key=len, reverse=True):   # os maiores primeiro: um pode conter o outro
+        # Texto inteiro, e não pedaço de outro: "R$ 200" não vale dentro de "R$ 2000" ou "R$ 200,50"
+        resto, vezes = re.subn(rf"(?<!\w){re.escape(t)}(?![.,]?\w)", " ", resto, count=1)
+        if not vezes:
+            problemas.append(f"não encontrado: {t}")
+    if re.search(r"\w", resto):
+        problemas.append(f"texto a mais: {limpo(resto)}")
+    return problemas
+
+
+def ler_texto(cliente, dados):
+    r = cliente.interactions.create(
+        model=MODELO_LEITURA,
+        input=[
+            {"type": "text", "text": "Transcreva todo o texto visível nesta imagem, de cima para baixo, "
+             "exatamente como está escrito, inclusive erros de grafia, acentos e textos repetidos. "
+             "Não corrija nada. Responda só com a transcrição, sem comentários nem formatação."},
+            {"type": "image", "mime_type": "image/webp", "data": base64.b64encode(dados).decode()},
+        ],
+    )
+    return r.output_text or ""
+
+
+def gerar(cliente, it):
+    from PIL import Image
+    estilo = (RAIZ / "editorial" / "imagens" / "identidade.txt").read_text(encoding="utf-8").strip()
+    for tentativa in range(1, TENTATIVAS + 1):
+        r = cliente.interactions.create(
+            model=MODELO,
+            input=f"{it['prompt'].strip()}\n\n{estilo}",
+            response_format={"type": "image", "mime_type": "image/jpeg",
+                             "aspect_ratio": it["proporcao"], "image_size": "2K"},
+        )
+        if not getattr(r, "output_image", None) or not r.output_image.data:
+            raise RuntimeError(f"a API não devolveu imagem para {it['arquivo']}")
+        img = Image.open(io.BytesIO(base64.b64decode(r.output_image.data))).convert("RGB")
+        if img.width > LARGURA_MAX:
+            img = img.resize((LARGURA_MAX, round(img.height * LARGURA_MAX / img.width)), Image.LANCZOS)
+        saida = io.BytesIO()
+        img.save(saida, "WEBP", quality=88, method=6)
+        problemas = problemas_no_texto(it["prompt"], ler_texto(cliente, saida.getvalue()))
+        if not problemas:
+            it["destino"].parent.mkdir(parents=True, exist_ok=True)
+            it["destino"].write_bytes(saida.getvalue())
+            return
+        print(f"tentativa {tentativa} de {it['arquivo']} recusada: {'; '.join(problemas)}")
+    sys.exit(f"ERRO: {it['arquivo']} não passou na conferência de texto em {TENTATIVAS} tentativas")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("slugs", nargs="+")
+    ap.add_argument("--conferir", action="store_true")
+    ap.add_argument("--refazer", action="store_true")
+    a = ap.parse_args()
+    try:
+        trabalhos = [ler_fila(s) for s in a.slugs]   # valida tudo antes de gastar
+    except ValueError as e:
+        sys.exit(f"ERRO: {e}")
+    if a.conferir:
+        print("Fila válida:", ", ".join(a.slugs))
+        return
+    cliente = None
+    for estudo, itens in trabalhos:
+        for it in itens:
+            if a.refazer or not it["destino"].exists():
+                if cliente is None:
+                    if not os.environ.get("GEMINI_API_KEY"):
+                        sys.exit("ERRO: defina GEMINI_API_KEY")
+                    from google import genai
+                    cliente = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+                gerar(cliente, it)
+                print(f"gerada: {it['src']} ({it['destino'].stat().st_size // 1024} KB)")
+            texto = estudo.read_text(encoding="utf-8")
+            novo = inserir(texto, it)
+            if novo != texto:
+                estudo.write_text(novo, encoding="utf-8")
+                print(f"inserida em {estudo.name}")
+
+
+if __name__ == "__main__":
+    main()

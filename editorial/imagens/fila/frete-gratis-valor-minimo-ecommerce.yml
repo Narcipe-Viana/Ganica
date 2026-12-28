@@ -1,0 +1,18 @@
+# Fila de imagens de um estudo. O nome do arquivo é o slug do estudo.
+pasta: frete-gratis
+imagens:
+  - arquivo: como-calcular-valor-minimo-frete-gratis.webp
+    proporcao: "4:5"
+    # A imagem entra logo depois do bloco (parágrafo, tabela ou legenda) que contém este trecho.
+    # O trecho precisa aparecer uma única vez no estudo.
+    depois_de: "*Tabela: exemplo hipotético da Ganica"
+    alt: "Como calcular o valor mínimo para frete grátis: ticket médio de R$ 200 mais frete de R$ 25 dividido pela margem de 40% resulta em régua de R$ 262,50"
+    legenda: "Imagem: Ganica. Exemplo hipotético."
+    prompt: >
+      Infográfico vertical com uma conta em três cartões empilhados, ligados por
+      sinais de mais e de igual. Título no topo: "A conta da régua de frete grátis".
+      Cartão 1, rótulo "Ticket médio", valor "R$ 200". Sinal "+".
+      Cartão 2, rótulo "Frete ÷ margem", valor "R$ 25 ÷ 0,40 = R$ 62,50". Sinal "=".
+      Cartão 3, em destaque âmbar, rótulo "Régua mínima", valor "R$ 262,50".
+      Rodapé pequeno: "Exemplo hipotético". Cada texto aparece uma única vez,
+      exatamente como está entre aspas.
