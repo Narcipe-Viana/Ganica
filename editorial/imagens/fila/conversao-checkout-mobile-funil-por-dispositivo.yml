@@ -1,0 +1,26 @@
+pasta: checkout-mobile-funil
+importante: true
+imagens:
+- arquivo: conversao-checkout-mobile-funil-por-etapa.webp
+  depois_de: '*Análise da Ganica de um e-commerce brasileiro. Dados anonim'
+  alt: 'Funil de conversão por dispositivo: o celular empata até iniciar o checkout e conclui 1 em 5 pedidos,
+    contra 3 em 5 no computador'
+  legenda: 'Análise da Ganica de um e-commerce brasileiro, com dados arredondados. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical comparando celular e computador. Título grande no topo: "O celular perde numa
+    etapa só". Dois cartões largos de cima têm um celular 3D e um computador 3D lado a lado, no mesmo
+    nível, com um sinal de visto turquesa: o primeiro com o rótulo "Adicionar ao carrinho", o segundo
+    com o rótulo "Iniciar o checkout". Embaixo, um cartão âmbar bem maior com o rótulo "Concluir o pedido":
+    à esquerda, um celular 3D e o texto bem grande "1 em 5"; à direita, um computador 3D e o texto bem
+    grande "3 em 5".
+- arquivo: por-que-o-celular-converte-menos-causas.webp
+  depois_de: '*Leitura da Ganica. São tendências, não regras: a tabela ori'
+  alt: 'Por que o celular converte menos: onde a perda aparece no funil indica tráfego, site lento, pagamento
+    ou falha de medição'
+  legenda: 'Leitura da Ganica: orienta a investigação, não prova a causa. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical de diagnóstico. Título grande no topo: "Onde cai diz por que cai". Quatro cartões
+    empilhados, cada um com uma ilustração 3D à esquerda, um rótulo pequeno em cima e um texto grande
+    embaixo. Cartão 1, megafone: "Cai já no produto" e "Tráfego". Cartão 2, velocímetro: "Cai em várias
+    etapas" e "Site lento ou confuso". Cartão 3, âmbar, celular com cartão: "Cai entre checkout e pedido"
+    e "Pagamento". Cartão 4, gráfico com interrogação: "Cai só na última etapa" e "Medição".

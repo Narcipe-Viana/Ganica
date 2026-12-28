@@ -1,0 +1,13 @@
+pasta: venda-sem-origem
+imagens:
+- arquivo: venda-sem-origem-no-ga4-causas.webp
+  depois_de: '*Tabela: leitura da Ganica, com base na documentação do Goog'
+  alt: 'Venda sem origem no GA4: retorno do gateway de pagamento, link sem UTM, tag fora de ordem ou compra
+    enviada sem a sessão'
+  legenda: 'As quatro causas mais comuns. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical. Título grande no topo: "De onde veio essa venda?". No alto, uma sacola de compras
+    3D âmbar com um ponto de interrogação. Abaixo, grade de quatro cartões, dois por linha, com ilustração
+    3D em cima e rótulo grande embaixo: cartão de pagamento com seta de retorno e "Retorno do pagamento";
+    elo de corrente partido e "Link sem UTM"; etiquetas fora da fila e "Tag fora de ordem"; servidor com
+    cabo solto e "Compra sem a sessão".

@@ -1,0 +1,13 @@
+pasta: looker-studio
+imagens:
+- arquivo: campos-calculados-looker-studio-faixa-de-horario.webp
+  depois_de: '*Exemplo da Ganica; as faixas são uma escolha da loja, não u'
+  alt: 'Campos calculados no Looker Studio: a função CASE agrupa as 24 horas do GA4 em madrugada, manhã,
+    tarde e noite'
+  legenda: 'Quatro faixas no lugar de 24 linhas. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical. Título grande no topo: "De 24 horas para 4 faixas". No alto, um relógio 3D elegante
+    sem algarismos, de onde descem linhas luminosas para quatro cartões empilhados, cada um com ilustração
+    3D à esquerda, rótulo grande e horário à direita: lua, "Madrugada", "0h a 5h"; sol nascendo, "Manhã",
+    "6h a 11h"; sol alto, "Tarde", "12h a 17h"; lua com estrelas, "Noite", "18h a 23h". O cartão da tarde
+    é o âmbar.

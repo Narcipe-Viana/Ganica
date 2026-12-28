@@ -1,0 +1,13 @@
+pasta: cupom-primeira-compra
+imagens:
+- arquivo: cupom-de-primeira-compra-promocao-geral.webp
+  depois_de: '*Exemplo hipotético, com percentuais redondos, elaborado pel'
+  alt: 'Cupom de primeira compra perde o valor: com promoção geral de 15%, o cupom de 10% não dá motivo
+    para o cliente se cadastrar'
+  legenda: 'Exemplo hipotético da Ganica. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical comparativo. Título grande no topo: "Por que se cadastrar?". Dois cartões grandes
+    lado a lado: à esquerda, uma vitrine 3D com etiqueta de desconto, rótulo "Promoção para todos" e número
+    bem grande "15%"; à direita, um cupom 3D picotado apagado, rótulo "Cupom de boas-vindas" e número
+    bem grande "10%". Embaixo, cartão âmbar com um presente 3D e o texto "O cupom precisa valer mais,
+    ou algo diferente". Texto pequeno abaixo: "Exemplo hipotético".

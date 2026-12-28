@@ -1,0 +1,12 @@
+pasta: ver-carrinho
+imagens:
+- arquivo: ga4-view-cart-maior-que-add-to-cart.webp
+  depois_de: Quem monta o funil de compra (a sequência de passos até o pe
+  alt: 'GA4 com view_cart maior que add_to_cart: evento repetido, funil aberto, adição antes do período
+    ou cookie apagado pelo Safari'
+  legenda: 'Quatro explicações antes de mexer no código. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical. Título grande no topo: "Nem sempre é bug". No alto, um carrinho de compras 3D
+    âmbar com um olho estilizado ao lado. Abaixo, grade de quatro cartões, dois por linha, com ilustração
+    3D em cima e rótulo grande embaixo: dois cliques sobrepostos e "Evento repetido"; funil com abertura
+    lateral e "Funil aberto"; calendário e "Adição antes do período"; biscoito partido e "Cookie apagado".

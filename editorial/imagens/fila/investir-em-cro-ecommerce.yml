@@ -1,0 +1,13 @@
+pasta: investir-cro
+imagens:
+- arquivo: investir-em-cro-custo-por-pedido.webp
+  depois_de: '*Exemplo hipotético da Ganica, com números ilustrativos: 50 '
+  alt: 'Investir em CRO: com R$ 50 mil de mídia, subir a conversão de 0,75% para 0,90% baixa o custo por
+    pedido de R$ 133 para R$ 111'
+  legenda: '50 mil sessões a R$ 1 cada. Exemplo hipotético. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical comparativo. Título grande no topo: "Mesma verba, pedido mais barato". Dois cartões
+    empilhados com uma seta âmbar 3D entre eles. Cartão 1, pilha alta de moedas 3D: rótulo "Conversão
+    de 0,75%", valor bem grande "R$ 133" e texto menor "375 pedidos". Cartão 2, âmbar e maior, pilha baixa
+    de moedas ao lado de várias sacolas 3D: rótulo "Conversão de 0,90%", valor bem grande "R$ 111" e texto
+    menor "450 pedidos". Texto pequeno abaixo: "Custo de mídia por pedido, exemplo hipotético".

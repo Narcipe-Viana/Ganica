@@ -1,0 +1,14 @@
+pasta: gravacao-lgpd
+imagens:
+- arquivo: gravacao-de-sessao-lgpd-o-que-mascarar.webp
+  depois_de: Algumas áreas da loja concentram dado pessoal e raramente pr
+  alt: 'Gravação de sessão e LGPD: gravar com máscara padrão, gravar com máscara total ou não gravar,
+    conforme o dado que a página mostra'
+  legenda: 'Três grupos de páginas. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical com três níveis, como um semáforo elegante nas cores da marca. Título grande
+    no topo: "O que gravar na sua loja". Cartão 1, câmera 3D diante de uma vitrine: rótulo grande "Gravar
+    com máscara padrão" e texto menor "Listagem e produto". Cartão 2, câmera 3D com uma tela coberta por
+    faixas: rótulo grande "Gravar com máscara total" e texto menor "Telas com dado pessoal". Cartão 3,
+    âmbar, câmera 3D riscada com cadeado: rótulo grande "Não gravar" e texto menor "Conta, pagamento e
+    confirmação".

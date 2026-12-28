@@ -1,0 +1,14 @@
+pasta: pix-fora-do-ar
+imagens:
+- arquivo: pix-fora-do-ar-e-commerce-quatro-defesas.webp
+  depois_de: O checkout se prepara para a falha do Pix com quatro decisõe
+  alt: 'Pix fora do ar no e-commerce: QR Code de validade longa, outro meio de pagamento, recuperação
+    do pedido e medição por meio'
+  legenda: 'As quatro defesas do checkout. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical. Título grande no topo: "Prepare o checkout para a falha". No alto, um celular
+    3D com sinal de conexão interrompida, protegido por um escudo âmbar grande. Abaixo, grade de quatro
+    cartões, dois por linha, com ilustração 3D em cima e rótulo grande embaixo: código QR abstrato com
+    relógio e "QR Code que dura mais"; carteira com cartões e "Outro meio na mesma tela"; envelope com
+    seta de retorno e "Recuperação do pedido"; gráfico de barras e "Medição por meio". Nenhum logotipo
+    de empresa.

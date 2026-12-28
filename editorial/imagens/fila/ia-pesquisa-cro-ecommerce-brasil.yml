@@ -1,0 +1,13 @@
+pasta: ia-pesquisa
+imagens:
+- arquivo: ia-para-cro-o-que-delegar.webp
+  depois_de: A Ganica propõe decidir com três perguntas para cada tarefa.
+  alt: 'IA para CRO: deixe com a IA agrupar dúvidas e avaliações, e com pessoas confirmar no comportamento
+    e definir a prioridade'
+  legenda: 'A divisão do trabalho na pesquisa. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical com duas metades. Título grande no topo: "Quem faz o quê na pesquisa". Cartão
+    grande de cima, com um chip 3D luminoso organizando balões de conversa: rótulo grande "A IA organiza"
+    e, abaixo, dois textos menores "Agrupar dúvidas e avaliações" e "Rascunhar hipóteses". Cartão grande
+    de baixo, âmbar, com uma bússola 3D: rótulo grande "Pessoas decidem" e, abaixo, dois textos menores
+    "Confirmar no comportamento" e "Definir a prioridade".

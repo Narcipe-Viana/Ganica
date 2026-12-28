@@ -1,0 +1,12 @@
+pasta: crescimento-ecommerce
+imagens:
+- arquivo: crescimento-do-e-commerce-brasileiro-receita.webp
+  depois_de: Olhando a série histórica da Abiacom entre 2020 e 2025, dá p
+  alt: 'Crescimento do e-commerce brasileiro de 2020 a 2025: faturamento subiu 86,2%, compradores 22,4%
+    e receita por comprador 52,2%'
+  legenda: 'Dados: Abiacom, 2020 a 2025. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical. Título grande no topo: "Quem já compra puxa o crescimento". Três cartões empilhados
+    com ilustração 3D à esquerda e, à direita, rótulo e número bem grande: gráfico subindo, "Faturamento",
+    "+86,2%"; grupo de peões abstratos de tabuleiro, "Compradores", "+22,4%"; cartão âmbar com sacola
+    cheia e moedas, "Receita por comprador", "+52,2%". Texto pequeno abaixo: "Brasil, 2020 a 2025".

@@ -12,6 +12,9 @@ estilo de identidade.txt, e recebe a logo (logo-clara.png) por cima, sem passar 
 Antes de salvar, um modelo de texto lê a imagem pronta. Ela só é aceita se tiver exatamente os
 textos que estão entre aspas no prompt; se não tiver, é gerada de novo, até TENTATIVAS vezes.
 
+Cada estudo leva 1 imagem, ou até 2 com "importante: true" na fila. Páginas que não são estudos
+(ex.: consultoria-de-ecommerce) também podem ter fila: a imagem é gerada e entra no .njk à mão.
+
 Lê editorial/imagens/fila/SLUG.yml. A chave vem da variável de ambiente GEMINI_API_KEY.
 """
 import argparse
@@ -20,6 +23,8 @@ import io
 import os
 import re
 import sys
+import threading
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import yaml
@@ -29,7 +34,7 @@ FILA = RAIZ / "editorial" / "imagens" / "fila"
 MODELO = os.environ.get("MODELO_IMAGEM") or "gemini-nano-banana-2.1"
 MODELO_LEITURA = os.environ.get("MODELO_LEITURA") or "gemini-3.8-flash"
 TENTATIVAS = 3
-MAX_POR_ESTUDO = 1
+PARALELO = 4                # imagens geradas ao mesmo tempo
 ALT = (60, 140)             # tamanho do texto alternativo, em caracteres
 LARGURA_MAX = 1400
 PROPORCAO = "4:5"           # a mesma do fundo; boa para ler no celular
@@ -40,7 +45,10 @@ def ler_fila(slug):
     if not re.fullmatch(r"[a-z0-9-]+", slug):
         raise ValueError(f"slug inválido: {slug}")
     fila, estudo = FILA / f"{slug}.yml", RAIZ / "src" / "artigos" / f"{slug}.md"
-    for p in (fila, estudo):
+    pagina = RAIZ / "src" / f"{slug}.njk"
+    if pagina.exists():
+        estudo = None
+    for p in (fila, estudo or pagina):
         if not p.exists():
             raise ValueError(f"não existe: {p.relative_to(RAIZ)}")
     dados = yaml.safe_load(fila.read_text(encoding="utf-8")) or {}
@@ -48,11 +56,13 @@ def ler_fila(slug):
     pasta = str(dados.get("pasta") or "")
     if not re.fullmatch(r"[a-z0-9-]+", pasta):
         erros.append("'pasta' deve ter só minúsculas, números e hífens")
-    if len(itens) != MAX_POR_ESTUDO:
-        erros.append(f"a fila deve ter {MAX_POR_ESTUDO} imagem")
-    _, corpo = separar(estudo.read_text(encoding="utf-8"))
+    maximo = 2 if dados.get("importante") else 1
+    if not 1 <= len(itens) <= maximo:
+        erros.append("a fila deve ter 1 imagem (ou até 2 com 'importante: true')")
+    corpo = separar(estudo.read_text(encoding="utf-8"))[1] if estudo else ""
     for n, it in enumerate(itens, 1):
-        faltam = [c for c in ("arquivo", "depois_de", "alt", "legenda", "prompt") if not it.get(c)]
+        campos = ("arquivo", "alt", "legenda", "prompt") + (("depois_de",) if estudo else ())
+        faltam = [c for c in campos if not it.get(c)]
         if faltam:
             erros.append(f"imagem {n}: falta {', '.join(faltam)}")
             continue
@@ -62,7 +72,7 @@ def ler_fila(slug):
             erros.append(f"imagem {n}: o alt tem {len(it['alt'])} caracteres (use de {ALT[0]} a {ALT[1]})")
         if re.search(r'["\[\]\n]', it["alt"] + it["legenda"]):
             erros.append(f"imagem {n}: alt e legenda não podem ter aspas duplas, colchetes ou quebra de linha")
-        vezes = corpo.count(it["depois_de"])
+        vezes = corpo.count(it["depois_de"]) if estudo else 1
         if vezes != 1:
             erros.append(f"imagem {n}: o trecho 'depois_de' aparece {vezes} vezes no estudo (precisa ser 1)")
         it["src"] = f"/assets/img/estudos/{pasta}/{it['arquivo']}"
@@ -164,7 +174,7 @@ def gerar(cliente, it):
             it["destino"].write_bytes(saida.getvalue())
             return
         print(f"tentativa {tentativa} de {it['arquivo']} recusada: {'; '.join(problemas)}")
-    sys.exit(f"ERRO: {it['arquivo']} não passou na conferência de texto em {TENTATIVAS} tentativas")
+    raise RuntimeError(f"{it['arquivo']} não passou na conferência em {TENTATIVAS} tentativas")
 
 
 def main():
@@ -180,22 +190,37 @@ def main():
     if a.conferir:
         print("Fila válida:", ", ".join(a.slugs))
         return
-    cliente = None
+    fazer = [it for _, itens in trabalhos for it in itens if a.refazer or not it["destino"].exists()]
+    falhas = []
+    if fazer:
+        if not os.environ.get("GEMINI_API_KEY"):
+            sys.exit("ERRO: defina GEMINI_API_KEY")
+        from google import genai
+        local = threading.local()   # um cliente por linha de execução
+
+        def uma(it):
+            if not hasattr(local, "cliente"):
+                local.cliente = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+            try:
+                gerar(local.cliente, it)
+                print(f"gerada: {it['src']} ({it['destino'].stat().st_size // 1024} KB)", flush=True)
+            except Exception as e:   # uma imagem com problema não derruba as outras
+                falhas.append(it["arquivo"])
+                print(f"FALHOU {it['arquivo']}: {str(e)[:300]}", flush=True)
+
+        with ThreadPoolExecutor(PARALELO) as fila:
+            list(fila.map(uma, fazer))
     for estudo, itens in trabalhos:
         for it in itens:
-            if a.refazer or not it["destino"].exists():
-                if cliente is None:
-                    if not os.environ.get("GEMINI_API_KEY"):
-                        sys.exit("ERRO: defina GEMINI_API_KEY")
-                    from google import genai
-                    cliente = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
-                gerar(cliente, it)
-                print(f"gerada: {it['src']} ({it['destino'].stat().st_size // 1024} KB)")
+            if not estudo or not it["destino"].exists():
+                continue
             texto = estudo.read_text(encoding="utf-8")
             novo = inserir(texto, it)
             if novo != texto:
                 estudo.write_text(novo, encoding="utf-8")
                 print(f"inserida em {estudo.name}")
+    if falhas:
+        sys.exit(f"ERRO: sem imagem: {', '.join(falhas)}")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,13 @@
+pasta: formulario-checkout
+imagens:
+- arquivo: formulario-de-checkout-campos-celular.webp
+  depois_de: Quando a loja quiser ver em que campo a pessoa para, ferrame
+  alt: 'Formulário de checkout no celular: pedir só o necessário, explicar cada dado, usar teclado numérico
+    e preencher o endereço pelo CEP'
+  legenda: 'Quatro ajustes para o celular. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical. Título grande no topo: "Menos digitação, mais pedidos". No centro, um celular
+    3D grande em pé, com um formulário abstrato de campos vazios, sem texto na tela. Quatro cartões em
+    volta do celular, dois de cada lado, ligados por linhas finas: tesoura 3D e "Só o necessário"; balão
+    de ajuda 3D e "Explique o porquê"; teclado numérico 3D sem algarismos e "Teclado numérico"; pino de
+    mapa 3D e "Endereço pelo CEP". O último cartão é o âmbar.

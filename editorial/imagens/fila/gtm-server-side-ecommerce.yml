@@ -1,0 +1,25 @@
+pasta: gtm-server-side
+importante: true
+imagens:
+- arquivo: gtm-server-side-caminho-do-dado.webp
+  depois_de: 'O GTM server-side, ou rastreamento server-side, é uma forma '
+  alt: 'GTM server-side: o navegador envia os dados ao servidor da loja, que decide o que repassar ao
+    GA4, à mídia e a outras ferramentas'
+  legenda: 'O caminho do dado no GTM server-side. Imagem: Ganica.'
+  prompt: >-
+    Diagrama vertical de fluxo. Título grande no topo: "O servidor decide o que sai". Em cima, uma janela
+    de navegador 3D com uma sacola e o rótulo "Navegador do cliente". Uma linha luminosa grossa desce
+    até o centro, um servidor 3D grande num cartão âmbar com o rótulo "Servidor da loja". Dele saem três
+    linhas finas para três cartões pequenos lado a lado: gráfico 3D e "GA4"; megafone 3D e "Mídia"; mapa
+    de calor 3D e "Comportamento". Nenhum logotipo de empresa.
+- arquivo: gtm-server-side-vale-a-pena-checklist.webp
+  depois_de: '*Tabela: roteiro de decisão da Ganica.*'
+  alt: 'Quando o GTM server-side vale a pena: medição que bate com os pedidos, mídia que aceita servidor,
+    domínio próprio e um responsável'
+  legenda: 'Quatro respostas antes de contratar. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical em formato de lista de conferência. Título grande no topo: "Vale a pena para
+    a sua loja?". Quatro cartões largos empilhados, cada um com uma caixa de seleção 3D marcada à esquerda
+    e texto à direita: "As compras do GA4 batem com os pedidos"; "A mídia aceita dados do servidor"; "Há
+    domínio próprio para o servidor"; "Alguém cuida do servidor". Embaixo, faixa âmbar larga com o texto
+    "Quatro vezes sim: vale avaliar".

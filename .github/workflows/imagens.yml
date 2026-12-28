@@ -6,7 +6,7 @@ name: Gerar imagens
 
 on:
   push:
-    branches: [main]
+    branches: [main, "claude/project-thread-qi1vis"]   # TESTE: tirar o ramo antes do merge
     paths: ["editorial/imagens/fila/*.yml"]
   workflow_dispatch:
     inputs:
@@ -33,7 +33,7 @@ concurrency:
 jobs:
   gerar:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
@@ -49,7 +49,9 @@ jobs:
           npm ci
           pip install --quiet "google-genai>=3.12,<4" pyyaml pillow
 
+      # Se alguma imagem falhar, este passo fica vermelho, mas as que deram certo são gravadas
       - name: Gerar e inserir
+        id: gerar
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           SLUG: ${{ inputs.slug }}
@@ -68,11 +70,14 @@ jobs:
           python3 scripts/imagens.py "${extra[@]}" -- "${slugs[@]}"
 
       - name: Conferir se o site gera sem erro
+        if: ${{ !cancelled() && steps.gerar.conclusion != 'skipped' }}
+        id: conferir
         run: |
           npx @11ty/eleventy --quiet
           python3 scripts/qa.py --sem-navegador
 
       - name: Gravar as imagens
+        if: ${{ !cancelled() && steps.conferir.conclusion == 'success' }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

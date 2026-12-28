@@ -212,7 +212,8 @@ de `.qa/` do artigo em 390px antes de publicar: tabela legível, títulos sem qu
 processo ou uma comparação do estudo, criar `editorial/imagens/fila/<slug>.yml` no mesmo push do
 estudo, seguindo o modelo de `frete-gratis-valor-minimo-ecommerce.yml`. O workflow "Gerar imagens"
 cria a imagem, confere os textos, insere no estudo e publica. Sem ganho real para o leitor, não criar.
-- Uma imagem por estudo (decisão do Narcipe, 28/12/2026). Todas seguem o mesmo padrão: fundo escuro com
+- Uma imagem por estudo; as páginas mais importantes podem ter 2, com `importante: true` na fila. Estudos de
+  datas sazonais e de notícia (ex.: GTA 6) ficam sem imagem gerada (decisões do Narcipe, 28/12/2026). Todas seguem o mesmo padrão: fundo escuro com
   a trama da marca, elementos 3D, um destaque em âmbar e a logo discreta embaixo. Isso vem de
   `editorial/imagens/identidade.txt`; o prompt da fila descreve só o conteúdo.
 - O `alt` tem de 60 a 140 caracteres, descreve o que a imagem mostra e traz a palavra-chave do estudo;

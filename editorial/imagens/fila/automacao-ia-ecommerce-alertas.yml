@@ -1,0 +1,13 @@
+pasta: automacao-ia
+imagens:
+- arquivo: automacao-com-ia-e-commerce-alertas.webp
+  depois_de: '*Fonte: recomendação da Ganica para lojas que estão começand'
+  alt: 'Automação com IA no e-commerce: quatro alertas para vigiar vendas por hora, meio de pagamento,
+    dispositivo e gasto em mídia'
+  legenda: 'Os primeiros alertas da loja. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical. Título grande no topo: "O alerta vem antes do agente". No alto, um sino 3D âmbar
+    grande com ondas de luz. Abaixo, grade de quatro cartões, dois por linha, cada um com uma ilustração
+    3D em cima e um rótulo grande embaixo: relógio com moedas e "Vendas por hora"; carteira com cartão
+    e "Meio de pagamento"; celular ao lado de computador e "Celular e computador"; megafone com moedas
+    e "Mídia sem compras".

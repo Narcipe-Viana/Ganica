@@ -1,0 +1,14 @@
+pasta: desconto-pix
+imagens:
+- arquivo: desconto-no-pix-receita-por-pedido-iniciado.webp
+  depois_de: '*Exemplo hipotético elaborado pela Ganica. Taxas de conclusã'
+  alt: 'Desconto no Pix de 5%: com 90% pagos rende R$ 84,65 a cada R$ 100, e com 70% rende R$ 65,84, contra
+    R$ 76,80 no cartão'
+  legenda: 'Receita líquida a cada R$ 100 iniciados. Exemplo hipotético. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical. Título grande no topo: "O desconto no Pix compensa?". Subtítulo menor: "Receita
+    a cada R$ 100 em pedidos iniciados". Três cartões empilhados com ilustração 3D à esquerda e, à direita,
+    rótulo e valor bem grande. Cartão âmbar, celular com código QR abstrato e sinal de visto: "Pix com
+    90% pagos" e "R$ 84,65". Cartão com cartão de pagamento: "Cartão com 80% aprovados" e "R$ 76,80".
+    Cartão com celular e ampulheta: "Pix com 70% pagos" e "R$ 65,84". Texto pequeno abaixo: "Exemplo hipotético,
+    Pix com 5% de desconto".
