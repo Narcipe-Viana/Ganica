@@ -152,6 +152,8 @@ Para tirar o máximo de uma auditoria de UX, a loja precisa chegar com os própr
 
 O estudo sobre [investir em CRO](/investir-em-cro-ecommerce.html) mostra por que esse cuidado com a ordem muda o custo de cada pedido. E a [página de produto](/estrutura-pagina-de-produto-ecommerce.html), uma das áreas que a auditoria cobre, já foi tratada com dados da Baymard e do Brasil num estudo próprio.
 
+![Auditoria de UX no e-commerce: a auditoria aponta o que viola a boa prática e o funil da loja mostra quanto cada problema custa](/assets/img/estudos/auditoria-ux/auditoria-de-ux-e-commerce-funil.webp "As duas leituras que definem a ordem do trabalho. Imagem: Ganica.")
+
 ## O que ainda não sabemos
 
 Não sabemos quanto custa a auditoria, porque a Baymard não publica o preço, nem quanto ela melhora a conversão de uma loja brasileira. A página do serviço diz que clientes relataram ganho de até 5% na taxa de conversão depois de aplicar as sugestões, e que a Baymard não promete um ganho específico. É um relato de clientes, sem método publicado, e "até" descreve o melhor caso, não a média; a página também não diz se o ganho é relativo ou em pontos percentuais. Não encontramos estudo público com resultado medido de auditorias em lojas brasileiras.

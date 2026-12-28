@@ -83,6 +83,8 @@ Um exemplo hipotético deixa a conta clara. Imagine uma loja que oferece 10% de 
 
 *Exemplo hipotético, com percentuais redondos, elaborado pela Ganica para ilustrar a conta.*
 
+![Cupom de primeira compra perde o valor: com promoção geral de 15%, o cupom de 10% não dá motivo para o cliente se cadastrar](/assets/img/estudos/cupom-primeira-compra/cupom-de-primeira-compra-promocao-geral.webp "Exemplo hipotético da Ganica. Imagem: Ganica.")
+
 Nesse exemplo, o cadastro rende zero ao cliente, ou até piora a conta.
 
 ## Por que o benefício exclusivo para de funcionar?

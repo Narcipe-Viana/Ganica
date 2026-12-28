@@ -103,6 +103,8 @@ Para a loja, isso tem duas consequências. A primeira é uma hipótese da Ganica
 
 O guia do Google pede que a loja faça bem o que a busca comum já exige, com atenção especial aos dados de produto. O [guia oficial de otimização para recursos de IA generativa](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide), de maio de 2026, explica que o Modo IA e as Visões gerais buscam páginas no índice do Google e usam a ramificação de consultas: a pergunta é dividida em várias buscas menores, feitas ao mesmo tempo.
 
+![Como aparecer no Modo IA do Google: página indexada, dado de produto igual em todo lugar e conteúdo próprio que responde dúvidas](/assets/img/estudos/modo-ia-google/aparecer-no-modo-ia-do-google-ecommerce.webp "O que o guia do Google pede. Imagem: Ganica.")
+
 Na prática, o guia e a página [Recursos de IA e seu site](https://developers.google.com/search/docs/appearance/ai-features?hl=pt-BR) pedem quatro coisas:
 
 - **Página indexada e liberada para trecho.** Para servir de link nas respostas de IA, a página precisa estar no índice e poder aparecer na busca com um trecho de texto. Além disso, o site precisa estar incluído no controle de IA generativa do Search Console, que vem ligado por padrão.

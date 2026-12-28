@@ -1,0 +1,13 @@
+pasta: persona
+imagens:
+- arquivo: persona-e-commerce-tres-perguntas.webp
+  depois_de: '3. **Onde exatamente ela desiste**: em que etapa do funil, e'
+  alt: 'Persona de e-commerce para CRO responde três perguntas: quem é pelo comportamento, o que precisa
+    sentir e onde desiste da compra'
+  legenda: 'As três perguntas da persona comportamental. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical. Título grande no topo: "Persona é comportamento". Três cartões empilhados com
+    ilustração 3D à esquerda e, à direita, pergunta grande e texto menor: cursor com um celular, "Quem
+    é?" e "Canal, aparelho e se já comprou"; coração com escudo, "O que precisa sentir?" e "Confiança,
+    clareza, rapidez"; cartão âmbar com funil e bandeira, "Onde desiste?" e "A etapa, a tela, a decisão".
+    Sem rostos.

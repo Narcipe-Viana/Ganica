@@ -1,0 +1,14 @@
+pasta: ferramentas-analytics
+imagens:
+- arquivo: ferramentas-de-analytics-para-e-commerce.webp
+  depois_de: '*Tabela: leitura da Ganica, com base na documentação oficial'
+  alt: 'Ferramentas de analytics para e-commerce: GA4 mostra a origem, Clarity e Hotjar o clique, PostHog
+    o teste e LogRocket o erro técnico'
+  legenda: 'Escolha a ferramenta pela pergunta. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical. Título grande no topo: "A pergunta escolhe a ferramenta". Quatro cartões empilhados,
+    cada um com uma ilustração 3D genérica à esquerda, a pergunta em texto médio e a resposta em texto
+    grande: mapa com pino, "De onde veio a venda?" e "GA4"; cursor com mancha de calor, "Onde a pessoa
+    clica?" e "Clarity ou Hotjar"; duas telas em comparação, "Qual versão vende mais?" e "PostHog"; engrenagem
+    com alerta, "Foi um erro técnico?" e "LogRocket". O primeiro cartão é o âmbar. Nenhum logotipo de
+    empresa.

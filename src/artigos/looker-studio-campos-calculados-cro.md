@@ -113,6 +113,8 @@ Um exemplo de fórmula, com faixas que cada loja deve ajustar à própria opera�
 
 *Exemplo da Ganica; as faixas são uma escolha da loja, não um padrão do GA4.*
 
+![Campos calculados no Looker Studio: a função CASE agrupa as 24 horas do GA4 em madrugada, manhã, tarde e noite](/assets/img/estudos/looker-studio/campos-calculados-looker-studio-faixa-de-horario.webp "Quatro faixas no lugar de 24 linhas. Imagem: Ganica.")
+
 Segundo a [documentação da função CASE](https://docs.cloud.google.com/data-studio/case-searched), as condições são avaliadas em ordem e a primeira verdadeira vence, por isso a fórmula só precisa do limite de cima de cada faixa. A função [CAST](https://docs.cloud.google.com/data-studio/cast) converte texto em número. Antes de usar, confira no painel de campos o tipo da Hora na sua fonte de dados. Se for texto, use o CAST como na tabela; se for número, compare direto, sem o CAST. Se aparecer como tipo de data e hora, a documentação do CAST não prevê a conversão desse tipo para número: mude o tipo do campo para Texto ou Número no painel de campos, quando a fonte permitir, e teste a fórmula numa tabela com as 24 horas antes de usar.
 
 Se a Hora for numérica na sua fonte, há um atalho sem fórmula. Segundo a [documentação do agrupamento personalizado](https://docs.cloud.google.com/data-studio/create-a-custom-bin), o Looker Studio agrupa uma dimensão numérica em intervalos, com até 195 grupos por campo. Para faixas com nomes próprios, como "horário comercial", o CASE é mais claro.

@@ -1,0 +1,105 @@
+# Gera imagens dos estudos com o Nano Banana quando a fila (editorial/imagens/fila) muda.
+# MODO "revisao": abre um pull request e nada vai ao ar sem o merge.
+# MODO "automatico": grava na main e publica o site, sem aprovação. O script confere os textos
+# da imagem e o qa.py confere as páginas; se algo falhar, nada é gravado.
+name: Gerar imagens
+
+on:
+  push:
+    branches: [main]
+    paths: ["editorial/imagens/fila/*.yml"]
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Slug do estudo (nome do arquivo na fila, sem .yml)"
+        required: true
+      refazer:
+        description: "Gerar de novo as imagens que já existem"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write   # para chamar o "Publicar site" no modo automático
+
+env:
+  MODO: automatico
+
+concurrency:
+  group: imagens
+  cancel-in-progress: false
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: |
+          npm ci
+          pip install --quiet "google-genai>=3.12,<4" pyyaml pillow
+
+      # Se alguma imagem falhar, este passo fica vermelho, mas as que deram certo são gravadas
+      - name: Gerar e inserir
+        id: gerar
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SLUG: ${{ inputs.slug }}
+          REFAZER: ${{ inputs.refazer }}
+          ANTES: ${{ github.event.before }}
+        run: |
+          # Primeiro push de um ramo: não há commit anterior, compara com a main
+          git cat-file -e "$ANTES^{commit}" 2>/dev/null || ANTES=$(git merge-base origin/main HEAD)
+          if [ -n "$SLUG" ]; then
+            slugs=("$SLUG")
+          else
+            mapfile -t slugs < <(git diff --name-only --diff-filter=AM "$ANTES" "$GITHUB_SHA" -- 'editorial/imagens/fila/*.yml' | xargs -r -n1 basename -s .yml)
+          fi
+          [ ${#slugs[@]} -eq 0 ] && exit 0
+          extra=(); [ "$REFAZER" = "true" ] && extra=(--refazer)
+          python3 scripts/imagens.py "${extra[@]}" -- "${slugs[@]}"
+
+      - name: Conferir se o site gera sem erro
+        if: ${{ !cancelled() && steps.gerar.conclusion != 'skipped' }}
+        id: conferir
+        run: |
+          npx @11ty/eleventy --quiet
+          python3 scripts/qa.py --sem-navegador
+
+      - name: Gravar as imagens
+        if: ${{ !cancelled() && steps.conferir.conclusion == 'success' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add src/artigos src/assets/img/estudos
+          git diff --cached --quiet && { echo "Nada novo."; exit 0; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ "$GITHUB_REF_NAME" != "main" ] || [ "$MODO" = "automatico" ]; then
+            git commit -q -m "Imagens dos estudos (Nano Banana)"
+            for i in 1 2 3; do
+              git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && break
+              [ "$i" = 3 ] && exit 1
+              sleep 5
+            done
+            # Push feito com o github.token não dispara outros workflows: o "Publicar site" é chamado aqui
+            [ "$GITHUB_REF_NAME" != "main" ] || gh workflow run publicar.yml --ref main
+            exit 0
+          fi
+          ramo="imagens/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          git switch -c "$ramo"
+          git commit -q -m "Imagens dos estudos (Nano Banana)"
+          git push -q origin "$ramo"
+          gh pr create --base main --head "$ramo" \
+            --title "Imagens dos estudos para revisar" \
+            --body "Antes do merge, conferir letra por letra: acentos, números, rótulos e se a imagem combina com o texto."

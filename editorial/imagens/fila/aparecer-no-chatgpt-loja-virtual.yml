@@ -1,0 +1,13 @@
+pasta: chatgpt-loja
+imagens:
+- arquivo: aparecer-no-chatgpt-fatos-da-loja.webp
+  depois_de: 'A sua loja aparece no ChatGPT quando cumpre duas condições: '
+  alt: 'Para aparecer no ChatGPT, a loja deve ser a fonte dos próprios fatos: preço, frete, prazo, troca
+    e contato escritos na página'
+  legenda: 'Os fatos que a loja precisa ter por escrito. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical. Título grande no topo: "Seja a fonte dos seus fatos". No centro, uma loja 3D
+    elegante com toldo âmbar, de onde saem linhas luminosas para cinco pequenos cartões em volta, cada
+    um com um ícone 3D: etiqueta e "Preço"; caminhão e "Frete"; calendário e "Prazo"; caixa com seta de
+    retorno e "Troca"; telefone e "Contato". Embaixo, faixa âmbar com o texto "Iguais em todos os canais".
+    Nenhum logotipo de empresa.

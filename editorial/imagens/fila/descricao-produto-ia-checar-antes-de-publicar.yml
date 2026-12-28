@@ -1,0 +1,13 @@
+pasta: descricao-ia
+imagens:
+- arquivo: descricao-de-produto-com-ia-checagem.webp
+  depois_de: Um exemplo hipotético mostra a checagem funcionando. O cadas
+  alt: 'Descrição de produto com IA: conferir os números com o cadastro, barrar promessas sem prova e
+    ter uma pessoa que aprova'
+  legenda: 'A checagem antes de publicar. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical em fluxo. Título grande no topo: "Antes de publicar o texto da IA". No alto,
+    uma folha de texto 3D com brilho. Uma linha luminosa desce por três cartões que parecem portões de
+    conferência: régua e balança 3D e "Números iguais ao cadastro"; balão com sinal de atenção 3D e "Promessa
+    só com prova"; carimbo 3D e "Uma pessoa aprova". No fim, cartão âmbar com uma página de produto 3D
+    e o texto grande "Publicar".

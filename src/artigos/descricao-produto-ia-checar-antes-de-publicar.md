@@ -126,6 +126,8 @@ A checagem que a Ganica recomenda parte do cadastro, e não do texto. A ideia de
 
 Um exemplo hipotético mostra a checagem funcionando. O cadastro de uma mochila diz 20 litros e 45 cm de altura, e a IA escreve que ela leva notebook de até 17 polegadas. O cadastro não tem esse dado, então a descrição volta: ou alguém mede e inclui o campo, ou a frase sai.
 
+![Descrição de produto com IA: conferir os números com o cadastro, barrar promessas sem prova e ter uma pessoa que aprova](/assets/img/estudos/descricao-ia/descricao-de-produto-com-ia-checagem.webp "A checagem antes de publicar. Imagem: Ganica.")
+
 O último passo liga a checagem ao resultado. Uma descrição certa que não muda nada na conversão ainda é melhor que uma errada, mas o objetivo é a certa que vende. Para saber se a loja tem tráfego para testar versões de página, vale ler o estudo sobre [IA no CRO e testes A/B](/ia-cro-testes-ab-ecommerce.html).
 
 ## O que ainda não sabemos

@@ -1,0 +1,25 @@
+pasta: auditoria-ga4
+importante: true
+imagens:
+- arquivo: auditoria-ga4-tres-partes.webp
+  depois_de: Uma auditoria de rastreamento, ou auditoria do GA4 no e-comm
+  alt: 'Auditoria de GA4 no e-commerce em três partes: achar evento duplicado, cruzar compras com pedidos
+    pagos e separar o que é normal'
+  legenda: 'As três partes da auditoria. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical em três etapas ligadas por uma linha luminosa. Título grande no topo: "A auditoria
+    do GA4 em 3 partes". Cartão 1, com dois sinais de alerta 3D iguais, um sobre o outro: "Achar evento
+    duplicado". Cartão 2, com um recibo e um gráfico 3D unidos por um elo de corrente: "Cruzar compras
+    com pedidos pagos". Cartão 3, com uma balança 3D: "Separar erro de diferença normal". Embaixo, faixa
+    âmbar com o texto "Só depois o número serve para decidir".
+- arquivo: compra-duplicada-ga4-cruzar-pedidos.webp
+  depois_de: A conferência mais confiável das compras é cruzar o `transac
+  alt: Cruzar a compra do GA4 com o pedido pago pelo ID do pedido mostra venda que falta e compra duplicada
+  legenda: 'O ID do pedido liga o GA4 à loja. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical. Título grande no topo: "O ID do pedido mostra o erro". No centro, dois painéis
+    de vidro lado a lado, ligados por um elo de corrente 3D âmbar: o da esquerda com um gráfico 3D e o
+    rótulo "Compras no GA4"; o da direita com um recibo 3D e o rótulo "Pedidos pagos". Abaixo, dois cartões
+    empilhados. No primeiro, um espaço vazio tracejado 3D e o texto "Pedido sem compra: venda não medida".
+    No segundo, dois recibos 3D iguais e o texto "Compra sem pedido: contagem a mais". O elo é o destaque
+    âmbar.

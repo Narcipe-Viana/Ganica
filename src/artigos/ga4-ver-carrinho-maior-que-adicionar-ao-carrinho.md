@@ -72,6 +72,8 @@ autor_texto: "Sou consultor de CRO focado em e-commerce, com trabalho direto em 
 
 Quem monta o funil de compra (a sequência de passos até o pedido) no GA4 (Google Analytics 4, a ferramenta gratuita do Google que mede o que os visitantes fazem no site) espera que cada etapa seja menor que a anterior: menos gente adiciona ao carrinho do que vê o produto, menos gente vê o carrinho do que adiciona. Quando o funil do GA4 fica inconsistente e mostra mais "ver carrinho" (o evento `view_cart`) do que "adicionar ao carrinho" (`add_to_cart`), a primeira reação costuma ser chamar de bug e abrir um chamado para o time de tecnologia.
 
+![GA4 com view_cart maior que add_to_cart: evento repetido, funil aberto, adição antes do período ou cookie apagado pelo Safari](/assets/img/estudos/ver-carrinho/ga4-view-cart-maior-que-add-to-cart.webp "Quatro explicações antes de mexer no código. Imagem: Ganica.")
+
 Muitas vezes, porém, o GA4 está contando certo e o relatório está respondendo a outra pergunta. É um padrão que encontramos com frequência em diagnósticos: etapas posteriores maiores que as anteriores por causa de cookies e de funil aberto. Por isso a recomendação da Ganica é conferir o que o relatório conta antes de suspeitar da instalação.
 
 Há pelo menos quatro explicações legítimas, e elas não se excluem: a forma de contar eventos, o funil aberto, o período do relatório e o cookie que o navegador apagou. As próximas seções tratam de cada uma, e a última mostra a ordem para investigar.

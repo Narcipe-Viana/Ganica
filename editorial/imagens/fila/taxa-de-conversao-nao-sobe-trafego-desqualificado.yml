@@ -1,0 +1,13 @@
+pasta: trafego-desqualificado
+imagens:
+- arquivo: taxa-de-conversao-nao-sobe-trafego.webp
+  depois_de: '*Exemplo hipotético da Ganica, com números ilustrativos. Não'
+  alt: 'Taxa de conversão cai sem o site piorar: visitas dobram de 50 para 100 mil, pedidos vão de 1.000
+    a 1.050 e a taxa cai de 2% para 1%'
+  legenda: 'Exemplo hipotético da Ganica. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical comparativo. Título grande no topo: "O site não piorou, o tráfego mudou". Dois
+    cartões grandes empilhados com uma seta 3D entre eles. Cartão 1: rótulo "Antes", funil 3D com poucas
+    esferas, textos "50 mil visitas" e "1.000 pedidos" e número bem grande "2%". Cartão 2, âmbar: rótulo
+    "Depois", funil 3D transbordando de esferas cinza, textos "100 mil visitas" e "1.050 pedidos" e número
+    bem grande "1%". Texto pequeno abaixo: "Exemplo hipotético, taxa arredondada".

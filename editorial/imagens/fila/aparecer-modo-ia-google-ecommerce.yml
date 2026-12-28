@@ -1,0 +1,13 @@
+pasta: modo-ia-google
+imagens:
+- arquivo: aparecer-no-modo-ia-do-google-ecommerce.webp
+  depois_de: O guia do Google pede que a loja faça bem o que a busca comu
+  alt: 'Como aparecer no Modo IA do Google: página indexada, dado de produto igual em todo lugar e conteúdo
+    próprio que responde dúvidas'
+  legenda: 'O que o guia do Google pede. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical. Título grande no topo: "O que leva a loja ao Modo IA". Um balão de resposta
+    de IA 3D grande, com brilho, no alto. Abaixo, três cartões empilhados que sustentam o balão: lupa
+    3D sobre uma página e "Página indexada"; etiqueta de preço 3D com sinal de visto e "Dado de produto
+    correto"; balões de conversa 3D e "Resposta para dúvidas reais". Embaixo, faixa âmbar com o texto
+    "Sem marcação especial para IA". Nenhum logotipo de empresa.

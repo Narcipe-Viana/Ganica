@@ -105,6 +105,8 @@ O [Decreto 7.962/2013](https://www2.camara.leg.br/legin/fed/decret/2013/decreto-
 
 *Coluna da esquerda: Decreto 7.962/2013. Coluna da direita: leitura da Ganica, sem valor de orientação jurídica.*
 
+![Rodapé de e-commerce: razão social e CNPJ, endereço, atendimento, meios de pagamento e políticas de troca e privacidade](/assets/img/estudos/rodape/rodape-e-commerce-o-que-precisa-ter.webp "O que o rodapé precisa mostrar. Imagem: Ganica.")
+
 O atendimento tem prazo: o parágrafo único do artigo 4º manda responder às demandas em até cinco dias. Na leitura da Ganica, dado legal escondido em letra pequena ou em bloco recolhido no celular cumpre mal as duas funções, a de obrigação e a de confiança.
 
 ## Selo de segurança no rodapé aumenta a conversão?

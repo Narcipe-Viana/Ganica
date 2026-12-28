@@ -119,6 +119,8 @@ Para a maioria das lojas, o núcleo é a combinação de funis, gravações de s
 
 O PostHog ajuda quando a pergunta de negócio é clara e o caminho de análise sai do número e chega ao comportamento. Os cinco casos abaixo seguem a mesma lógica: a pergunta, os dados necessários, o caminho de investigação e a decisão que pode resultar. Os exemplos são ilustrativos e não descrevem uma loja real.
 
+![PostHog no e-commerce: o funil mostra onde a venda cai, a gravação ajuda a ver o porquê e o teste mede a correção](/assets/img/estudos/posthog/posthog-e-commerce-do-funil-a-gravacao.webp "Do número de conversão à sessão. Imagem: Ganica.")
+
 ### Em qual etapa do checkout os compradores desistem?
 
 O primeiro passo é montar o funil com as etapas da compra: visualização de produto, adição ao carrinho, início do checkout, dados de entrega, pagamento e compra. Depois, o mesmo funil é aberto por dispositivo, canal, navegador, categoria e tipo de cliente, procurando a etapa com a maior perda proporcional. Quando a perda aparece, por exemplo, entre a escolha do frete e o pagamento no celular, as gravações de quem abandonou ali mostram o que essas pessoas viram: um erro, um campo que não aceita o CEP, um valor de frete que surpreendeu.

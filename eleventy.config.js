@@ -190,12 +190,14 @@ export default function (eleventyConfig) {
       .replace(/<\/table>(?!\s*<\/div>)/g, "</table></div>")
       // Imagem do corpo em Markdown, ![alt](/assets/... "legenda"), vira figura com legenda,
       // dimensões reais (sem CLS) e carregamento preguiçoso.
-      .replace(/<p>\s*<img src="([^"]+)" alt="([^"]*)"(?: title="([^"]*)")?\s*\/?>\s*<\/p>/g, (m, src, alt, legenda) => {
+      .replace(/<p>\s*<img src="([^"]+)" alt="([^"]*)"(?: title="([^"]*)")?\s*\/?>\s*<\/p>/g, (m, src, alt, legenda, pos) => {
         const d = dimensoesImagem(src);
         const dim = d ? ` width="${d.w}" height="${d.h}"` : "";
         const cap = legenda ? `<figcaption>${legenda}</figcaption>` : "";
-        // A primeira imagem do artigo costuma aparecer logo na abertura: carrega com prioridade (LCP).
-        const carga = nFigura++ === 0 ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"';
+        // Só a imagem que vem antes do primeiro título do corpo carrega com prioridade (LCP);
+        // as demais ficam abaixo da primeira tela e não disputam a rede com o texto.
+        const naAbertura = !/<h2/.test(content.slice(Math.max(0, content.indexOf('class="prose')), pos));
+        const carga = nFigura++ === 0 && naAbertura ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"';
         return `<figure class="figura"><a href="${src}" class="figura-link" aria-label="Abrir imagem em tamanho real"><img src="${src}" alt="${alt}"${dim} ${carga} decoding="async"></a>${cap}</figure>`;
       })
       .replace(/<blockquote>\s*<p>([\s\S]*?)<\/p>\s*<\/blockquote>/g, '<p class="pull-quote">$1</p>');

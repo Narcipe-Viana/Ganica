@@ -112,6 +112,8 @@ Veja um exemplo hipotético, com números ilustrativos. Uma loja investe R$ 50 m
 
 *Exemplo hipotético da Ganica, com números ilustrativos: 50 mil sessões de mídia a R$ 1 por sessão. Não representa nenhuma loja real.*
 
+![Investir em CRO: com R$ 50 mil de mídia, subir a conversão de 0,75% para 0,90% baixa o custo por pedido de R$ 133 para R$ 111](/assets/img/estudos/investir-cro/investir-em-cro-custo-por-pedido.webp "50 mil sessões a R$ 1 cada. Exemplo hipotético. Imagem: Ganica.")
+
 Com a mesma verba, o custo de mídia de cada pedido cai cerca de 17% quando a conversão sobe de 0,75% para 0,90%. É isso que significa dizer que a conversão baixa encarece cada venda: o anúncio custa o mesmo, mas compra menos pedidos. E a melhora não fica só na mídia: ela vale também para as visitas que chegam por busca orgânica, influenciadores e marca, e para toda verba que a loja colocar depois.
 
 > Mídia, SEO, influenciador e marca trazem a visita. Quem transforma visita em receita é o site, e é ele que quase ninguém mede.

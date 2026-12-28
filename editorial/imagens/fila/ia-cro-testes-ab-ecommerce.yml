@@ -1,0 +1,12 @@
+pasta: ia-cro
+imagens:
+- arquivo: ia-no-cro-quanto-tempo-dura-teste-ab.webp
+  depois_de: '*Exemplo hipotético da Ganica. Fórmula padrão para duas prop'
+  alt: 'IA no CRO não encurta o teste A/B: com 50 mil visitantes por mês, enxergar melhora de 10% leva
+    14 semanas e de 20%, 4 semanas'
+  legenda: '50 mil visitantes por mês e conversão de 2%. Exemplo hipotético. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical. Título grande no topo: "A IA não encurta o teste". Três cartões empilhados com
+    ampulhetas 3D de tamanhos diferentes, da maior para a menor, e à direita rótulo e valor bem grande:
+    "Melhora de 10%" e "14 semanas"; "Melhora de 20%" e "4 semanas"; cartão âmbar "Melhora de 30%" e "2
+    semanas". Texto pequeno abaixo: "Exemplo hipotético: 50 mil visitantes por mês, conversão de 2%".

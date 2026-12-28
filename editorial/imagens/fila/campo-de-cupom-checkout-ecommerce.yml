@@ -1,0 +1,13 @@
+pasta: campo-de-cupom
+imagens:
+- arquivo: campo-de-cupom-no-checkout-desistencia.webp
+  depois_de: '*Fontes: Serasa (comunicado de agosto de 2026), Reclame AQUI'
+  alt: 'Campo de cupom no checkout: 73% dos consumidores já desistiram de uma compra por não encontrar
+    um cupom válido'
+  legenda: 'Dados: Opinion Box para a Serasa, maio de 2026. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical. Título grande no topo: "O cupom que tira o cliente da loja". No centro, um número
+    gigante em âmbar "73%" e, abaixo dele, o texto "já desistiram da compra por falta de cupom válido".
+    Ao lado do número, um cupom 3D picotado e um carrinho de compras 3D abandonado. Embaixo, dois cartões
+    lado a lado: elo de corrente 3D e "Esconda o campo num link"; varinha com brilho 3D e "Aplique o desconto
+    sozinho".

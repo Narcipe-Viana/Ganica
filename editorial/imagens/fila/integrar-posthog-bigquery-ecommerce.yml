@@ -1,0 +1,26 @@
+pasta: posthog-bigquery
+importante: true
+imagens:
+- arquivo: integrar-posthog-bigquery-ga4-caminhos.webp
+  depois_de: '| **5. IA conectada por MCP ao BigQuery e ao PostHog** | Faz'
+  alt: 'Como integrar PostHog, GA4 e BigQuery: os dados das ferramentas e os pedidos da loja vão para
+    o BigQuery e chegam aos painéis e à IA'
+  legenda: 'O caminho do dado entre as ferramentas. Imagem: Ganica.'
+  prompt: >-
+    Diagrama vertical de fluxo de dados. Título grande no topo: "O caminho do dado". Na linha de cima,
+    três cartões pequenos lado a lado, com ícones 3D genéricos: gráfico de comportamento e "PostHog";
+    gráfico de linhas e "GA4"; sacola de compras e "Pedidos da loja". Linhas luminosas com partículas
+    descem dos três para um grande cilindro 3D de banco de dados no centro, em âmbar, com o texto "BigQuery".
+    Dele saem duas linhas para dois cartões embaixo: um painel 3D com gráficos e "Painéis"; um balão de
+    conversa com brilho e "IA". Nenhum logotipo de empresa.
+- arquivo: posthog-bigquery-id-do-pedido-chave.webp
+  depois_de: 'A recomendação da Ganica é ligar comportamento e venda pelo '
+  alt: O ID do pedido é a chave que liga o comportamento no PostHog, a compra no GA4 e o pedido da loja
+    dentro do BigQuery
+  legenda: 'A chave comum entre as três fontes. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical. Título grande no topo: "Uma chave liga tudo". No centro, um cartão âmbar largo
+    com uma grande chave 3D azul-petróleo e o texto grande "ID do pedido". Desse cartão descem três linhas
+    luminosas iguais, simétricas, até três cartões do mesmo tamanho lado a lado: um cursor 3D e "Comportamento
+    no PostHog"; um gráfico 3D e "Compra no GA4"; um recibo 3D e "Pedido na loja". Nenhum logotipo de
+    empresa.

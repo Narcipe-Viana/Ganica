@@ -1,0 +1,13 @@
+pasta: auditoria-ux
+imagens:
+- arquivo: auditoria-de-ux-e-commerce-funil.webp
+  depois_de: O estudo sobre [investir em CRO](/investir-em-cro-ecommerce.
+  alt: 'Auditoria de UX no e-commerce: a auditoria aponta o que viola a boa prática e o funil da loja
+    mostra quanto cada problema custa'
+  legenda: 'As duas leituras que definem a ordem do trabalho. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical com uma soma. Título grande no topo: "Duas leituras, uma prioridade". Cartão
+    1, lupa 3D sobre uma tela de loja: rótulo "Auditoria de UX" e texto "O que está errado". Sinal de
+    mais em âmbar. Cartão 2, funil 3D com moedas: rótulo "Funil da loja" e texto "Quanto isso custa".
+    Sinal de igual em âmbar. Cartão 3, âmbar, bandeira 3D no alto de uma montanha: texto grande "O que
+    corrigir primeiro".

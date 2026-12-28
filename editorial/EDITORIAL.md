@@ -205,8 +205,23 @@ de `.qa/` do artigo em 390px antes de publicar: tabela legível, títulos sem qu
   `funil-de-conversao-por-etapa.webp`), salvo em `src/assets/img/estudos/<tema>/`;
 - inserida em Markdown com texto alternativo (alt) que descreve o que a imagem mostra, com a
   palavra-chave de forma natural, e legenda com o crédito (`"Imagem: Ganica."`);
-- o site cuida do resto: largura e altura reais, carregamento preguiçoso (a primeira imagem
-  carrega com prioridade), dados estruturados (ImageObject) e sitemap de imagens.
+- o site cuida do resto: largura e altura reais, carregamento preguiçoso (só a imagem
+  que vem antes do primeiro título carrega com prioridade), dados estruturados (ImageObject) e sitemap de imagens.
+
+**Imagens geradas (Nano Banana).** Quando um infográfico ajudar o leitor a entender uma conta, um
+processo ou uma comparação do estudo, criar `editorial/imagens/fila/<slug>.yml` no mesmo push do
+estudo, seguindo o modelo de `frete-gratis-valor-minimo-ecommerce.yml`. O workflow "Gerar imagens"
+cria a imagem, confere os textos, insere no estudo e publica. Sem ganho real para o leitor, não criar.
+- Uma imagem por estudo; as páginas mais importantes podem ter 2, com `importante: true` na fila. Estudos de
+  datas sazonais e de notícia (ex.: GTA 6) ficam sem imagem gerada (decisões do Narcipe, 28/12/2026). Todas seguem o mesmo padrão: fundo escuro com
+  a trama da marca, elementos 3D, um destaque em âmbar e a logo discreta embaixo. Isso vem de
+  `editorial/imagens/identidade.txt`; o prompt da fila descreve só o conteúdo.
+- O `alt` tem de 60 a 140 caracteres, descreve o que a imagem mostra e traz a palavra-chave do estudo;
+  o nome do arquivo também traz a palavra-chave. A legenda diz o que é a imagem e termina com "Imagem: Ganica."
+- No prompt, tudo que deve aparecer escrito na imagem vai entre aspas duplas, uma vez cada, e nada
+  mais vai entre aspas: a conferência recusa texto que falte, sobre ou esteja diferente.
+- Só usar números que já estão no estudo; exemplo hipotético leva esse aviso na imagem e na legenda.
+- Conferir a fila antes do push: `python3 scripts/imagens.py --conferir <slug>` (não tem custo).
 
 - Uma intenção de busca por estudo; a palavra-chave da pauta aparece no `seo_title`, na
   `description`, no primeiro parágrafo e em pelo menos um `##`.

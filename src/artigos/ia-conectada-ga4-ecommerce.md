@@ -151,6 +151,8 @@ A conexão segura começa com a auditoria do dado e termina com a conferência n
 
 O passo 2 tem peso jurídico. Segundo a [Lei Geral de Proteção de Dados](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/L13709.htm), dado anonimizado não é dado pessoal, salvo se a anonimização puder ser revertida com esforço razoável (artigo 12), e quem trata dados pessoais deve protegê-los contra acesso não autorizado (artigo 46). Na prática, se o GA4 não recebeu dado que identifica a pessoa diretamente (artigo 5º), como e-mail, CPF ou telefone, os relatórios que a IA consulta trazem números agregados; se recebeu e-mail nos endereços de página, esse e-mail pode aparecer numa consulta por página. Se há dado pessoal e o provedor da IA o processa fora do Brasil, vale ainda o artigo 33, que limita a transferência internacional aos casos que a lei lista. Este estudo não substitui a orientação de um advogado.
 
+![IA conectada ao GA4: conferir a compra com os pedidos pagos, dar acesso só de leitura e pedir a consulta junto com a resposta](/assets/img/estudos/ia-ga4/ia-conectada-ao-ga4-ordem-segura.webp "A ordem para conectar com segurança. Imagem: Ganica.")
+
 ## O que ainda não sabemos?
 
 Não encontramos dado público sobre quantas lojas brasileiras conectam assistentes de IA ao GA4. Os números da TIC Empresas medem o uso de IA em geral e só incluem empresas com 10 ou mais pessoas ocupadas, o que deixa de fora boa parte das lojas virtuais pequenas.

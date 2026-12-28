@@ -1,0 +1,13 @@
+pasta: prova-social
+imagens:
+- arquivo: prova-social-e-commerce-cinco-avaliacoes.webp
+  depois_de: '*Tabela: coluna da esquerda, Spiegel Research Center (2017);'
+  alt: 'Prova social no e-commerce: produto com 5 avaliações tem chance de compra 270% maior que produto
+    sem nenhuma avaliação'
+  legenda: 'Dados: Spiegel Research Center, 2017. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical. Título grande no topo: "As 5 primeiras avaliações pesam mais". Cartão de cima
+    com uma caixa de produto 3D e cinco estrelas 3D alinhadas acima dela, com o número gigante âmbar "+270%"
+    e o texto "de chance de compra com 5 avaliações". Abaixo, dois cartões lado a lado: estrela 3D e o
+    texto grande "4,0 a 4,7" com o rótulo "nota com mais compras"; selo 3D com sinal de visto e o texto
+    grande "+15%" com o rótulo "com comprador verificado".

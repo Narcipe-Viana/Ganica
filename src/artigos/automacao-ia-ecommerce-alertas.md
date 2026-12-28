@@ -120,6 +120,8 @@ Uma loja precisa de poucos alertas, ligados a perdas que custam dinheiro rápido
 
 *Fonte: recomendação da Ganica para lojas que estão começando a automatizar. A ordem e os limites de cada alerta dependem do volume de vendas da loja.*
 
+![Automação com IA no e-commerce: quatro alertas para vigiar vendas por hora, meio de pagamento, dispositivo e gasto em mídia](/assets/img/estudos/automacao-ia/automacao-com-ia-e-commerce-alertas.webp "Os primeiros alertas da loja. Imagem: Ganica.")
+
 O terceiro alerta é o que dá sentido aos outros. É um padrão que encontramos com frequência em diagnósticos: o GA4 conta eventos em dobro por tags (os códigos de medição do site) sobrepostas, ou mostra etapas posteriores do funil maiores que as anteriores. Um alerta montado sobre essa medição avisa de quedas que não aconteceram e cala diante das que aconteceram. Comparar duas fontes, como a CXL sugere para mídia paga, separa queda de venda de falha de medição. O estudo de [auditoria de rastreamento no GA4](/auditoria-rastreamento-ga4-gtm-ecommerce.html) traz o checklist para conferir a medição antes de confiar nela.
 
 O quarto alerta conversa com outro padrão que costumamos ver: a perda no celular concentrada numa etapa só, como mostra o estudo sobre [conversão no checkout mobile](/conversao-checkout-mobile-funil-por-dispositivo.html).

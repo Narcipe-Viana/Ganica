@@ -95,6 +95,8 @@ O mesmo estudo traz três achados que mudam decisões de página. O primeiro é 
 
 *Tabela: coluna da esquerda, Spiegel Research Center (2017); coluna da direita, recomendações que o próprio Spiegel tira dos dados, com a leitura da Ganica.*
 
+![Prova social no e-commerce: produto com 5 avaliações tem chance de compra 270% maior que produto sem nenhuma avaliação](/assets/img/estudos/prova-social/prova-social-e-commerce-cinco-avaliacoes.webp "Dados: Spiegel Research Center, 2017. Imagem: Ganica.")
+
 São dados de um centro de pesquisa americano, sem país informado, e de quase uma década atrás. Por isso, o tamanho do efeito numa loja brasileira hoje pode ser outro. A direção, porém, combina com um motivo bem brasileiro para o comprador conferir a loja antes de pagar.
 
 ## Por que a marca nova sofre mais sem prova social?

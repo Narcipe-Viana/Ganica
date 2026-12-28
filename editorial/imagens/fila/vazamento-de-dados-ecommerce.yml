@@ -1,0 +1,13 @@
+pasta: vazamento-dados
+imagens:
+- arquivo: vazamento-de-dados-no-e-commerce-preparo.webp
+  depois_de: A loja se prepara escrevendo antes, com calma, o que não esc
+  alt: 'Vazamento de dados no e-commerce: ter prontos os fatos que a loja prova, o aviso em até 3 dias
+    úteis e o atendimento treinado'
+  legenda: 'O que deixar pronto. Não é orientação jurídica. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical. Título grande no topo: "Pronto antes do boato". No alto, um escudo 3D grande
+    com um cadeado. Três cartões empilhados com ilustração 3D à esquerda e texto à direita: documento
+    com selo e "Fatos que a loja pode provar"; cartão âmbar com calendário, número bem grande "3 dias
+    úteis" e texto menor "para avisar a ANPD e os clientes de incidente relevante"; fone de atendimento
+    com balão e "Atendimento com a resposta pronta".

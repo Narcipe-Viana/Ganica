@@ -1,0 +1,13 @@
+pasta: busca-interna
+imagens:
+- arquivo: busca-interna-ecommerce-indice-busca-compra.webp
+  depois_de: '*Tabela: exemplo hipotético da Ganica, números ilustrativos;'
+  alt: 'Busca interna no e-commerce: furadeiras com 40% das buscas e só 12% das compras têm índice 30,
+    sinal de categoria a investigar'
+  legenda: 'A conta do índice de busca. Exemplo hipotético. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical com uma conta. Título grande no topo: "Muito buscado, pouco vendido". Cartão
+    1, lupa 3D sobre uma furadeira 3D: rótulo "Fatia das buscas" e valor bem grande "40%". Cartão 2, sacola
+    de compras 3D quase vazia: rótulo "Fatia das compras" e valor bem grande "12%". Cartão 3, âmbar e
+    maior, medidor 3D com ponteiro baixo: rótulo "Índice: 12 ÷ 40 × 100" e valor bem grande "30". Texto
+    pequeno abaixo: "Exemplo hipotético. Abaixo de 100, investigue".

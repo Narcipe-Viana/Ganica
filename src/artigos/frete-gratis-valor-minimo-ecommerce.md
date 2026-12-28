@@ -111,6 +111,8 @@ Um exemplo hipotético, com números inventados só para mostrar a conta: uma lo
 
 *Tabela: exemplo hipotético da Ganica, com números inventados para ilustrar a conta.*
 
+![Como calcular o valor mínimo para frete grátis: ticket médio de R$ 200 mais R$ 62,50 (frete ÷ margem) dá uma régua de R$ 262,50](/assets/img/estudos/frete-gratis/como-calcular-valor-minimo-frete-gratis.webp "A conta da régua de frete grátis. Exemplo hipotético. Imagem: Ganica.")
+
 A conta é um piso, e não a resposta final, porque olha só para o cliente que sobe até a régua. Ela deixa de fora o custo dos pedidos que já passam do valor hoje e vão ganhar o frete grátis sem mudar nada. No mesmo exemplo hipotético, se 3 em cada 10 pedidos já ficam acima de R$ 262,50, a loja passa a pagar, em média, R$ 7,50 a mais por pedido (0,3 × R$ 25) sem vender nada a mais. Esse custo só se paga se a régua trouxer mais pedidos ou pedidos maiores. A conta também supõe que hoje o cliente paga o frete inteiro e não considera o frete diferente por região e por peso. Por isso o passo seguinte é testar a régua e medir o efeito, em vez de escolher o valor redondo que o concorrente usa.
 
 ## Onde mostrar a régua de frete grátis para o cliente?

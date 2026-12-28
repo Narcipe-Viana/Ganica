@@ -1,0 +1,26 @@
+pasta: auditoria-gtm
+importante: true
+imagens:
+- arquivo: auditoria-gtm-o-que-verifica.webp
+  depois_de: '*Tabela: roteiro da Ganica.*'
+  alt: 'Auditoria de GTM em cinco frentes: tags, scripts de terceiros, consentimento, acessos e versões
+    do contêiner'
+  legenda: 'O que uma auditoria de GTM verifica. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical em lista de cinco cartões largos e baixos, empilhados e terminando bem antes
+    da faixa inferior. Título grande no topo: "O que a auditoria de GTM verifica". Cada cartão tem uma
+    ilustração 3D à esquerda e um rótulo grande à direita: etiquetas penduradas e "Tags e acionadores";
+    um peso de balança e "Scripts de terceiros"; um escudo com sinal de visto e "Consentimento"; uma chave
+    e "Acessos"; uma pilha de camadas com relógio e "Versões". O segundo cartão é o âmbar.
+- arquivo: auditoria-gtm-manter-adiar-remover-tag.webp
+  depois_de: '*Tabela: leitura da Ganica, com base na documentação do Goog'
+  alt: 'Como decidir o destino de cada tag na auditoria de GTM: pausar a que não tem dono, adiar a que
+    dispara cedo, trocar ou manter'
+  legenda: 'Decisão por tag, na leitura da Ganica. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical de decisão. Título grande no topo: "Para onde vai cada tag?". No alto, uma etiqueta
+    3D âmbar grande, de onde saem três linhas luminosas para três cartões empilhados. Cartão 1, com um
+    botão de pausa 3D: rótulo pequeno "Sem dono ou sem uso" e decisão grande "Pausar e remover". Cartão
+    2, com uma ampulheta 3D: rótulo pequeno "Útil, mas dispara cedo" e decisão grande "Adiar". Cartão
+    3, com um bloco de encaixe 3D: rótulo pequeno "HTML personalizada com modelo pronto" e decisão grande
+    "Trocar pelo modelo". Neste infográfico, o cartão 1 é o âmbar.

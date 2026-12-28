@@ -1,0 +1,25 @@
+pasta: consultoria
+importante: true
+imagens:
+- arquivo: consultoria-de-ecommerce-cinco-etapas.webp
+  alt: 'As cinco etapas que uma consultoria de e-commerce analisa: medição, visitas, páginas, checkout
+    e recompra'
+  legenda: 'O caminho que a consultoria percorre na loja. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical com um caminho luminoso que desce em curva suave por cinco estações, de cima
+    para baixo. Título grande no topo: "Onde a sua loja perde a venda?". Cada estação é um cartão com
+    uma ilustração 3D à esquerda e um rótulo grande à direita: um medidor com ponteiro e "Medição"; um
+    cursor sobre uma janela de navegador e "Visitas"; uma página de produto com uma sacola e "Páginas";
+    um celular com cartão de pagamento e "Checkout"; uma caixa com uma seta circular e "Recompra". O cartão
+    de destaque âmbar é o do checkout. Cada rótulo aparece uma única vez.
+- arquivo: consultoria-cro-converter-mais-ou-comprar-visitas.webp
+  alt: 'Duas formas de ganhar 100 pedidos por mês: 10.000 visitas a mais ou 0,2 ponto a mais de conversão,
+    foco da consultoria de CRO'
+  legenda: 'Simulação com 50.000 visitas e 500 pedidos por mês. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical que compara dois caminhos para o mesmo resultado. Título grande no topo: "Dois
+    caminhos, o mesmo resultado". Dois cartões lado a lado: no da esquerda, um megafone 3D, o rótulo "Mais
+    tráfego" e o texto "10.000 visitas a mais"; no da direita, um funil 3D com um brilho âmbar, o rótulo
+    "Mais conversão" e o texto "de 1,0% para 1,2%". Linhas luminosas saem dos dois cartões e se encontram
+    embaixo, num cartão âmbar largo com sacolas de compras 3D e o texto bem grande "100 pedidos a mais".
+    Texto pequeno abaixo: "Simulação para 50.000 visitas por mês".

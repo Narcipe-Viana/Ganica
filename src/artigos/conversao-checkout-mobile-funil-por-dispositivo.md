@@ -90,6 +90,8 @@ Em análise da Ganica de um e-commerce brasileiro, ao longo de alguns meses, o c
 
 *Análise da Ganica de um e-commerce brasileiro. Dados anonimizados e arredondados.*
 
+![Funil de conversão por dispositivo: o celular empata até iniciar o checkout e conclui 1 em 5 pedidos, contra 3 em 5 no computador](/assets/img/estudos/checkout-mobile-funil/conversao-checkout-mobile-funil-por-etapa.webp "Análise da Ganica de um e-commerce brasileiro, com dados arredondados. Imagem: Ganica.")
+
 Na Ganica, quando analisamos funis segmentados por dispositivo, esse é um padrão que encontramos com frequência: o celular acompanha o computador na descoberta e no carrinho e perde na reta final da compra. Não é uma lei. É o motivo pelo qual a etapa precisa ser medida antes de qualquer projeto.
 
 > O celular não perde sempre no site inteiro. Muitas vezes, ele perde em uma etapa, e a média espalha essa perda por todas as outras.
@@ -107,6 +109,8 @@ Na leitura da Ganica, uma quebra em uma etapa só enfraquece tráfego ruim e sit
 | Falha de medição da compra | Perda concentrada na última etapa |
 
 *Leitura da Ganica. São tendências, não regras: a tabela orienta a investigação e não prova causa.*
+
+![Por que o celular converte menos: onde a perda aparece no funil indica tráfego, site lento, pagamento ou falha de medição](/assets/img/estudos/checkout-mobile-funil/por-que-o-celular-converte-menos-causas.webp "Leitura da Ganica: orienta a investigação, não prova a causa. Imagem: Ganica.")
 
 A mecânica de pagamento e a falha de medição têm quase a mesma assinatura no funil, e aqui mora o erro mais caro. Muitos meios de pagamento no celular levam o cliente para o aplicativo do banco. Se o evento de compra depende do carregamento da página de confirmação, e o cliente não volta à loja, a venda acontece e o GA4 pode não registrar. A quebra pode estar no relatório, e não no checkout.
 

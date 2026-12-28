@@ -1,0 +1,13 @@
+pasta: posthog
+imagens:
+- arquivo: posthog-e-commerce-do-funil-a-gravacao.webp
+  depois_de: O PostHog ajuda quando a pergunta de negócio é clara e o cam
+  alt: 'PostHog no e-commerce: o funil mostra onde a venda cai, a gravação ajuda a ver o porquê e o teste
+    mede a correção'
+  legenda: 'Do número de conversão à sessão. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical em três passos ligados por uma linha luminosa. Título grande no topo: "Do número
+    à explicação". Cartão 1, funil 3D com uma etapa em destaque: rótulo grande "Funil" e texto menor "Onde
+    a venda cai". Cartão 2, âmbar, tela 3D com botão de reprodução e um cursor: rótulo grande "Gravação"
+    e texto menor "O que a pessoa fez". Cartão 3, duas telas 3D em comparação: rótulo grande "Teste A/B"
+    e texto menor "Se a correção funcionou". Nenhum logotipo de empresa.

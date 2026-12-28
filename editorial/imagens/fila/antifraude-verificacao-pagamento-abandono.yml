@@ -1,0 +1,13 @@
+pasta: antifraude
+imagens:
+- arquivo: antifraude-conversao-checkout-verificacao.webp
+  depois_de: Um exemplo hipotético ajuda a ler o passo 6. Se uma loja rec
+  alt: 'Antifraude e conversão: verificar antes do pagamento, autenticar só a compra de risco e confirmar
+    o pedido na hora'
+  legenda: 'Onde colocar cada verificação. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical em três passos ligados por uma linha luminosa. Título grande no topo: "Segurança
+    sem travar a compra". Cartão 1, escudo 3D diante de uma porta: rótulo pequeno "Antes do pagamento"
+    e texto grande "Verificar em segundo plano". Cartão 2, cartão de pagamento 3D com cadeado: rótulo
+    pequeno "No pagamento" e texto grande "Autenticar só o risco". Cartão 3, âmbar, recibo 3D com sinal
+    de visto: rótulo pequeno "Depois do clique" e texto grande "Confirmar na hora".

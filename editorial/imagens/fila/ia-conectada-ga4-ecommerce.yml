@@ -1,0 +1,12 @@
+pasta: ia-ga4
+imagens:
+- arquivo: ia-conectada-ao-ga4-ordem-segura.webp
+  depois_de: O passo 2 tem peso jurídico. Segundo a [Lei Geral de Proteçã
+  alt: 'IA conectada ao GA4: conferir a compra com os pedidos pagos, dar acesso só de leitura e pedir
+    a consulta junto com a resposta'
+  legenda: 'A ordem para conectar com segurança. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical com três cartões sem numeração, ligados por uma linha luminosa. Título grande
+    no topo: "Antes de perguntar à IA". Cartão 1, âmbar, recibo 3D com sinal de visto: "Confira a compra
+    com o pedido pago". Cartão 2, chave 3D com um olho: "Dê acesso só de leitura". Cartão 3, balão de
+    conversa 3D com uma lupa: "Peça a consulta junto com a resposta".

@@ -74,6 +74,8 @@ autor_texto: "Sou consultor de CRO focado em e-commerce, com trabalho direto em 
 
 O GTM server-side, ou rastreamento server-side, é uma forma de usar o Google Tag Manager em que as tags (os trechos de código que enviam dados a cada ferramenta) deixam de rodar só no navegador do visitante e passam a rodar num servidor controlado pela loja. Na instalação comum, cada ferramenta de marketing (GA4, o Google Analytics 4; pixel de anúncio; ferramenta de comportamento) carrega o próprio código no navegador e envia os dados direto para a empresa dona da ferramenta. No server-side, o navegador manda os dados para o servidor da loja, e é esse servidor que decide o que repassa e para quem.
 
+![GTM server-side: o navegador envia os dados ao servidor da loja, que decide o que repassar ao GA4, à mídia e a outras ferramentas](/assets/img/estudos/gtm-server-side/gtm-server-side-caminho-do-dado.webp "O caminho do dado no GTM server-side. Imagem: Ganica.")
+
 O Tag Manager instalado nesse servidor se chama contêiner de servidor. Segundo a [introdução oficial do Google ao server-side tagging](https://developers.google.com/tag-platform/tag-manager/server-side/intro), ele usa o mesmo modelo de tags, acionadores e variáveis do Tag Manager comum, só que não roda no navegador nem no celular da pessoa: roda num servidor que a empresa controla, no Google Cloud ou em outro ambiente escolhido por ela.
 
 Na prática, o contêiner do site continua coletando os eventos (ver produto, adicionar ao carrinho, comprar); só o destino muda.
@@ -143,6 +145,8 @@ O valor investido em mídia, sozinho, não decide. Pela leitura da Ganica, o cus
 | Há alguém responsável por acompanhar o servidor e a conta de nuvem? | O risco é parar de medir sem ninguém perceber |
 
 *Tabela: roteiro de decisão da Ganica.*
+
+![Quando o GTM server-side vale a pena: medição que bate com os pedidos, mídia que aceita servidor, domínio próprio e um responsável](/assets/img/estudos/gtm-server-side/gtm-server-side-vale-a-pena-checklist.webp "Quatro respostas antes de contratar. Imagem: Ganica.")
 
 Com as quatro respostas positivas, o server-side é um bom candidato. Trate o resultado como algo a medir: compare o que cada plataforma passa a registrar com os pedidos pagos, antes e depois, e não conte com um ganho que a documentação não informa.
 

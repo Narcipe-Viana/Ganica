@@ -72,6 +72,8 @@ autor_texto: "Sou consultor de CRO focado em e-commerce, com trabalho direto em 
 
 Uma auditoria de rastreamento, ou auditoria do GA4 no e-commerce, é a conferência de que cada evento importante da loja (ver produto, adicionar ao carrinho, iniciar o checkout, comprar) é registrado uma vez, com os dados certos, no momento certo. Ela vem antes de qualquer análise de conversão porque um relatório errado não avisa que está errado: ele só mostra um número, e a equipe decide em cima dele.
 
+![Auditoria de GA4 no e-commerce em três partes: achar evento duplicado, cruzar compras com pedidos pagos e separar o que é normal](/assets/img/estudos/auditoria-ga4/auditoria-ga4-tres-partes.webp "As três partes da auditoria. Imagem: Ganica.")
+
 No GA4, o Google Analytics 4, tudo é evento. O Google Tag Manager (GTM) é a ferramenta que decide quando cada evento é enviado, por meio de tags (o código que manda o dado) e acionadores (a regra que diz quando a tag dispara). Uma auditoria GA4 de e-commerce olha os dois lados: o que o GTM dispara e o que o GA4 recebe.
 
 A recomendação da Ganica é abrir qualquer diagnóstico com uma pergunta simples: o número de compras que o GA4 mostra conversa com o número de pedidos pagos da loja? Se a resposta for "não sei", a auditoria vem primeiro, e o teste A/B, o redesenho e a troca de verba esperam.
@@ -103,6 +105,8 @@ A ordem que a Ganica recomenda para essa conferência é esta:
 ## Como conferir as compras do GA4 contra os pedidos da loja?
 
 A conferência mais confiável das compras é cruzar o `transaction_id`, o identificador do pedido que vai junto do evento `purchase`, com a lista de pedidos pagos da loja. Assim a pergunta deixa de ser "o total bate?" e passa a ser "quais pedidos o GA4 viu, quais ele perdeu e quais ele contou a mais?".
+
+![Cruzar a compra do GA4 com o pedido pago pelo ID do pedido mostra venda que falta e compra duplicada](/assets/img/estudos/auditoria-ga4/compra-duplicada-ga4-cruzar-pedidos.webp "O ID do pedido liga o GA4 à loja. Imagem: Ganica.")
 
 Não é preciso BigQuery para começar. Segundo a [Central de Ajuda do Google Analytics](https://support.google.com/analytics/answer/15227167), o relatório Transações, no tópico Monetização, mostra cada transação com a dimensão ID da transação e a receita de compra. Exporte essa lista e compare com os pedidos pagos do mesmo período.
 

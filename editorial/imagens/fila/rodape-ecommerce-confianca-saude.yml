@@ -1,0 +1,13 @@
+pasta: rodape
+imagens:
+- arquivo: rodape-e-commerce-o-que-precisa-ter.webp
+  depois_de: '*Coluna da esquerda: Decreto 7.962/2013. Coluna da direita: '
+  alt: 'Rodapé de e-commerce: razão social e CNPJ, endereço, atendimento, meios de pagamento e políticas
+    de troca e privacidade'
+  legenda: 'O que o rodapé precisa mostrar. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical. Título grande no topo: "O que o rodapé precisa mostrar". Cinco cartões largos
+    empilhados, como blocos que formam a base de uma loja 3D pequena no alto. Cada cartão tem ícone 3D
+    à esquerda e texto grande à direita: documento e "Razão social e CNPJ"; pino de mapa e "Endereço";
+    fone de atendimento e "Canal de atendimento"; cartão de pagamento e "Meios de pagamento"; caixa com
+    seta de retorno e "Troca e privacidade". O primeiro cartão é o âmbar.

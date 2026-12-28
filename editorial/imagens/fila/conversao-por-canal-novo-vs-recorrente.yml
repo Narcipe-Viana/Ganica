@@ -1,0 +1,13 @@
+pasta: conversao-canal
+imagens:
+- arquivo: taxa-de-conversao-por-canal-novos-e-recorrentes.webp
+  depois_de: A taxa de conversão por canal engana porque cada canal entre
+  alt: 'Taxa de conversão por canal: a média mistura visitante novo e recorrente, e por isso novo se compara
+    com novo no GA4'
+  legenda: 'Compare públicos iguais. Imagem: Ganica.'
+  prompt: >-
+    Infográfico vertical. Título grande no topo: "A média mistura dois públicos". No alto, um cartão com
+    um medidor 3D e o rótulo "Conversão do canal". Dele saem duas linhas luminosas para dois cartões lado
+    a lado: à esquerda, uma porta aberta 3D e o rótulo grande "Novos", com o texto menor "precisam de
+    prova"; à direita, uma sacola com coração 3D e o rótulo grande "Recorrentes", com o texto menor "precisam
+    de rapidez". Embaixo, faixa âmbar com o texto "Compare novo com novo".
