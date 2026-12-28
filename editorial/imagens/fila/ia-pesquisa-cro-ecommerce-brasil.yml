@@ -6,8 +6,10 @@ imagens:
     e definir a prioridade'
   legenda: 'A divisão do trabalho na pesquisa. Imagem: Ganica.'
   prompt: >-
-    Infográfico vertical com duas metades. Título grande no topo: "Quem faz o quê na pesquisa". Cartão
-    grande de cima, com um chip 3D luminoso organizando balões de conversa: rótulo grande "A IA organiza"
-    e, abaixo, dois textos menores "Agrupar dúvidas e avaliações" e "Rascunhar hipóteses". Cartão grande
-    de baixo, âmbar, com uma bússola 3D: rótulo grande "Pessoas decidem" e, abaixo, dois textos menores
-    "Confirmar no comportamento" e "Definir a prioridade".
+    Infográfico vertical com dois cartões grandes de mesma altura, que ocupam todo o espaço entre o título
+    e a faixa inferior; em cada um, ilustração à esquerda e textos alinhados à esquerda no lado direito,
+    sem marcadores. Título grande no topo: "Quem faz o quê na pesquisa". Cartão grande de cima, com um
+    chip 3D luminoso organizando balões de conversa: rótulo grande "A IA organiza" e, abaixo, dois textos
+    menores "Agrupar dúvidas e avaliações" e "Rascunhar hipóteses". Cartão grande de baixo, âmbar, com
+    uma bússola 3D: rótulo grande "Pessoas decidem" e, abaixo, dois textos menores "Confirmar no comportamento"
+    e "Definir a prioridade".

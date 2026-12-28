@@ -139,6 +139,12 @@ def aplicar_logo(img):
     area = img.crop((x - folga, y - folga, x + logo.width + folga, y + logo.height + folga)).convert("L")
     if area.getextrema()[1] > 150:   # algo claro (texto, cartão) invadiu a faixa reservada
         return False
+    # A borda de um cartão que entra na faixa aparece como um salto de brilho ao lado da logo
+    for x0, x1 in ((round(img.width * 0.2), x - folga), (x + logo.width + folga, round(img.width * 0.8))):
+        lado = img.crop((x0, y - folga, x1, y + logo.height + folga)).convert("L")
+        linhas = list(lado.resize((1, lado.height), Image.BOX).getdata())
+        if max(abs(b - a) for a, b in zip(linhas, linhas[3:])) > 25:
+            return False
     img.paste(logo, (x, y), logo)
     return True
 

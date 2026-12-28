@@ -19,7 +19,8 @@ imagens:
     dentro do BigQuery
   legenda: 'A chave comum entre as três fontes. Imagem: Ganica.'
   prompt: >-
-    Infográfico vertical. Título grande no topo: "Uma chave liga tudo". No centro, uma grande chave 3D
-    âmbar com o texto abaixo dela "ID do pedido". Em volta, três cartões ligados à chave por linhas luminosas:
-    um cursor 3D e "Comportamento no PostHog"; um gráfico 3D e "Compra no GA4"; um recibo 3D e "Pedido
-    na loja". Nenhum logotipo de empresa.
+    Infográfico vertical. Título grande no topo: "Uma chave liga tudo". No centro, um cartão âmbar largo
+    com uma grande chave 3D azul-petróleo e o texto grande "ID do pedido". Desse cartão descem três linhas
+    luminosas iguais, simétricas, até três cartões do mesmo tamanho lado a lado: um cursor 3D e "Comportamento
+    no PostHog"; um gráfico 3D e "Compra no GA4"; um recibo 3D e "Pedido na loja". Nenhum logotipo de
+    empresa.

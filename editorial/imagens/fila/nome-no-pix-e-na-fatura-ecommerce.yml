@@ -6,8 +6,8 @@ imagens:
     com a loja e, na dúvida, não pague'
   legenda: 'O que conferir antes de pagar. Imagem: Ganica.'
   prompt: >-
-    Infográfico vertical em quatro passos. Título grande no topo: "Outro nome no Pix? Confira antes".
-    Quatro cartões empilhados e numerados por posição, com ilustração 3D à esquerda e texto grande à direita:
+    Infográfico vertical com quatro cartões. Título grande no topo: "Outro nome no Pix? Confira antes".
+    Os cartões ficam empilhados, sem numeração, com ilustração 3D à esquerda e texto grande à direita:
     loja com código QR abstrato e "Veja onde a cobrança foi gerada"; celular com lupa e "Leia o nome e
     o CNPJ no banco"; dois documentos lado a lado e "Compare com os dados da loja"; cartão âmbar com mão
     em sinal de pare e "Na dúvida, não pague". Nenhum logotipo de empresa.

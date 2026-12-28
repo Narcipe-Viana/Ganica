@@ -6,7 +6,8 @@ imagens:
     ou cookie apagado pelo Safari'
   legenda: 'Quatro explicações antes de mexer no código. Imagem: Ganica.'
   prompt: >-
-    Infográfico vertical. Título grande no topo: "Nem sempre é bug". No alto, um carrinho de compras 3D
-    âmbar com um olho estilizado ao lado. Abaixo, grade de quatro cartões, dois por linha, com ilustração
-    3D em cima e rótulo grande embaixo: dois cliques sobrepostos e "Evento repetido"; funil com abertura
-    lateral e "Funil aberto"; calendário e "Adição antes do período"; biscoito partido e "Cookie apagado".
+    Infográfico vertical. Título grande no topo: "Nem sempre é bug". Abaixo do título, com um espaço livre
+    entre os dois, um carrinho de compras 3D âmbar com uma lupa. Depois, grade de quatro cartões, dois
+    por linha, com ilustração 3D em cima e rótulo grande embaixo: dois cliques sobrepostos e "Evento repetido";
+    funil com abertura lateral e "Funil aberto"; calendário e "Adição antes do período"; biscoito partido
+    e "Cookie apagado".

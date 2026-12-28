@@ -6,8 +6,8 @@ imagens:
     dispositivo e gasto em mídia'
   legenda: 'Os primeiros alertas da loja. Imagem: Ganica.'
   prompt: >-
-    Infográfico vertical. Título grande no topo: "O alerta vem antes do agente". No alto, um sino 3D âmbar
-    grande com ondas de luz. Abaixo, grade de quatro cartões, dois por linha, cada um com uma ilustração
-    3D em cima e um rótulo grande embaixo: relógio com moedas e "Vendas por hora"; carteira com cartão
-    e "Meio de pagamento"; celular ao lado de computador e "Celular e computador"; megafone com moedas
-    e "Mídia sem compras".
+    Infográfico vertical. Título grande no topo: "O alerta vem antes do agente". Abaixo do título, com
+    um espaço livre entre os dois, um sino 3D âmbar com ondas de luz. Depois, grade de quatro cartões,
+    dois por linha, cada um com uma ilustração 3D em cima e um rótulo grande embaixo: relógio com moedas
+    e "Vendas por hora"; carteira com cartão e "Meio de pagamento"; celular ao lado de computador e "Celular
+    e computador"; megafone com moedas e "Mídia sem compras".

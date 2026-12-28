@@ -7,11 +7,11 @@ imagens:
     do contêiner'
   legenda: 'O que uma auditoria de GTM verifica. Imagem: Ganica.'
   prompt: >-
-    Infográfico vertical em lista de cinco cartões largos empilhados. Título grande no topo: "O que a
-    auditoria de GTM verifica". Cada cartão tem uma ilustração 3D à esquerda e um rótulo grande à direita:
-    etiquetas penduradas e "Tags e acionadores"; um peso de balança e "Scripts de terceiros"; um escudo
-    com sinal de visto e "Consentimento"; uma chave e "Acessos"; uma pilha de camadas com relógio e "Versões".
-    O segundo cartão é o âmbar.
+    Infográfico vertical em lista de cinco cartões largos e baixos, empilhados e terminando bem antes
+    da faixa inferior. Título grande no topo: "O que a auditoria de GTM verifica". Cada cartão tem uma
+    ilustração 3D à esquerda e um rótulo grande à direita: etiquetas penduradas e "Tags e acionadores";
+    um peso de balança e "Scripts de terceiros"; um escudo com sinal de visto e "Consentimento"; uma chave
+    e "Acessos"; uma pilha de camadas com relógio e "Versões". O segundo cartão é o âmbar.
 - arquivo: auditoria-gtm-manter-adiar-remover-tag.webp
   depois_de: '*Tabela: leitura da Ganica, com base na documentação do Goog'
   alt: 'Como decidir o destino de cada tag na auditoria de GTM: pausar a que não tem dono, adiar a que
