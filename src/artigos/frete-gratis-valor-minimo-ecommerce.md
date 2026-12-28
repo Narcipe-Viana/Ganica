@@ -136,7 +136,7 @@ A régua está funcionando quando os pedidos se acumulam logo acima dela e a mar
 
 Três sinais respondem à pergunta. O primeiro é o acúmulo: se a régua mexe no comportamento, aparece um degrau de pedidos logo acima do valor mínimo. O segundo é a margem: some a margem bruta de todos os pedidos, desconte o frete pago pela loja e compare com um período parecido e sem campanha, como as semanas antes da mudança ou o mesmo mês do ano anterior. Olhe o total, e não só a margem por pedido: margem por pedido maior com menos pedidos pode esconder perda, e ticket médio maior com margem total menor é sinal de régua baixa. O terceiro é o carrinho: se muitos clientes chegam perto da régua e desistem, o valor pode estar alto demais ou o complemento sugerido não faz sentido.
 
-Nenhum desses sinais exige ferramenta cara. A base de pedidos e uma planilha bastam, e a mesma leitura serve para decidir se vale ter régua diferente por região. O guia sobre [como aumentar as vendas online](/como-aumentar-vendas-online.html) mostra onde a régua entra entre as outras correções do checkout, e um [diagnóstico de CRO](/#diagnostico) cruza esses números com o comportamento do carrinho.
+Nenhum desses sinais exige ferramenta cara. A base de pedidos e uma planilha bastam, e a mesma leitura serve para decidir se vale ter régua diferente por região. O guia sobre [como aumentar as vendas online](/como-aumentar-vendas-online.html) mostra onde a régua entra entre as outras correções do checkout, e um [diagnóstico de CRO](/#diagnostico) cruza esses números com o comportamento do carrinho. Definir a régua é uma das decisões que uma [consultoria de e-commerce](/consultoria-de-ecommerce/) ajuda a tomar com os números da loja.
 
 ## O que ainda não sabemos
 

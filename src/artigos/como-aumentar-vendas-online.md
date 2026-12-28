@@ -193,7 +193,7 @@ O ticket médio sobe quando a loja ajuda o cliente a comprar o que ele já ia pr
 - **Versão superior (up-sell):** é apresentar uma opção mais completa do mesmo produto. Diga em uma frase o que ela faz a mais, porque o cliente só sobe de faixa quando entende a diferença.
 - **Oferta no fechamento (order bump):** é um item extra, de preço baixo, que entra no pedido com um clique na tela de pagamento. Use com cuidado, porque qualquer distração no último passo pode custar o pedido inteiro.
 - **Kits pela necessidade:** junte produtos pelo objetivo de quem compra, como um kit para quem começa a treinar, e não por sobra de estoque.
-- **Frete grátis a partir de um valor:** escolha um valor um pouco acima do ticket médio atual e mostre no carrinho quanto falta para chegar lá. Teste e acompanhe a margem, que é o que sobra de cada venda depois dos custos.
+- **[Frete grátis a partir de um valor](/frete-gratis-valor-minimo-ecommerce.html):** escolha um valor um pouco acima do ticket médio atual e mostre no carrinho quanto falta para chegar lá. Teste e acompanhe a margem, que é o que sobra de cada venda depois dos custos.
 
 Escolha uma dessas táticas por vez, comece pelos produtos que mais vendem e compare o ticket médio e a margem das semanas seguintes com as anteriores. Ticket maior com margem menor não é ganho: é desconto disfarçado.
 
@@ -279,4 +279,4 @@ Quando esses passos estiverem feitos, volte à seção "Por onde começar para v
 
 Os números de mercado deste guia vêm de fontes com limites diferentes, e cada um precisa ser lido com o seu. A divulgação da Abiacom não descreve o método. Os motivos de abandono do Baymard vêm de compradores dos Estados Unidos, e o estudo de velocidade, de sites dos Estados Unidos e da Europa. O ranking de segmentos e os dados de uso de WhatsApp e de recuperação de carrinho valem para as lojas da Nuvemshop, não para o mercado inteiro.
 
-Por isso, os números servem para entender a direção, não para prever o resultado da sua loja. Também não existe uma taxa de conversão "certa" que sirva para todos, e o efeito de cada ação depende do produto, do preço e do público. O caminho seguro é medir antes, mudar uma coisa por vez e medir de novo. Esse trabalho de aumentar a parte das visitas que vira venda se chama CRO, e um [diagnóstico de CRO](/#diagnostico) faz isso com os dados da sua loja.
+Por isso, os números servem para entender a direção, não para prever o resultado da sua loja. Também não existe uma taxa de conversão "certa" que sirva para todos, e o efeito de cada ação depende do produto, do preço e do público. O caminho seguro é medir antes, mudar uma coisa por vez e medir de novo. Esse trabalho de aumentar a parte das visitas que vira venda se chama CRO, e um [diagnóstico de CRO](/#diagnostico) faz isso com os dados da sua loja. Se você prefere não fazer isso sozinho, veja quando vale contratar uma [consultoria de e-commerce](/consultoria-de-ecommerce/).

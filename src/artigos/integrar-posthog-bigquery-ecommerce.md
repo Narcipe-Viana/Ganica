@@ -82,13 +82,13 @@ autor_texto: "Sou consultor de CRO focado em e-commerce, com trabalho direto em 
 
 ## Por que levar o comportamento do visitante para um data warehouse?
 
-Na leitura da Ganica, integrar PostHog e BigQuery faz sentido porque nenhuma ferramenta sozinha conta a história inteira de uma venda. O GA4 é bom em aquisição, o PostHog é bom em comportamento (gravação de sessão, heatmap, funil por pessoa) e a plataforma da loja é a fonte do pedido. Um data warehouse é um banco de dados feito para análise, onde essas fontes podem ser cruzadas com SQL.
+Na leitura da Ganica, integrar PostHog e BigQuery faz sentido porque nenhuma ferramenta sozinha conta a história inteira de uma venda. O GA4 é bom em aquisição, o [PostHog](/posthog.html) é bom em comportamento (gravação de sessão, heatmap, funil por pessoa) e a plataforma da loja é a fonte do pedido. Um data warehouse é um banco de dados feito para análise, onde essas fontes podem ser cruzadas com SQL.
 
 O BigQuery, do Google Cloud, é um destino natural nesse cenário porque o GA4 exporta para ele nativamente. Com o PostHog e os pedidos da loja no mesmo lugar, surge uma pergunta que nenhuma ferramenta responde sozinha: dos pedidos pagos, quantos o GA4 deixou de registrar, e o PostHog viu essas compras?
 
 ## Quais são os caminhos para integrar PostHog, GA4 e BigQuery?
 
-São cinco caminhos práticos: PostHog para o BigQuery, BigQuery para o PostHog, GA4 para o BigQuery, BigQuery para o Looker Studio e IA conectada por MCP. A recomendação da Ganica é começar pelas duas exportações para o BigQuery, porque painéis e IA dependem delas.
+São cinco caminhos práticos: PostHog para o BigQuery, BigQuery para o PostHog, GA4 para o BigQuery, BigQuery para o Looker Studio e IA conectada por MCP. A recomendação da Ganica é começar pelas duas exportações para o BigQuery, porque [painéis](/looker-studio-campos-calculados-cro.html) e IA dependem delas.
 
 | Caminho | Para que serve |
 |---|---|
@@ -149,7 +149,7 @@ Com a chave definida e os pedidos no warehouse, dá para responder quantos pedid
 
 ## Onde a IA entra de verdade na análise?
 
-Na leitura da Ganica, a IA entra depois do modelo de dados, nunca antes. Com as tabelas tratadas e a chave comum definida, um assistente conectado por MCP consulta os dados e responde em linguagem natural. MCP (Model Context Protocol) é um padrão aberto que permite a um assistente de IA usar ferramentas externas, como um banco de dados, com permissões controladas.
+Na leitura da Ganica, a [IA entra depois do modelo de dados](/ia-conectada-ga4-ecommerce.html), nunca antes. Com as tabelas tratadas e a chave comum definida, um assistente conectado por MCP consulta os dados e responde em linguagem natural. MCP (Model Context Protocol) é um padrão aberto que permite a um assistente de IA usar ferramentas externas, como um banco de dados, com permissões controladas.
 
 BigQuery e PostHog oferecem servidor MCP oficial, cada um sobre os próprios dados:
 
@@ -189,7 +189,7 @@ A recomendação da Ganica é começar pela pergunta de negócio, não pela ferr
 6. **Monte a camada tratada**, com deduplicação, janela para dados atrasados e sem dados pessoais diretos.
 7. **Só então conecte painéis e IA**, com acesso só de leitura às tabelas tratadas.
 
-A auditoria do passo 2 é parte do que um [diagnóstico de CRO](/#diagnostico) entrega.
+A auditoria do passo 2 é parte do que um [diagnóstico de CRO](/#diagnostico) entrega. Se o objetivo final é vender mais, e não só juntar dados, veja a [consultoria de CRO para e-commerce](/consultoria-de-ecommerce/).
 
 ## O que ainda não sabemos
 

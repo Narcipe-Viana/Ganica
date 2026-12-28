@@ -98,7 +98,7 @@ A ordem que a Ganica recomenda para essa conferência é esta:
 2. **Em cada passo, conte as tags que dispararam** no Tag Assistant. Duas tags do GA4 com o mesmo nome de evento no mesmo momento são o sinal clássico de sobreposição.
 3. **Confira no DebugView** se o evento aparece uma vez ou duas, com os mesmos parâmetros. O Tag Assistant mostra a intenção; o DebugView mostra o que chegou.
 4. **Procure código fora do GTM.** Se o DebugView mostra um evento que nenhuma tag do contêiner disparou, existe outra instalação no tema, num aplicativo da plataforma ou em outra ferramenta.
-5. **Consolide antes de criar.** Escolha uma estrutura dona de cada evento, pause as outras e repita a jornada. Só remova de vez depois de confirmar que nada parou de ser medido.
+5. **Consolide antes de criar.** Escolha uma estrutura dona de cada evento, pause as outras e repita a jornada. Só remova de vez depois de confirmar que nada parou de ser medido. Depois da correção, um [alerta automático de queda de vendas](/automacao-ia-ecommerce-alertas.html) ajuda a perceber cedo se algo voltar a falhar.
 
 ## Como conferir as compras do GA4 contra os pedidos da loja?
 
@@ -141,7 +141,7 @@ A segunda fonte é o tempo. Segundo o [esquema da exportação](https://support.
 
 O checklist que a Ganica recomenda segue a ordem do barato para o caro: primeiro a configuração, depois o código.
 
-1. **Liste o que mede o quê.** Anote cada ferramenta instalada (GA4, GTM, pixels de mídia, ferramentas de comportamento) e onde ela foi instalada: tema, contêiner ou aplicativo da plataforma.
+1. **Liste o que mede o quê.** Anote cada ferramenta instalada (GA4, GTM, pixels de mídia, ferramentas de comportamento) e onde ela foi instalada: tema, contêiner ou aplicativo da plataforma. O [inventário do contêiner do GTM](/auditoria-scripts-terceiros-gtm-ecommerce.html) sai desse mesmo levantamento.
 2. **Escolha um dono para cada evento.** Para cada evento de e-commerce, uma única tag deve ser responsável. Dois donos para o mesmo evento são a receita da duplicidade.
 3. **Faça a jornada em modo de visualização.** Repita em computador e celular e com todos os meios de pagamento. Inclua o caso em que o cliente paga e não volta à loja.
 4. **Confira os parâmetros da compra.** O [guia de e-commerce para desenvolvedores](https://developers.google.com/analytics/devguides/collection/ga4/ecommerce) pede que cada item tenha ao menos `item_id` ou `item_name` e recomenda enviar `currency` sempre que houver `value`. Confira também se o `transaction_id` muda a cada pedido e nunca vai vazio.
@@ -152,7 +152,7 @@ O checklist que a Ganica recomenda segue a ordem do barato para o caro: primeiro
 
 Na conferência de pedidos entra dado pessoal. A Lei Geral de Proteção de Dados define dado pessoal como informação relacionada a pessoa natural identificada ou identificável e pede que o tratamento se limite ao mínimo necessário para a finalidade (arts. 5º e 6º da [Lei 13.709/2018](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-publicacaooriginal-156212-pl.html)). A recomendação da Ganica é cruzar só o ID do pedido, a data, o valor e o meio de pagamento, sem nome, e-mail ou documento. Mesmo assim, esses dados podem continuar sendo dado pessoal, porque a loja consegue ligar o ID ao cliente. Por isso, deixe o arquivo com acesso restrito e apague-o ao fim da conferência. Este guia não é orientação jurídica.
 
-A auditoria é o primeiro passo de um [diagnóstico de CRO](/#diagnostico) (otimização da taxa de conversão), e o guia sobre [taxa de conversão do e-commerce](/taxa-de-conversao-ecommerce.html) mostra o que fazer depois que o dado está confiável.
+A auditoria é o primeiro passo de um [diagnóstico de CRO](/#diagnostico) (otimização da taxa de conversão), e o guia sobre [taxa de conversão do e-commerce](/taxa-de-conversao-ecommerce.html) mostra o que fazer depois que o dado está confiável. Se o trabalho precisa ir além do dado, a [consultoria de CRO para e-commerce](/consultoria-de-ecommerce/) leva a medição corrigida para as decisões sobre a loja.
 
 ## O que ainda não sabemos
 

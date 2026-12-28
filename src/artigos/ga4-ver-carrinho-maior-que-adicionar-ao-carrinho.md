@@ -133,7 +133,7 @@ A ordem barata é ir da configuração para o código: primeiro o que se resolve
 7. **Conte os disparos do `view_cart`** numa única abertura do carrinho. Mais de um disparo é sinal de tag repetida. Confira também se ele dispara em páginas onde o carrinho não foi aberto.
 8. **Registre o que encontrou e a data da correção**, para que ninguém compare depois um período medido errado com outro medido certo.
 
-Essa ordem também ensina uma lição de método: a primeira leitura de um número estranho costuma ser "bug", e ela pode estar errada. Corrigir a leitura antes de corrigir o código pode poupar horas de tecnologia, e a mesma conferência é o ponto de partida de um [diagnóstico de CRO](/#diagnostico). O estudo sobre [conversão do checkout por dispositivo](/conversao-checkout-mobile-funil-por-dispositivo.html) mostra o passo seguinte, quando o funil já é confiável.
+Essa ordem também ensina uma lição de método: a primeira leitura de um número estranho costuma ser "bug", e ela pode estar errada. Corrigir a leitura antes de corrigir o código pode poupar horas de tecnologia, e a mesma conferência é o ponto de partida de um [diagnóstico de CRO](/#diagnostico). O estudo sobre [conversão do checkout por dispositivo](/conversao-checkout-mobile-funil-por-dispositivo.html) mostra o passo seguinte, quando o funil já é confiável. Com o funil conferido, uma [consultoria de CRO para e-commerce](/consultoria-de-ecommerce/) parte dele para decidir o que corrigir.
 
 ## O que ainda não sabemos
 

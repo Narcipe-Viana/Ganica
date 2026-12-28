@@ -75,7 +75,7 @@ autor_texto: "Sou consultor de CRO focado em e-commerce, com trabalho direto em 
 
 ## Por que o rodapé importa para quem vende online?
 
-O rodapé importa porque confiança pesa na compra online, e ele é um dos lugares onde o visitante confere se a loja é real. Na [pesquisa da LWSA com a Opinion Box](https://startupi.com.br/wp-content/uploads/2026/09/REL_LWSA_Intencao-de-compra-BlackFriday_Ago26-1.pdf), de 2026, 51% das pessoas com intenção de comprar na Black Friday citaram site que parece pouco confiável entre os motivos para desistir na hora de pagar.
+O rodapé importa porque confiança pesa na compra online, e ele é um dos lugares onde o visitante confere se a loja é real. Outro lugar é a [avaliação de quem já comprou](/confianca-horizontal-avaliacoes-prova-social-ecommerce.html). Na [pesquisa da LWSA com a Opinion Box](https://startupi.com.br/wp-content/uploads/2026/09/REL_LWSA_Intencao-de-compra-BlackFriday_Ago26-1.pdf), de 2026, 51% das pessoas com intenção de comprar na Black Friday citaram site que parece pouco confiável entre os motivos para desistir na hora de pagar.
 
 A Serasa Experian aponta na mesma direção. Segundo a empresa, em [página](https://www.serasaexperian.com.br/conteudos/seguranca-digital-no-e-commerce/) que cita seu Relatório de Identidade Digital e Fraude 2025, 91% dos consumidores dizem que a segurança digital é o fator mais importante na compra online. Na [página do relatório](https://www.serasaexperian.com.br/conteudos/relatorio-de-identidade-digital-e-fraude-2025/), 48% dizem já ter desistido de uma compra por falta de confiança no site ou aplicativo. O relatório de 2024, segundo a TI Inside, trazia site falso entre os maiores medos, citado por 41%.
 
@@ -160,4 +160,4 @@ Não encontramos dado público independente que meça quantos visitantes de e-co
 
 As pesquisas de confiança medem o que as pessoas declaram. A amostra da LWSA inclui só quem pretende comprar na Black Friday, a página da Serasa traz pouco detalhe de método e os dados da Baymard vêm dos EUA. A frequência do padrão de nichos sensíveis é observação de campo da Ganica, não uma contagem.
 
-Por fim, este estudo não é orientação jurídica nem regulatória. Cada loja deve confirmar com seu jurídico e, em saúde, com seu responsável técnico o que se aplica ao próprio negócio. O que a sua loja perde por falta de confiança só aparece nos seus dados, e um [diagnóstico de CRO](/#diagnostico) ajuda a separar esse efeito dos demais.
+Por fim, este estudo não é orientação jurídica nem regulatória. Cada loja deve confirmar com seu jurídico e, em saúde, com seu responsável técnico o que se aplica ao próprio negócio. O que a sua loja perde por falta de confiança só aparece nos seus dados, e um [diagnóstico de CRO](/#diagnostico) ajuda a separar esse efeito dos demais. Se o rodapé está em ordem e a venda continua travada, vale conhecer a [consultoria de e-commerce](/consultoria-de-ecommerce/).

@@ -70,7 +70,7 @@ cta_texto: "Um diagnóstico de CRO mostra, com os dados da sua loja, onde o chec
 autor_texto: "Sou consultor de CRO focado em e-commerce, com trabalho direto em estrutura de analytics (GTM, GA4, Looker Studio) e auditoria comportamental. Esta análise segue o mesmo processo dos diagnósticos que conduzo: olhar cada etapa do checkout e o que leva o cliente a sair dela."
 ---
 
-O campo de cupom no checkout, aquela caixa "Tem um cupom de desconto?" na etapa de pagamento da loja virtual, pode custar vendas justamente na semana em que a loja mais vende. Segundo a Baymard Institute, que pesquisa a usabilidade de lojas virtuais, o campo à mostra leva parte dos clientes a sair do checkout para procurar um código em outro site. Este estudo mostra o que as pesquisas dizem sobre esse comportamento, como ele aparece na Black Friday e o que ajustar e medir antes de 27 de novembro.
+O campo de cupom no checkout, aquela caixa "Tem um cupom de desconto?" na etapa de pagamento da loja virtual, pode custar vendas justamente na semana em que a loja mais vende. Segundo a Baymard Institute, que [pesquisa a usabilidade de lojas virtuais](/auditoria-ux-baymard-ecommerce.html), o campo à mostra leva parte dos clientes a sair do checkout para procurar um código em outro site. Este estudo mostra o que as pesquisas dizem sobre esse comportamento, como ele aparece na Black Friday e o que ajustar e medir antes de 27 de novembro.
 
 O assunto está nas buscas. Segundo o [Google Trends](https://trends.google.com/trends/explore?date=today+3-m&geo=BR&q=cupom+de+desconto&hl=pt-BR), a ferramenta do Google que mostra o interesse relativo por um termo de busca, em coleta de 17 de novembro de 2026, as buscas por "cupom de desconto" no Brasil cresceram cerca de 19% nos últimos 90 dias. Os valores do Trends são índices relativos, não volume de buscas.
 
@@ -106,9 +106,9 @@ Dois cuidados na leitura. O comunicado da Serasa não informa a base de cada per
 
 ## Quando o cupom vira bagunça de benefícios na loja?
 
-O cupom vira bagunça quando a loja acumula descontos sem ordem e o cliente não entende qual vale. É um padrão que encontramos com frequência em diagnósticos: desconto de primeira compra, frete grátis por faixa, brinde e promoção geral ativos juntos, sem hierarquia. O desconto "exclusivo" deixa de ser exclusivo e a margem diminui sem ganho de conversão.
+O cupom vira bagunça quando a loja acumula descontos sem ordem e o cliente não entende qual vale. É um padrão que encontramos com frequência em diagnósticos: desconto de primeira compra, [frete grátis por faixa](/frete-gratis-valor-minimo-ecommerce.html), brinde e promoção geral ativos juntos, sem hierarquia. O desconto "exclusivo" deixa de ser exclusivo e a margem diminui sem ganho de conversão.
 
-Na Black Friday, esse empilhamento tende a piorar, porque entram códigos de parceiros, de influenciadores e de sites de cupom. Cada código tem uma regra (valor mínimo, categoria, primeira compra, não acumula com o Pix), e o cliente descobre a regra só quando o código é recusado. Na leitura da Ganica, um cupom recusado sem explicação é um dos piores momentos do checkout: o cliente já decidiu comprar e, de repente, sente que está sendo enganado.
+Na Black Friday, esse empilhamento tende a piorar, porque entram códigos de parceiros, de influenciadores e de sites de cupom. Cada código tem uma regra (valor mínimo, categoria, [primeira compra](/cupom-primeira-compra-perdeu-valor.html), não acumula com o Pix), e o cliente descobre a regra só quando o código é recusado. Na leitura da Ganica, um cupom recusado sem explicação é um dos piores momentos do checkout: o cliente já decidiu comprar e, de repente, sente que está sendo enganado.
 
 Há também uma questão legal. O [Decreto 7.962/2013](https://www2.camara.leg.br/legin/fed/decret/2013/decreto-7962-15-marco-2013-775557-publicacaooriginal-139266-pe.html), que regula o comércio eletrônico, exige, no artigo 2º, inciso VI, informações claras e ostensivas sobre quaisquer restrições à fruição da oferta. Na leitura da Ganica, isso significa que a regra do cupom precisa estar visível antes, e não aparecer só como mensagem de erro. Este estudo não é orientação jurídica; na dúvida, vale consultar um advogado.
 
@@ -138,4 +138,4 @@ Não existe dado público brasileiro que meça quantos clientes saem do checkout
 
 Também não sabemos o tamanho do efeito de recolher o campo em cada loja. Ele deve variar com o peso dos cupons na estratégia: numa loja que vive de códigos de parceiros, o campo precisa ser mais fácil de achar; numa loja com oferta única, quase ninguém precisa dele. Por isso, este estudo propõe medir antes de concluir.
 
-Se você quer saber quanto o cupom pesa no checkout da sua loja, e onde o cliente desiste, um [diagnóstico da Ganica](/#diagnostico) começa por aí.
+Se você quer saber quanto o cupom pesa no checkout da sua loja, e onde o cliente desiste, um [diagnóstico da Ganica](/#diagnostico) começa por aí. Se o cupom é só uma entre várias promoções disputando o checkout, vale entender como uma [consultoria de CRO](/consultoria-de-ecommerce/) organiza essa prioridade.

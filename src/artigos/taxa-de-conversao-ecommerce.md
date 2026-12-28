@@ -88,7 +88,7 @@ Taxa de conversão é o percentual de visitas que termina em compra. Ela pode se
 
 ![Simulação de taxa de conversão: com as mesmas 100 mil sessões, subir a conversão de 2,0% para 2,5% leva os pedidos de 2.000 para 2.500 e a receita de R$ 500 mil para R$ 625 mil](/assets/img/estudos/taxa-de-conversao/simulacao-taxa-de-conversao-receita.webp "Imagem: Ganica. Exemplo hipotético.")
 
-Também importa quem chega. Uma campanha que traz muita gente sem intenção de compra derruba a taxa de conversão sem que o site tenha piorado, e por isso a qualidade do tráfego precisa ser lida junto com a conversão, canal por canal. A simulação acima é simples de propósito, e a vida real é mais complicada. A melhora só aparece se o gargalo certo for encontrado e se a mudança for validada, e um ganho de conversão comprado com desconto pode virar prejuízo na margem. A tese deste guia é que, antes de investir mais para atrair visitantes, o e-commerce precisa entender se está aproveitando bem a demanda que já consegue gerar. O resto do texto é o caminho para responder isso: diagnosticar, investigar, priorizar, testar e medir o impacto financeiro.
+Também importa quem chega. Uma campanha que traz muita gente sem intenção de compra derruba a taxa de conversão sem que o site tenha piorado, e por isso a qualidade do tráfego precisa ser lida junto com a conversão, canal por canal. Há um caso em que [a taxa caía por causa do tráfego, e não do site](/taxa-de-conversao-nao-sobe-trafego-desqualificado.html). A simulação acima é simples de propósito, e a vida real é mais complicada. A melhora só aparece se o gargalo certo for encontrado e se a mudança for validada, e um ganho de conversão comprado com desconto pode virar prejuízo na margem. A tese deste guia é que, antes de investir mais para atrair visitantes, o e-commerce precisa entender se está aproveitando bem a demanda que já consegue gerar. O resto do texto é o caminho para responder isso: diagnosticar, investigar, priorizar, testar e medir o impacto financeiro.
 
 ## Por que a taxa de conversão média do site esconde problemas?
 
@@ -184,7 +184,7 @@ O cliente decidiu comprar e desiste quando aparece algo que ele não esperava. F
 
 ### Fricções no checkout
 
-Fricção é tudo que torna a compra mais difícil do que precisa ser. No checkout, as mais comuns são campos demais, criação de conta obrigatória, mensagens de erro que não dizem o que corrigir, teclado errado no celular para CEP e cartão e pouca clareza sobre o que acontece depois de pagar. O [Baymard Institute](https://baymard.com/research) mantém uma das pesquisas mais extensas sobre usabilidade de carrinho e checkout, e vale consultá-la conferindo sempre a data, a amostra e o país de cada número antes de usá-lo.
+Fricção é tudo que torna a compra mais difícil do que precisa ser. No checkout, as mais comuns são [campos demais](/formulario-checkout-campos-ecommerce.html), criação de conta obrigatória, mensagens de erro que não dizem o que corrigir, teclado errado no celular para CEP e cartão e pouca clareza sobre o que acontece depois de pagar. O [Baymard Institute](https://baymard.com/research) mantém uma das pesquisas mais extensas sobre usabilidade de carrinho e checkout, e vale consultá-la conferindo sempre a data, a amostra e o país de cada número antes de usá-lo.
 
 ### Confiança e desempenho técnico
 
@@ -315,7 +315,7 @@ Antes de levar qualquer oportunidade para a reunião, vale responder a sete perg
 6. Qual é o impacto financeiro estimado da oportunidade?
 7. Há volume suficiente para testar a hipótese, ou é melhor implementar e acompanhar?
 
-Se a maioria das respostas estiver clara, a oportunidade está pronta para entrar na fila. Se não estiver, ela volta para investigação, e um [diagnóstico de CRO](/#diagnostico) pode ajudar a respondê-las com os dados da sua operação.
+Se a maioria das respostas estiver clara, a oportunidade está pronta para entrar na fila. Se não estiver, ela volta para investigação, e um [diagnóstico de CRO](/#diagnostico) pode ajudar a respondê-las com os dados da sua operação. Para quem quer essa fila montada com apoio de fora, há a [consultoria de e-commerce com foco em CRO](/consultoria-de-ecommerce/).
 
 ## O que ainda não sabemos
 

@@ -101,7 +101,7 @@ O descompasso é de direção: os lojistas pesquisados usam IA principalmente pa
 
 Há nuance: a análise de dados já está no radar dos lojistas, e a leitura de texto por IA cresce nas empresas. Mas nenhuma das pesquisas citadas mede quanto disso é aplicado à voz do cliente no e-commerce, ou seja, ao que ele escreve e pergunta antes de comprar ou desistir.
 
-No Brasil, essa voz do cliente está no WhatsApp, nos chamados de atendimento, nas perguntas em marketplaces, nas avaliações e na busca interna: muito material para uma equipe pequena ler, e exatamente o que a IA organiza bem. Uma descrição de produto escrita em segundos não resolve a dúvida que faz o cliente abandonar o carrinho, se ninguém descobriu qual é essa dúvida.
+No Brasil, essa voz do cliente está no WhatsApp, nos chamados de atendimento, nas perguntas em marketplaces, nas avaliações e na [busca interna](/busca-interna-termo-mais-buscado-nao-vende.html): muito material para uma equipe pequena ler, e exatamente o que a IA organiza bem. Uma [descrição de produto escrita em segundos](/descricao-produto-ia-checar-antes-de-publicar.html) não resolve a dúvida que faz o cliente abandonar o carrinho, se ninguém descobriu qual é essa dúvida.
 
 > A IA que escreve a descrição do produto é útil. A IA que lê mil perguntas de clientes e aponta qual dúvida parece travar a compra mostra onde investigar primeiro.
 
@@ -153,4 +153,4 @@ Para ir além, cruze cada tema com a [persona comportamental](/persona-ecommerce
 
 Não encontramos evidência pública de que ideias de teste geradas por IA tenham desempenho melhor ou pior que as criadas por pessoas. O artigo da CXL não traz esse dado. O NuvemCommerce 2026 retrata lojistas de uma única plataforma, e a TIC Empresas cobre empresas de vários setores da economia, como indústria, construção, comércio e serviços, com mais de dez pessoas ocupadas (quem trabalha na empresa, incluindo sócios), e não apenas o comércio eletrônico.
 
-O critério de três perguntas é proposta, não resultado medido. O que dá para afirmar é mais modesto: a IA economiza tempo ao organizar a evidência, e o risco cresce quando ela passa a decidir. Se a sua loja quer saber onde a IA pode acelerar a pesquisa sem comprometer a decisão, esse é um dos pontos que um [diagnóstico de CRO](/#diagnostico) responde com os seus próprios dados.
+O critério de três perguntas é proposta, não resultado medido. O que dá para afirmar é mais modesto: a IA economiza tempo ao organizar a evidência, e o risco cresce quando ela passa a decidir. Se a sua loja quer saber onde a IA pode acelerar a pesquisa sem comprometer a decisão, esse é um dos pontos que um [diagnóstico de CRO](/#diagnostico) responde com os seus próprios dados. A pesquisa é uma parte do método; o restante aparece na página da [consultoria de e-commerce](/consultoria-de-ecommerce/).

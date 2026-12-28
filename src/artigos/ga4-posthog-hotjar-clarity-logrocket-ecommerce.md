@@ -159,4 +159,4 @@ Não há, nas páginas oficiais consultadas, um número público de quanto cada 
 
 A transição do Hotjar para a Contentsquare ainda está em andamento. A central de ajuda diz que a ativação do Contentsquare Free chega em etapas e que a troca é opcional, mas não informa até quando o Hotjar Free continua disponível.
 
-Preços e cotas mudam com frequência; os limites citados foram conferidos em novembro de 2026. Se a loja não sabe qual pergunta responder primeiro, esse é o ponto de partida de um [diagnóstico de CRO](/#diagnostico) (otimização da taxa de conversão).
+Preços e cotas mudam com frequência; os limites citados foram conferidos em novembro de 2026. Se a loja não sabe qual pergunta responder primeiro, esse é o ponto de partida de um [diagnóstico de CRO](/#diagnostico) (otimização da taxa de conversão). Escolhida a ferramenta, o passo seguinte é transformar leitura em correção, o centro de uma [consultoria de e-commerce com foco em CRO](/consultoria-de-ecommerce/).

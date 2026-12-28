@@ -161,7 +161,7 @@ Depois de achar a etapa, confira a medição primeiro e só então mexa no check
 4. **Separe por meio de pagamento.** Quando a loja preenche o [parâmetro opcional](https://developers.google.com/analytics/devguides/collection/ga4/reference/events) `payment_type` em `add_payment_info`, ele registra o meio escolhido. Para usá-lo em relatórios e explorações, crie uma [dimensão personalizada de escopo de evento](https://support.google.com/analytics/answer/14239696?hl=en), que pode levar de 24 a 48 horas para aparecer.
 5. **Compare públicos parecidos.** Repita o funil com um segmento, como clientes recorrentes. Se a distância persistir, a explicação por perfil de público perde força.
 6. **Observe pessoas pagando.** Use gravações de sessão e compras reais em Android e iPhone, em rede móvel, para ver o que o funil não mostra.
-7. **Corrija um ponto por vez.** Reduza campos, ajuste o teclado de cada campo, deixe claro o retorno do aplicativo do banco e mostre a confirmação do pedido.
+7. **Corrija um ponto por vez.** Reduza campos, ajuste o teclado de cada campo, deixe claro o retorno do aplicativo do banco e mostre a confirmação do pedido. Para ver na prática, há um [caso em que a perda estava no fim do checkout](/case-cro-checkout-mobile-conversao.html) e um estudo sobre os [campos do formulário que dá para simplificar](/formulario-checkout-campos-ecommerce.html).
 8. **Meça na etapa certa.** Acompanhe o índice daquela etapa, e não a conversão geral, que mistura outros efeitos.
 
 Quando a loja já separa seus públicos, vale repetir o corte por [persona comportamental](/persona-ecommerce-cro-comportamental.html), porque o cliente recorrente e o visitante novo costumam travar de formas diferentes. Localizar a etapa, descartar a falha de medição e estimar o ganho em receita é o trabalho central de um [diagnóstico de CRO](/#diagnostico).
@@ -172,4 +172,4 @@ Um caso isolado ilustra um método e não mede o mercado. Os números acima vêm
 
 Faltam dados públicos brasileiros que separem a conversão por etapa e por dispositivo com método aberto. A tabela C16A da TIC Domicílios descreve o aparelho de acesso, não o aparelho da compra, e a pesquisa da Visa traz o que os consumidores declaram. O artigo da Baymard sobre teclado é de 2013.
 
-O GA4 também tem limite próprio: ele identifica navegadores, não pessoas, e quem troca de aparelho sem login pode aparecer como dois usuários. Antes de decidir qualquer investimento, vale medir o funil da sua própria loja. É isso que um [diagnóstico de CRO](/#diagnostico) entrega.
+O GA4 também tem limite próprio: ele identifica navegadores, não pessoas, e quem troca de aparelho sem login pode aparecer como dois usuários. Antes de decidir qualquer investimento, vale medir o funil da sua própria loja. É isso que um [diagnóstico de CRO](/#diagnostico) entrega. A página de [consultoria de e-commerce](/consultoria-de-ecommerce/) explica como essa leitura vira uma fila de correções.

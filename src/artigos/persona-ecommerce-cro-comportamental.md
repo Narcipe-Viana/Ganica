@@ -139,7 +139,7 @@ Com isso, a priorização deixa de ser opinião. Uma persona de muito volume, co
 
 A mesma linha orienta o resto da operação. O argumento da página de produto, a oferta e a segmentação de mídia mudam conforme a persona que se quer mover. E os testes passam a ser lidos por persona, e não só pelo resultado geral, o que evita descartar uma melhoria que funcionou para o público certo.
 
-É esse cruzamento, entre quem chega, onde desiste e o que corrigir primeiro, que estrutura um [diagnóstico de CRO](/#diagnostico) feito com dado da própria operação.
+É esse cruzamento, entre quem chega, onde desiste e o que corrigir primeiro, que estrutura um [diagnóstico de CRO](/#diagnostico) feito com dado da própria operação. Montar esse mapa e agir sobre ele é parte da [consultoria de CRO para e-commerce](/consultoria-de-ecommerce/).
 
 ## O que este método não resolve
 

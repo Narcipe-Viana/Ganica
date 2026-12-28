@@ -149,4 +149,4 @@ Não encontramos estudo público brasileiro que meça quanto o cupom de primeira
 
 Também não sabemos o tamanho do efeito em cada loja, que deve variar com a margem, a frequência das promoções e o peso do cliente novo nas vendas. A hierarquia proposta aqui é um ponto de partida para testar, não uma regra pronta. E não sabemos se o efeito descrito por Lalwani, Wang e Silvera se repete no varejo online brasileiro, onde promoção é hábito.
 
-Se você quer saber quanto o seu cupom de boas-vindas vale hoje diante das outras promoções da loja, um [diagnóstico da Ganica](/#diagnostico) começa por essa conta.
+Se você quer saber quanto o seu cupom de boas-vindas vale hoje diante das outras promoções da loja, um [diagnóstico da Ganica](/#diagnostico) começa por essa conta. Se a dúvida for maior que o cupom, veja como a [consultoria de e-commerce](/consultoria-de-ecommerce/) da Ganica procura onde a loja perde venda.

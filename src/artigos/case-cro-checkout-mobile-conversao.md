@@ -78,7 +78,7 @@ No celular, só **cerca de 1 em cada 5** pessoas que iniciavam o checkout conclu
 
 O funil mostra **onde** a venda se perde. Para entender **por quê**, a análise passou para o comportamento: gravações de sessão (vídeos anônimos da navegação) e mapas de calor (onde as pessoas tocam e rolam a tela). Três atritos apareceram, todos no mesmo lugar.
 
-**1. A verificação de identidade tirava o cliente da loja.** Depois de preencher os dados de pagamento e tocar em comprar, o cliente precisava confirmar a identidade com um código recebido fora do site. No celular, isso significa trocar de aplicativo, procurar a mensagem, copiar o código e voltar. Cada troca é uma chance de não voltar.
+**1. A verificação de identidade tirava o cliente da loja.** Depois de preencher os dados de pagamento e tocar em comprar, o cliente precisava confirmar a identidade com um código recebido fora do site. No celular, isso significa trocar de aplicativo, procurar a mensagem, copiar o código e voltar. Cada troca é uma chance de não voltar, o mesmo risco que aparece na [verificação antifraude durante o pagamento](/antifraude-verificacao-pagamento-abandono.html).
 
 **2. Havia uma segunda confirmação logo depois.** Na volta, o cliente ainda passava por outra checagem de segurança e precisava tocar de novo no botão de compra. As gravações mostravam a dúvida: a verificação já tinha valido? O pedido tinha sido feito ou não?
 
@@ -86,7 +86,7 @@ O funil mostra **onde** a venda se perde. Para entender **por quê**, a análise
 
 > Nenhum dos três problemas era visível na taxa de conversão geral. Todos estavam no passo com mais intenção de compra da loja inteira.
 
-Esses atritos não são raros. Nas pesquisas da Baymard Institute com compradores online dos Estados Unidos, checkout longo ou complicado e a exigência de criar conta aparecem entre os motivos declarados para desistir da compra.
+Esses atritos não são raros. Nas [pesquisas da Baymard Institute](/auditoria-ux-baymard-ecommerce.html) com compradores online dos Estados Unidos, checkout longo ou complicado e a exigência de criar conta aparecem entre os motivos declarados para desistir da compra.
 
 O ponto em comum chama atenção: o cliente que chegava até ali já tinha escolhido o produto, aceitado o frete e digitado os dados de pagamento. A loja perdia justamente quem já tinha decidido comprar.
 
@@ -152,4 +152,4 @@ O resultado não veio de uma ideia criativa. Veio de uma sequência que qualquer
 5. **Libere a mudança aos poucos** e registre qual versão cada cliente vê, para comparar as duas no mesmo período.
 6. **Meça em pedidos e receita**, não em cliques.
 
-Se você quer saber em qual passo a sua loja perde a venda e quanto isso vale, esse é exatamente o ponto de partida do [diagnóstico de conversão](/#diagnostico).
+Se você quer saber em qual passo a sua loja perde a venda e quanto isso vale, esse é exatamente o ponto de partida do [diagnóstico de conversão](/#diagnostico). O mesmo método, aplicado de ponta a ponta, é o que descrevemos na página da [consultoria de e-commerce](/consultoria-de-ecommerce/).

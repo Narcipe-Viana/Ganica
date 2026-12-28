@@ -104,7 +104,7 @@ Descobrir o que os concorrentes fizeram no Natal passado é possível com ferram
 
 A recomendação da Ganica é um método em cinco passos:
 
-1. **Mapeie a demanda no Google Trends.** No [Explore](https://trends.google.com/trends/explore?date=today+5-y&geo=BR&q=presente+de+natal&hl=pt-BR), compare cinco anos de termos como "presente de natal" e os da sua categoria. O Trends mostra interesse relativo, não volume: o valor está em ver quando a curva sobe e quais consultas relacionadas crescem.
+1. **Mapeie a demanda no Google Trends.** No [Explore](https://trends.google.com/trends/explore?date=today+5-y&geo=BR&q=presente+de+natal&hl=pt-BR), compare cinco anos de termos como "presente de natal" e os da sua categoria. O Trends mostra interesse relativo, não volume: o valor está em ver quando a curva sobe e quais consultas relacionadas crescem. Há um exemplo dessa leitura na [curva de buscas pelo GTA 6](/gta-6-lancamento-ecommerce.html).
 2. **Abra a home dos concorrentes em dezembro passado.** Na Wayback Machine, digite o endereço do concorrente e escolha capturas de 1º, 15 e 26 de dezembro de 2024 e 2025. Anote a oferta principal, o prazo de entrega prometido e quando a vitrine mudou.
 3. **Veja os anúncios que estão no ar.** A [Biblioteca de Anúncios da Meta](https://www.facebook.com/ads/library/) mostra anúncios ativos no Facebook, no Instagram e em outras plataformas da empresa. A [Central de Transparência de Anúncios do Google](https://adstransparency.google.com/) mostra anúncios de anunciantes verificados na busca, no YouTube e na rede de display.
 4. **Leia as perguntas e avaliações nos marketplaces.** Nos anúncios mais vendidos da sua categoria, as perguntas revelam as dúvidas que travam a compra, e as avaliações negativas mostram promessas que o concorrente não cumpriu.
@@ -143,11 +143,11 @@ Na leitura da Ganica, os gatilhos que funcionam no Natal são os que descrevem a
 
 *Leitura da Ganica.*
 
-O limite também é legal. Pelo [Código de Defesa do Consumidor](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm), urgência e escassez inventadas, e preço inflado para simular desconto, podem configurar publicidade enganosa (art. 37). Há ainda um erro comum e menos visível que um contador falso: o excesso de benefícios.
+O limite também é legal. Pelo [Código de Defesa do Consumidor](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm), urgência e escassez inventadas, e [preço inflado para simular desconto](/desconto-black-friday-preco-anterior.html), podem configurar publicidade enganosa (art. 37). Há ainda um erro comum e menos visível que um contador falso: o excesso de benefícios.
 
 > Vários benefícios ao mesmo tempo confundem o cliente e consomem a margem.
 
-É um padrão que encontramos com frequência em diagnósticos: lojas que acumulam desconto de primeira compra, frete grátis por faixa, brindes e promoções gerais. O cliente não entende qual vale e a margem some sem ganho claro de conversão. A regra prática é uma oferta principal por fase, dita em uma frase.
+É um padrão que encontramos com frequência em diagnósticos: lojas que acumulam desconto de primeira compra, [frete grátis por faixa](/frete-gratis-valor-minimo-ecommerce.html), brindes e promoções gerais. O cliente não entende qual vale e a margem some sem ganho claro de conversão. A regra prática é uma oferta principal por fase, dita em uma frase.
 
 ## Como capturar e-mails antes do Natal?
 
@@ -168,7 +168,7 @@ Na leitura da Ganica, pós-venda de qualidade no Natal começa antes da entrega 
 - **Na troca:** segundo o [Idec](https://idec.org.br/idec-na-imprensa/comprou-presentes-pela-internet-veja-quais-sao-regras-para-troca), a loja não é obrigada a trocar por gosto, cor ou tamanho quando não há defeito, mas precisa cumprir a política que anunciou. O direito de arrependimento da compra online (art. 49 do CDC) é de quem comprou e conta 7 dias a partir do recebimento, então um presente comprado na Black Friday costuma passar desse prazo antes do Natal. Na prática, a troca de Natal depende da política da loja, e uma política estendida, explicada na página do produto, é decisão de negócio que tende a reduzir a dúvida de quem compra para outra pessoa.
 - **Em janeiro:** pedido de avaliação depois da troca resolvida, e uma primeira oferta para o presenteado comprar para si. É aqui que o Natal deixa de ser campanha e vira [receita por cliente](/crescimento-ecommerce-brasil-receita-por-cliente.html).
 
-Para medir, separe no GA4 e na plataforma os mesmos três recortes da tabela (primeira quinzena, semana do Natal, 26 a 31) e compare com o ano anterior, por categoria. A pergunta é em qual fase a sua loja perdeu receita, e um [diagnóstico de CRO](/#diagnostico) responde isso com os seus dados.
+Para medir, separe no GA4 e na plataforma os mesmos três recortes da tabela (primeira quinzena, semana do Natal, 26 a 31) e compare com o ano anterior, por categoria. A pergunta é em qual fase a sua loja perdeu receita, e um [diagnóstico de CRO](/#diagnostico) responde isso com os seus dados. Passadas as datas de pico, é uma boa hora para rever onde a loja perdeu venda, o ponto de partida de uma [consultoria de e-commerce](/consultoria-de-ecommerce/).
 
 ## O que ainda não sabemos
 

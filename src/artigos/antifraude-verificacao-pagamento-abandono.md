@@ -150,4 +150,4 @@ Não encontramos dado público brasileiro que meça quanto o 3D Secure ou o capt
 
 Também não sabemos se o cliente recusado volta depois ou compra em outra loja. E levar o cliente para o Pix não elimina a desconfiança: a loja continua precisando mostrar quem recebe o pagamento, tema do [estudo sobre o nome no Pix e na fatura](/nome-no-pix-e-na-fatura-ecommerce.html).
 
-Se você quer saber quantos clientes honestos ficam pelo caminho no pagamento da sua loja, um [diagnóstico da Ganica](/#diagnostico) pode começar por essa medição.
+Se você quer saber quantos clientes honestos ficam pelo caminho no pagamento da sua loja, um [diagnóstico da Ganica](/#diagnostico) pode começar por essa medição. E, quando o ajuste envolve pagamento, checkout e medição ao mesmo tempo, vale tratar tudo junto numa [consultoria de CRO para e-commerce](/consultoria-de-ecommerce/).

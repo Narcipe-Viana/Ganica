@@ -181,7 +181,7 @@ A recomendação da Ganica é seguir esta ordem, da pergunta para a fórmula:
 7. **Confira os totais** num gráfico sem filtro e compare com o relatório do GA4 no mesmo período. Diferença grande indica erro no campo.
 8. **Limite os gráficos por página** e, se o painel crescer, extraia os dados ou leve o GA4 para o BigQuery.
 
-Se a quebra aparecer numa etapa do funil e não na média, o [estudo sobre funil por dispositivo](/conversao-checkout-mobile-funil-por-dispositivo.html) mostra como segmentar etapa por etapa. Esse cruzamento faz parte do que um [diagnóstico de CRO](/#diagnostico) entrega.
+Se a quebra aparecer numa etapa do funil e não na média, o [estudo sobre funil por dispositivo](/conversao-checkout-mobile-funil-por-dispositivo.html) mostra como segmentar etapa por etapa. Esse cruzamento faz parte do que um [diagnóstico de CRO](/#diagnostico) entrega. Painel bom não corrige a loja sozinho; para a parte das correções, existe a [consultoria de e-commerce](/consultoria-de-ecommerce/).
 
 ## O que ainda não sabemos
 

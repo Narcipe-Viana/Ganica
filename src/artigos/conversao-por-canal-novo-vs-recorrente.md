@@ -99,7 +99,7 @@ A diferença entre os dois últimos está no escopo, ou seja, no que a dimensão
 
 ## Como separar novos de recorrentes por canal no GA4?
 
-Para separar novos de recorrentes por canal no GA4, use uma exploração no formato livre, que é a tela de Explorar em que você monta a sua própria tabela, com a dimensão de novo e recorrente e as dimensões de canal com o escopo certo. Segundo a [página do criador de segmentos](https://support.google.com/analytics/answer/9304353?hl=en), segmento de usuário é um subconjunto de usuários e segmento de sessão, um subconjunto das sessões; dá para criar até dez segmentos por exploração e aplicar até quatro de cada vez numa mesma técnica.
+Para separar novos de recorrentes por canal no GA4, use uma exploração no formato livre, que é a tela de Explorar em que você monta a sua própria tabela, com a dimensão de novo e recorrente e as dimensões de canal com o escopo certo. Segundo a [página do criador de segmentos](https://support.google.com/analytics/answer/9304353?hl=en), segmento de usuário é um subconjunto de usuários e segmento de sessão, um subconjunto das sessões; dá para criar até dez segmentos por exploração e aplicar até quatro de cada vez numa mesma técnica. Quem repete essa leitura toda semana pode montar a mesma separação num [painel do Looker Studio](/looker-studio-campos-calculados-cro.html).
 
 A recomendação da Ganica para separar novo de recorrente por canal:
 
@@ -154,4 +154,4 @@ Três combinados valem mais que o ajuste na plataforma de mídia:
 
 Não sabemos qual seria o ranking de canais da loja analisada com uma identificação perfeita das pessoas. Também não sabemos quanto do mérito de cada canal vem de visitas anteriores: o modelo de atribuição, que é a regra que decide qual canal recebe o crédito da venda, não enxerga todas elas. O caso é de um e-commerce, com os limites de cookie descritos acima, e a ordem de grandeza muda de loja para loja. Por isso o estudo não diz qual canal merece mais verba: diz que a decisão não pode sair de uma média que soma quem nunca esteve na loja e quem já é cliente. O número de recompra citado aqui vem da divulgação da própria entidade que fez a pesquisa, mas sem o relatório completo com as tabelas: ele serve de contexto de mercado, não de medida da sua loja.
 
-Se o seu relatório ainda mostra uma linha por canal, com um número só, esse é um dos primeiros cortes que um [diagnóstico de CRO](/#diagnostico), o trabalho de aumentar a parte das visitas que termina em compra, refaz.
+Se o seu relatório ainda mostra uma linha por canal, com um número só, esse é um dos primeiros cortes que um [diagnóstico de CRO](/#diagnostico), o trabalho de aumentar a parte das visitas que termina em compra, refaz. Essa separação por canal é uma das leituras de uma [consultoria de CRO](/consultoria-de-ecommerce/).

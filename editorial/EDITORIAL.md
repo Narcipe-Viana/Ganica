@@ -131,7 +131,10 @@ Campos do front matter (os mesmos do formulário no Pages CMS): ver `src/artigos
    - a leitura da Ganica (o que a evidência realmente mostra);
    - o que fazer na prática (passos concretos);
    - o que ainda não sabemos / limites da análise.
-   - Pelo menos **1 link para `/#diagnostico`** e, quando houver, link para outro estudo relacionado.
+   - Pelo menos **1 link para `/#diagnostico`**.
+   - **1 link para `/consultoria-de-ecommerce/`** no corpo, numa frase ligada ao assunto do estudo
+     (obrigatório; o QA bloqueia). Ver "Links internos" no fim da seção 7.
+   - **Links para outros estudos** no corpo, onde o assunto pede.
    - Pelo menos uma tabela **ou** uma citação de destaque (`> frase`), quando fizer sentido.
    - Tabela em Markdown; uma linha em itálico logo abaixo da tabela vira a legenda (fonte da tabela).
 7. `faq`: 3 a 5 perguntas reais que alguém digitaria no Google, com respostas de 2 a 4 frases.
@@ -212,11 +215,18 @@ de `.qa/` do artigo em 390px antes de publicar: tabela legível, títulos sem qu
   A exceção é a home (pedido do Narcipe, 23/12/2026): a FAQ geral de CRO fica em `src/_data/faqHome.json`, que gera a
   seção visível e a FAQPage juntas. O Google não exibe mais o resultado expandido de FAQ desde 07/05/2026.
 
-**Tema e links internos (28/12/2026)**
+**Tema e links internos (28/12/2026, pedido do Narcipe)**
 - Todo estudo leva no front matter `tema: checkout`, `tema: mensuracao` ou `tema: conversao`. O fim da
-  página monta sozinho os links para o guia do tema, três estudos vizinhos e a consultoria
-  (guias em `src/_data/temas.json`).
-- No corpo, quando couber na frase, linkar também o guia do tema.
+  página monta sozinho os links para o guia do tema e três estudos vizinhos (guias em
+  `src/_data/temas.json`).
+- **Links no texto valem mais que o bloco do fim.** Ligue o estudo a outros (em geral de 1 a 4) sobre
+  palavras que já fazem sentido na frase, ou com uma frase curta que continue o raciocínio do
+  parágrafo. Quando couber, um deles é o guia do tema. Melhor um link a menos do que um link forçado.
+- **Consultoria:** todo estudo tem 1 link no corpo para `/consultoria-de-ecommerce/`, de preferência
+  no fechamento, junto do convite ao diagnóstico. A frase e o texto do link são próprios do assunto
+  daquele estudo: não repita a frase de outro e não atribua à página o que ela não diz.
+- **Estudo novo também recebe link:** ao publicar, inclua um link para ele no texto de pelo menos um
+  estudo antigo do mesmo assunto, onde couber na frase. Não mude o `updated` do antigo só por isso.
 
 ## 8. GEO: escrever para ser citado por IA (ChatGPT, Gemini, AI Overviews/AI Mode, Perplexity, Claude)
 

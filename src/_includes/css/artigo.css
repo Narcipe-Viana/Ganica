@@ -227,8 +227,6 @@
   .trilha li a{ color:var(--teal); text-decoration:underline; text-underline-offset:3px; }
   .trilha li a:hover{ color:var(--ink); }
   .trilha-guia span{ display:block; font-size:.75rem; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); font-weight:600; margin-bottom:3px; }
-  .trilha-consultoria{ margin-top:16px; color:var(--body); }
-  .trilha-consultoria a{ color:var(--teal); text-decoration:underline; text-underline-offset:3px; }
   @media (max-width:640px){ .trilha-caixa{ padding:24px 20px; } }
 
   /* ---------- Sobre (autor) ---------- */

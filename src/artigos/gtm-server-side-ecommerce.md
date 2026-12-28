@@ -159,7 +159,7 @@ Para implantar sem perder dados, mude uma ferramenta por vez e compare o caminho
 7. **Ao incluir a API de Conversões da Meta, envie o mesmo identificador e o mesmo nome de evento** no pixel e no servidor, para a Meta juntar os dois.
 8. **Só então desligue o envio antigo** de cada ferramenta, registrando a data da mudança para não comparar períodos medidos de jeitos diferentes.
 
-Cada passo desses pode ser conferido num [diagnóstico de CRO](/#diagnostico) (otimização da taxa de conversão), que começa justamente pela confiança no dado.
+Cada passo desses pode ser conferido num [diagnóstico de CRO](/#diagnostico) (otimização da taxa de conversão), que começa justamente pela confiança no dado. A decisão sobre arquitetura fica mais simples dentro de uma [consultoria de e-commerce](/consultoria-de-ecommerce/) que começa pela medição.
 
 ## Quem implementa server-side tagging e o que pedir?
 

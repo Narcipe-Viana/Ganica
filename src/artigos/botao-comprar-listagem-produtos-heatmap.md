@@ -108,9 +108,9 @@ Essa é uma explicação mais estreita, e por isso mais útil, do que "grandes s
 
 Se o clique vai para onde está a próxima decisão pendente, a pergunta certa para qualquer loja não é "meu CTA está no lugar certo", é: o que o meu visitante ainda precisa resolver antes de estar pronto para comprar? E a minha listagem está ajudando ele a resolver isso, ou está competindo com isso por atenção?
 
-Para catálogo de alta intenção já definida (comprador que sabe o que procura, típico de compra técnica), isso aponta para investir em busca e filtro antes de investir em vitrine promocional. Para catálogo com variação obrigatória, aponta para deixar a decisão de variante mais clara e mais rápida já dentro da listagem, em vez de assumir que o problema está no botão. Para catálogo de baixa consideração e alto volume (o único contexto em que a evidência favorece o ATC direto), vale testar compra rápida, com o mesmo cuidado estatístico que qualquer outro teste exige.
+Para catálogo de alta intenção já definida (comprador que sabe o que procura, típico de compra técnica), isso aponta para investir em [busca e filtro](/busca-interna-termo-mais-buscado-nao-vende.html) antes de investir em vitrine promocional. Para catálogo com variação obrigatória, aponta para deixar a decisão de variante mais clara e mais rápida já dentro da listagem, em vez de assumir que o problema está no botão. Para catálogo de baixa consideração e alto volume (o único contexto em que a evidência favorece o ATC direto), vale testar compra rápida, com o mesmo cuidado estatístico que qualquer outro teste exige.
 
-Nenhuma dessas três é uma prescrição fechada. São hipóteses, priorizadas pela evidência que já temos, prontas para virar teste. É esse tipo de leitura, aplicada aos dados reais da sua própria operação, que estrutura um [diagnóstico de CRO](/#diagnostico) feito de verdade.
+Nenhuma dessas três é uma prescrição fechada. São hipóteses, priorizadas pela evidência que já temos, prontas para virar teste. É esse tipo de leitura, aplicada aos dados reais da sua própria operação, que estrutura um [diagnóstico de CRO](/#diagnostico) feito de verdade. E, para entender como hipóteses assim entram numa lista de prioridades, conheça a [consultoria de CRO da Ganica](/consultoria-de-ecommerce/).
 
 ## O que ainda não sabemos
 

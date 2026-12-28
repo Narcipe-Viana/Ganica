@@ -279,6 +279,12 @@ def checar_estrutura(foco=None):
         links_internos = [l for l in re.findall(r"\]\((/[^)]*)\)|href=\"(/[^\"]*)\"", corpo)]
         if not links_internos:
             erro(url, "corpo sem nenhum link interno (diagnóstico, outro estudo)")
+        destinos = [a or b for a, b in links_internos]
+        if not any(d.split("#")[0] == "/consultoria-de-ecommerce/" for d in destinos):
+            erro(url, "corpo sem link para /consultoria-de-ecommerce/ (EDITORIAL.md, Tema e links internos)")
+        proprio = f"/{fm.get('slug')}.html"
+        if not any(d.split("#")[0].endswith(".html") and d.split("#")[0] != proprio for d in destinos):
+            aviso(url, "corpo sem link para outro estudo")
         headline = None
         for bloco in ex.jsonld:
             try:

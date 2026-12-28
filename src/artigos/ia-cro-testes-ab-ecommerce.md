@@ -137,7 +137,7 @@ A loja usa IA no CRO com o tráfego que tem quando começa pela conta e deixa a 
 5. **Limite o número de versões.** Use a IA para criar muitas ideias e escolha uma ou duas para ir ao ar. Cada versão a mais aumenta o tempo do teste.
 6. **Defina antes e registre depois.** Hipótese, métrica principal, amostra e regra de parada ficam escritas antes do início; o aprendizado, inclusive dos testes sem vencedor, fica registrado para a próxima rodada.
 
-Se a loja ainda não tem tráfego para nenhum teste, o caminho é o mesmo dos passos 2 e 3, com medição por etapa do funil: medir o antes e depois de cada conserto, por semanas comparáveis, e acompanhar a etapa que mudou (por exemplo, quem passa da entrega para o pagamento) além da venda final. Uma [análise de onde a sua loja perde venda](/#diagnostico) é um bom ponto de partida.
+Se a loja ainda não tem tráfego para nenhum teste, o caminho é o mesmo dos passos 2 e 3, com medição por etapa do funil: medir o antes e depois de cada conserto, por semanas comparáveis, e acompanhar a etapa que mudou (por exemplo, quem passa da entrega para o pagamento) além da venda final. Uma [análise de onde a sua loja perde venda](/#diagnostico) é um bom ponto de partida. Quem não tem tráfego para testar precisa decidir com outras evidências, e é aí que uma [consultoria de CRO](/consultoria-de-ecommerce/) ajuda.
 
 ## O que ainda não sabemos sobre IA no CRO?
 

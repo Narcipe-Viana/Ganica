@@ -83,13 +83,13 @@ Os números mostram claramente qual das duas pesou mais:
 </div>
 <p class="table-caption">Fonte: Abiacom (2020–2025). Cálculo de receita por comprador: análise original da Ganica.</p>
 
-A base de compradores cresceu 22,4% em cinco anos: um crescimento real, mas modesto perto do resto. Já a receita gerada por cada comprador mais que dobrou essa taxa, subindo 52,2%. E essa receita por comprador maior vem de dois efeitos que se somam: cada comprador está fazendo mais pedidos por ano (de 3,9 para 4,7, um aumento de 19,2%) e pagando mais por pedido (ticket médio subindo 27,8%).
+A base de compradores cresceu 22,4% em cinco anos: um crescimento real, mas modesto perto do resto. Já a receita gerada por cada comprador mais que dobrou essa taxa, subindo 52,2%. E essa receita por comprador maior vem de dois efeitos que se somam: cada comprador está fazendo mais pedidos por ano (de 3,9 para 4,7, um aumento de 19,2%) e pagando mais por pedido (ticket médio subindo 27,8%). Do lado do valor por pedido, uma das alavancas é a [régua de frete grátis](/frete-gratis-valor-minimo-ecommerce.html).
 
 Em outras palavras: o e-commerce brasileiro não está crescendo principalmente porque está convertendo gente nova ao comércio digital. Está crescendo porque quem já compra online está comprando mais vezes e gastando mais por compra.
 
 ## O que isso muda para quem vende online
 
-Essa distinção tem uma consequência prática direta. Se a maior parte do crescimento do setor vem de extrair mais valor de quem já compra, e não de trazer compradores inéditos, o retorno marginal de investir em otimizar a experiência de quem já chega ao site tende a ser maior do que o retorno marginal de investir só em atrair mais tráfego novo.
+Essa distinção tem uma consequência prática direta. Se a maior parte do crescimento do setor vem de extrair mais valor de quem já compra, e não de trazer compradores inéditos, o retorno marginal de investir em otimizar a experiência de quem já chega ao site tende a ser maior do que o retorno marginal de investir só em [atrair mais tráfego novo](/investir-em-cro-ecommerce.html).
 
 Isso não significa parar de investir em aquisição. Significa que uma loja que aumenta tráfego pago sem trabalhar conversão, ticket médio e frequência de recompra está remando contra a maré do próprio mercado em que está inserida: está tentando crescer pela via que cresce mais devagar, enquanto ignora a via que está puxando a maior parte da expansão do setor.
 
@@ -121,4 +121,4 @@ Esses dados descrevem o comportamento agregado do mercado, mas não respondem a 
 
 É esse o motivo de estarmos conduzindo, em paralelo, um levantamento próprio de auditoria em lojas brasileiras, cobrindo performance técnica, implementação de tracking (GTM/GA4) e fricção de funil, para publicar como continuação natural desta análise.
 
-Se você quer saber, antes da Black Friday, o que especificamente está limitando a conversão da sua loja, esse é exatamente o escopo do nosso [diagnóstico de CRO](/#diagnostico).
+Se você quer saber, antes da Black Friday, o que especificamente está limitando a conversão da sua loja, esse é exatamente o escopo do nosso [diagnóstico de CRO](/#diagnostico). Receita por comprador e conversão são justamente duas frentes de uma [consultoria de e-commerce com foco em CRO](/consultoria-de-ecommerce/).

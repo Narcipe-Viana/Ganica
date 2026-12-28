@@ -301,7 +301,7 @@ O jeito mais seguro de adotar o PostHog é um piloto curto, numa jornada só, co
 7. **Faça investigações reais** e registre as consultas, as evidências, as hipóteses e as decisões.
 8. **Avalie o valor gerado**, o esforço de manutenção, o custo e a adoção pela equipe antes de expandir.
 
-Esse roteiro conversa com o processo de [diagnóstico da taxa de conversão](/taxa-de-conversao-ecommerce.html): o PostHog é a ferramenta que acelera as etapas de investigar e medir. Para desenhar a mensuração e o piloto da sua loja, um [diagnóstico com a Ganica](/#diagnostico) parte das perguntas da sua operação.
+Esse roteiro conversa com o processo de [diagnóstico da taxa de conversão](/taxa-de-conversao-ecommerce.html): o PostHog é a ferramenta que acelera as etapas de investigar e medir. Para desenhar a mensuração e o piloto da sua loja, um [diagnóstico com a Ganica](/#diagnostico) parte das perguntas da sua operação. Para transformar o que o piloto mostrar em uma lista de correções, há a [consultoria de e-commerce](/consultoria-de-ecommerce/).
 
 ## O que ainda não sabemos
 
