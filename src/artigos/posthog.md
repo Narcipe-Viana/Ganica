@@ -13,6 +13,7 @@ rascunho: false
 breadcrumb: PostHog no e-commerce
 secao: E-commerce
 card_kicker: "Técnico · PostHog"
+tema: mensuracao
 card_destaque: "Funil, gravação e IA no mesmo lugar"
 card_titulo: "PostHog no e-commerce: como transformar dados de comportamento em decisões de conversão."
 card_resumo: "O guia prático para usar o PostHog numa loja: o que instrumentar, como sair do funil para a gravação de sessão, como consultar os dados com Claude ou ChatGPT por MCP e quando ele complementa o GA4."

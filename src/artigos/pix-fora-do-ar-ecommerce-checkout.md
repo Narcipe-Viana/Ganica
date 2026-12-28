@@ -12,6 +12,7 @@ rascunho: false
 breadcrumb: Pix fora do ar no e-commerce
 secao: E-commerce
 card_kicker: "Tendência · Pagamentos"
+tema: checkout
 card_destaque: "Pix: 42% do valor do e-commerce em 2025"
 card_titulo: "Pix fora do ar: o que o seu e-commerce perde e como preparar o checkout."
 card_resumo: "As buscas por falhas do Pix estão em alta no Google Trends. Mostramos como a falha aparece nos dados da loja e o que muda no checkout antes da Black Friday."

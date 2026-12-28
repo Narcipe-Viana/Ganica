@@ -12,6 +12,7 @@ rascunho: false
 breadcrumb: Lançamento do GTA 6
 secao: E-commerce
 card_kicker: "CRO · Lançamentos"
+tema: conversao
 card_destaque: "Produto sem substituto não é modelo"
 card_titulo: "O lançamento do GTA 6 não é aula para a sua loja: o que as buscas no Brasil mostram."
 card_resumo: "A Rockstar adiou, mostrou pouco e vendeu milhões antes da estreia. Com dados do Google Trends e dos resultados da Take-Two, a Ganica mostra por que isso não serve de modelo para quem tem concorrente e o que serve."

@@ -1,0 +1,14 @@
+{
+  "checkout": {
+    "nome": "Checkout e pagamento",
+    "guia": "conversao-checkout-mobile-funil-por-dispositivo"
+  },
+  "mensuracao": {
+    "nome": "Mensuração e dados",
+    "guia": "auditoria-rastreamento-ga4-gtm-ecommerce"
+  },
+  "conversao": {
+    "nome": "Conversão",
+    "guia": "taxa-de-conversao-ecommerce"
+  }
+}

@@ -12,6 +12,7 @@ rascunho: false
 breadcrumb: Investir em CRO
 secao: E-commerce
 card_kicker: "CRO · Investimento"
+tema: conversao
 card_destaque: "57% dos lojistas citam a baixa conversão como maior desafio"
 card_titulo: "Investir em tráfego e marca sem investir em CRO: o erro que encarece cada venda."
 card_resumo: "Os lojistas brasileiros apontam a baixa conversão como o maior desafio, mas planejam 2026 com foco em redes sociais, anúncios e influenciadores. Mostramos o que essa ordem custa e como começar a analisar o site e quem de fato compra."

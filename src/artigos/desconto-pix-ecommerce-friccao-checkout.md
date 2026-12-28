@@ -12,6 +12,7 @@ rascunho: false
 breadcrumb: Desconto no Pix
 secao: E-commerce
 card_kicker: "CRO · Pagamentos"
+tema: checkout
 card_destaque: "Pix: 42% do valor do e-commerce brasileiro em 2025"
 card_titulo: "Desconto no Pix: quando ele reduz a fricção do checkout, e não só a margem."
 card_resumo: "O desconto no Pix leva o cliente para outro caminho de pagamento, com outras etapas e outros riscos. Mostramos o que diz a lei, como montar a escada de desconto e como medir se ela compensa na sua loja."

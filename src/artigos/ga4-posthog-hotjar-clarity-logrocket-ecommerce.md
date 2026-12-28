@@ -12,6 +12,7 @@ rascunho: false
 breadcrumb: Ferramentas de analytics
 secao: E-commerce
 card_kicker: "Técnico · Ferramentas de dados"
+tema: mensuracao
 card_destaque: "Primeiro a pergunta, depois a ferramenta"
 card_titulo: "GA4, PostHog, Hotjar, Clarity ou LogRocket: qual ferramenta responde qual pergunta do seu e-commerce."
 card_resumo: "Um guia para escolher ferramentas de analytics pela dúvida do negócio, e não pela lista de recursos, com os limites dos planos gratuitos conferidos na documentação oficial em novembro de 2026."

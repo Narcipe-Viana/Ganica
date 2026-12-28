@@ -12,6 +12,7 @@ usa_dado_cliente: true
 breadcrumb: Case de checkout mobile
 secao: E-commerce
 card_kicker: "Case · Checkout mobile"
+tema: checkout
 card_destaque: "Conversão do checkout mobile quase dobrou"
 card_titulo: "Case de CRO: como o checkout mobile quase dobrou a conversão sem um real a mais em mídia."
 card_resumo: "Um e-commerce perdia a maior parte das vendas no último passo do checkout no celular. Mostramos o diagnóstico, a correção, como ela foi liberada aos poucos e o que os números mostraram."

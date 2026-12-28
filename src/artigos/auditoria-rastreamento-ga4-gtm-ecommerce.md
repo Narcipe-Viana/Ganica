@@ -12,6 +12,7 @@ rascunho: false
 breadcrumb: Auditoria de rastreamento
 secao: E-commerce
 card_kicker: "Técnico · Rastreamento"
+tema: mensuracao
 card_destaque: "Primeiro o dado, depois a conclusão"
 card_titulo: "Auditoria de rastreamento no e-commerce: o checklist antes de confiar no GA4."
 card_resumo: "Como achar evento duplicado no Tag Manager, conferir as compras do GA4 contra os pedidos da loja e separar erro de medição de diferença normal, com cada comportamento das ferramentas conferido na documentação oficial do Google."

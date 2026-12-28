@@ -12,6 +12,7 @@ rascunho: false
 breadcrumb: IA conectada ao GA4
 secao: E-commerce
 card_kicker: "IA · Análise de dados"
+tema: mensuracao
 card_destaque: "17% das empresas com 10 ou mais pessoas usaram IA em 2025, segundo o Cetic.br"
 card_titulo: "IA conectada ao GA4: antes de perguntar sobre vendas, confira se o dado responde"
 card_resumo: "A partir de um artigo da CXL sobre perguntas a uma IA ligada ao Google Analytics, mostramos o que muda para um e-commerce brasileiro: as perguntas sobre dinheiro, a conferência da compra e os cuidados com a LGPD."

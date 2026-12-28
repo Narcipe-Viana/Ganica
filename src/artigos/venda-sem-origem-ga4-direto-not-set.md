@@ -12,6 +12,7 @@ rascunho: false
 breadcrumb: Venda sem origem no GA4
 secao: E-commerce
 card_kicker: "Técnico · Rastreamento"
+tema: mensuracao
 card_destaque: "Origem antes de verba"
 card_titulo: "Venda sem origem no GA4: por que a compra aparece como Direto ou (not set)."
 card_resumo: "O que significam Direto, Não atribuído e (not set), como o gateway de pagamento, o link sem UTM e a tag fora de ordem tiram a origem da venda, e a ordem para corrigir, com cada ponto conferido na documentação do Google."

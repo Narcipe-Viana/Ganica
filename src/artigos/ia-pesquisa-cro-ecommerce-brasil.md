@@ -12,6 +12,7 @@ rascunho: false
 breadcrumb: IA na pesquisa de CRO
 secao: E-commerce
 card_kicker: "IA · Pesquisa de CRO"
+tema: conversao
 card_destaque: "72% dos lojistas da Nuvemshop usam IA"
 card_titulo: "A IA já escreve a sua loja. Falta usá-la para ouvir o seu cliente."
 card_resumo: "Os lojistas da Nuvemshop usam IA sobretudo no catálogo e querem levá-la ao marketing em 2026. Partimos de um método publicado pela CXL e de dados do Brasil para mostrar onde a IA ajuda a entender o cliente, e onde ela não deve decidir sozinha."

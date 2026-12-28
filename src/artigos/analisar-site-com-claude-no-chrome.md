@@ -13,6 +13,7 @@ usa_dado_cliente: false
 breadcrumb: Analisar o site com o Claude
 secao: E-commerce
 card_kicker: "IA · Análise de site"
+tema: mensuracao
 card_destaque: "No nosso teste, só 5 das 29 requisições eram do site"
 card_titulo: "Como analisar o seu site com o Claude no Chrome e sair com hipóteses, não com palpites"
 card_resumo: "Um guia para colocar o Claude dentro do navegador, percorrer a sua loja como um cliente e transformar o que ele vê em hipóteses que dá para medir. Com comandos prontos e as armadilhas que achamos ao testar no nosso site."

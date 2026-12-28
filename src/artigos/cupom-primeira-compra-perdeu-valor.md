@@ -12,6 +12,7 @@ rascunho: false
 breadcrumb: Cupom de primeira compra
 secao: E-commerce
 card_kicker: "CRO · Promoções"
+tema: checkout
 card_destaque: "Metade dos consumidores diz não saber quais promoções valem a pena (Google e Offerwise)"
 card_titulo: "Cupom de primeira compra: por que ele perde o valor quando a promoção é para todos."
 card_resumo: "Quando a promoção aberta a todos empata ou supera o cupom de boas-vindas, o benefício exclusivo deixa de existir. Mostramos como auditar as promoções ativas e montar uma hierarquia que o cliente entende."

@@ -12,6 +12,7 @@ rascunho: false
 breadcrumb: Gravação de sessão e LGPD
 secao: E-commerce
 card_kicker: "Técnico · Privacidade de dados"
+tema: mensuracao
 card_destaque: "Máscara depois do envio não existe"
 card_titulo: "Gravação de sessão e LGPD: o que mascarar, o que não gravar e como provar que fez."
 card_resumo: "O que Clarity, Hotjar, PostHog e LogRocket escondem por padrão, quais áreas da loja ficam fora da gravação e quais registros mostram que a configuração foi feita, conferidos na documentação oficial em novembro de 2026."

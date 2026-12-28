@@ -1,16 +1,17 @@
 ---
 title: "PostHog, GA4 e BigQuery no e-commerce: o que integrar e como evitar número errado"
-seo_title: "Integrar PostHog e BigQuery: guia para e-commerce"
+seo_title: "Como conectar o PostHog ao BigQuery: guia para e-commerce"
 og_title: "PostHog, GA4 e BigQuery: como integrar os dados de um e-commerce"
-description: "Como integrar PostHog e BigQuery num e-commerce com GA4: os caminhos, os cuidados que evitam número errado e onde a IA entra de verdade na análise."
+description: "Como conectar o PostHog ao BigQuery num e-commerce com GA4: o passo a passo, os cuidados que evitam número errado e onde a IA entra na análise."
 twitter_description: "PostHog para o BigQuery, BigQuery para o PostHog, GA4 no meio. O que cada integração resolve, o que ela quebra e onde a IA ajuda."
 slug: integrar-posthog-bigquery-ecommerce
 date: '2026-11-03'
-updated: 2026-11-04
+updated: 2026-12-28
 rascunho: false
 breadcrumb: Integrar PostHog e BigQuery
 secao: E-commerce
 card_kicker: "Técnico · Dados"
+tema: mensuracao
 card_destaque: "5 caminhos de integração, 1 chave em comum"
 card_titulo: "PostHog, GA4 e BigQuery no e-commerce: o que integrar e como evitar número errado."
 card_resumo: "Um guia técnico, conferido na documentação oficial, sobre como juntar comportamento, analytics e pedidos num só lugar sem gerar número errado, e como colocar IA em cima disso com segurança."
@@ -22,6 +23,7 @@ tags_artigo:
   - dados de e-commerce
 keywords:
   - integrar PostHog e BigQuery
+  - conectar PostHog ao BigQuery
   - PostHog BigQuery
   - GA4 BigQuery export
   - analytics para e-commerce
@@ -32,7 +34,7 @@ sobre:
   - Otimização de conversão (CRO)
   - Inteligência artificial
 imagem_og: ''
-resposta_curta: "As integrações úteis num e-commerce são cinco: PostHog para o BigQuery, BigQuery para o PostHog, GA4 para o BigQuery, painéis sobre o BigQuery e assistentes de IA por MCP. As que valem a pena primeiro são as duas exportações para o BigQuery. O que decide se o número presta é deduplicar eventos, tratar dados atrasados e usar o ID do pedido como chave comum."
+resposta_curta: "Para conectar o PostHog ao BigQuery, crie uma conta de serviço no Google Cloud, dê a ela acesso a um conjunto de dados e adicione o destino BigQuery no PostHog. Depois vem o que decide se o número presta: deduplicar eventos, tratar dados atrasados e usar o ID do pedido como chave comum."
 deck: "Juntar o comportamento do visitante, o analytics e os pedidos num só lugar é o que transforma dado em diagnóstico. Este guia mostra os caminhos possíveis e os cuidados técnicos, conferidos na documentação oficial, que evitam conclusões erradas."
 resumo:
   - "Existem **cinco caminhos** práticos para integrar PostHog, GA4 e BigQuery, e cada um resolve um problema diferente. Escolher pela direção do dado evita retrabalho."
@@ -49,7 +51,7 @@ faq:
     resposta: "Porque cada um conta de um jeito. Segundo o Google, o export do GA4 pode diferir da interface, que aplica processamento próprio; GA4 e PostHog instalados por script dependem do navegador do visitante, e a plataforma registra o pedido no servidor. Na leitura da Ganica, diferença pequena e estável é esperada, e diferença que muda de um dia para o outro pede investigação antes de qualquer conclusão."
   - pergunta: "É seguro conectar uma IA aos dados de analytics da loja?"
     resposta: "Pode ser, com os controles certos em cada ferramenta. Segundo o Google Cloud, o assistente deve ter identidade separada, e uma política de negação pode restringir `execute_sql`, a única ferramenta MCP do BigQuery que não é somente leitura. Segundo a documentação do PostHog, o modo só leitura é opcional e as chamadas devem ser revisadas antes de executar, por causa do risco de injeção de prompt. A recomendação da Ganica é manter dado pessoal fora do alcance do assistente."
-fontes: "Experiência da Ganica em projeto de e-commerce com PostHog e BigQuery (sem identificação da empresa). Documentação oficial do PostHog: Batch exports, BigQuery destination, Linking BigQuery as a source, Session replay privacy controls, Controlling data collection, Data storage, Events, Identifying users, Model Context Protocol (MCP), MCP FAQ, Data warehouse MCP e Pricing. Documentação oficial do Google: BigQuery Export, Set up BigQuery Export e BigQuery Export schema (Central de Ajuda do Google Analytics); Estimate and control costs, Query partitioned tables, sandbox, Use the BigQuery MCP server e release notes (Google Cloud). Lei 13.709/2018 (LGPD), arts. 5º, 7º e 33, e página da ANPD para titulares. Tudo consultado em novembro de 2026; recursos e preços dessas ferramentas mudam com frequência."
+fontes: "Experiência da Ganica em projeto de e-commerce com PostHog e BigQuery (sem identificação da empresa). Documentação oficial do PostHog: Batch exports, BigQuery destination, Linking BigQuery as a source, Session replay privacy controls, Controlling data collection, Data storage, Events, Identifying users, Model Context Protocol (MCP), MCP FAQ, Data warehouse MCP e Pricing. Documentação oficial do Google: BigQuery Export, Set up BigQuery Export e BigQuery Export schema (Central de Ajuda do Google Analytics); Estimate and control costs, Query partitioned tables, sandbox, Use the BigQuery MCP server e release notes (Google Cloud). Lei 13.709/2018 (LGPD), arts. 5º, 7º e 33, e página da ANPD para titulares. Consultado em novembro de 2026, com o passo a passo da exportação revisto em 28 de dezembro de 2026; recursos e preços dessas ferramentas mudam com frequência."
 fontes_urls:
   - "Batch exports, documentação do PostHog | https://posthog.com/docs/data-pipelines/batch-exports"
   - "BigQuery destination, documentação do PostHog | https://posthog.com/docs/data-pipelines/batch-exports/bigquery"
@@ -101,6 +103,20 @@ São cinco caminhos práticos: PostHog para o BigQuery, BigQuery para o PostHog,
 **BigQuery como fonte do PostHog.** O caminho inverso usa uma conta de serviço do Google Cloud com permissão de leitura e escrita num conjunto de dados. A [documentação do PostHog](https://posthog.com/docs/data-pipelines/sources/bigquery) alerta que o teste de conexão só valida a leitura, de modo que uma permissão de escrita faltando passa no teste e falha na primeira sincronização. A mesma documentação informa que o modo sandbox do BigQuery não é suportado nesse caminho.
 
 **GA4 para o BigQuery.** Segundo a [Central de Ajuda do Google Analytics](https://support.google.com/analytics/answer/9358801), a exportação diária traz o dado bruto do dia anterior, sem horário garantido, e propriedades padrão têm limite de 1 milhão de eventos por dia. Se a propriedade passa desse limite de forma consistente, o Google avisa que a exportação diária é pausada e que os dias anteriores não são reprocessados. Segundo o Google, a exportação em streaming entrega o dia corrente em minutos, sem garantia de completude, por 0,05 dólar adicional por GB.
+
+## Como conectar o PostHog ao BigQuery, passo a passo?
+
+Para conectar o PostHog ao BigQuery, prepare o acesso no Google Cloud e depois crie o destino no PostHog. O caminho abaixo segue a [documentação do PostHog para o destino BigQuery](https://posthog.com/docs/data-pipelines/batch-exports/bigquery), que detalha cada permissão. Os nomes de telas e papéis estão em inglês, como aparecem nas ferramentas.
+
+1. **Crie uma conta de serviço** no seu projeto do Google Cloud. É a identidade que o PostHog vai usar para gravar os dados.
+2. **Crie ou escolha o conjunto de dados** (dataset) no BigQuery que vai receber os eventos.
+3. **Dê as permissões.** A conta precisa do papel BigQuery Job User no projeto e de BigQuery Data Editor no conjunto de dados. Quem preferir um acesso mais restrito encontra a lista de permissões avulsas na documentação.
+4. **Libere o acesso do PostHog à conta.** No método recomendado, sem arquivo de chave, escreva `posthog:{organization_id}` na descrição da sua conta de serviço, trocando pelo ID da sua organização no PostHog. Depois dê a `posthog-batch-exports@posthog-external.iam.gserviceaccount.com` os papéis Service Account Token Creator e Service Account Viewer sobre essa conta. A chave em JSON também funciona, mas a documentação não a recomenda.
+5. **Crie o destino no PostHog**, em Data management, Destinations, New destination, BigQuery.
+6. **Preencha os dados**: Table ID (só o nome da tabela), Dataset ID, o e-mail da conta de serviço e o Project ID. Se quiser as propriedades em JSON, marque a opção de colunas JSON.
+7. **Clique em Create.** A primeira exportação roda no começo do próximo período. Confira no BigQuery se as linhas chegaram antes de montar qualquer relatório.
+
+Se o que você precisa é o caminho inverso, levar tabelas do BigQuery para dentro do PostHog, a configuração é outra e está descrita acima, em BigQuery como fonte.
 
 ## O que fizemos num projeto real com PostHog e BigQuery?
 
@@ -168,7 +184,7 @@ A recomendação da Ganica é começar pela pergunta de negócio, não pela ferr
 1. **Escreva as três perguntas** que hoje ninguém consegue responder. Por exemplo: quanto o GA4 está deixando de registrar.
 2. **Audite o rastreamento** antes de exportar qualquer coisa.
 3. **Ative a exportação do GA4 para o BigQuery**, que é nativa e, [segundo o Google](https://support.google.com/analytics/answer/9823238), começa a enviar dados em até 24 horas depois do vínculo. Confira antes se a propriedade cabe no limite diário.
-4. **Configure a exportação do PostHog** com as colunas de propriedades em JSON e frequência compatível com o uso.
+4. **Configure a exportação do PostHog**, pelo passo a passo acima, com frequência compatível com o uso.
 5. **Leve os pedidos da loja para o BigQuery** e garanta o ID do pedido nos eventos de compra das duas ferramentas.
 6. **Monte a camada tratada**, com deduplicação, janela para dados atrasados e sem dados pessoais diretos.
 7. **Só então conecte painéis e IA**, com acesso só de leitura às tabelas tratadas.

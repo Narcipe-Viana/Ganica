@@ -13,6 +13,7 @@ usa_dado_cliente: false
 breadcrumb: Antifraude e conversão
 secao: E-commerce
 card_kicker: "CRO · Pagamentos"
+tema: checkout
 card_destaque: "Risco de fraude: de 1,2% a 3,2% dos pedidos em três categorias (Serasa, 2025)"
 card_titulo: "Antifraude e conversão: quando a segurança do pagamento faz o cliente desistir."
 card_resumo: "A fraude é uma fatia pequena dos pedidos, mas a verificação no meio do pagamento recai sobre todos. Mostramos onde ela vira abandono, o que o decreto do comércio eletrônico pede e como medir na sua loja."

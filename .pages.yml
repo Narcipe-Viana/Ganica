@@ -124,6 +124,11 @@ content:
       - name: card_kicker
         label: "Card: categoria (ex. \"CRO · Heatmap real\")"
         type: string
+      - name: tema
+        label: "Tema (define os links do fim do estudo)"
+        type: select
+        options:
+          values: [checkout, mensuracao, conversao]
       - name: card_destaque
         label: "Card: dado em destaque (selo)"
         type: string

@@ -212,6 +212,12 @@ de `.qa/` do artigo em 390px antes de publicar: tabela legível, títulos sem qu
   A exceção é a home (pedido do Narcipe, 23/12/2026): a FAQ geral de CRO fica em `src/_data/faqHome.json`, que gera a
   seção visível e a FAQPage juntas. O Google não exibe mais o resultado expandido de FAQ desde 07/05/2026.
 
+**Tema e links internos (28/12/2026)**
+- Todo estudo leva no front matter `tema: checkout`, `tema: mensuracao` ou `tema: conversao`. O fim da
+  página monta sozinho os links para o guia do tema, três estudos vizinhos e a consultoria
+  (guias em `src/_data/temas.json`).
+- No corpo, quando couber na frase, linkar também o guia do tema.
+
 ## 8. GEO: escrever para ser citado por IA (ChatGPT, Gemini, AI Overviews/AI Mode, Perplexity, Claude)
 
 Motores de resposta não leem o artigo inteiro: eles recortam **trechos** que respondem bem a uma

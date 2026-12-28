@@ -13,6 +13,7 @@ usa_dado_cliente: true
 breadcrumb: Busca interna no e-commerce
 secao: E-commerce
 card_kicker: "CRO · Busca interna"
+tema: conversao
 card_destaque: "Muita busca, pouca compra"
 card_titulo: "Busca interna no e-commerce: o termo mais buscado nem sempre é o que mais vende."
 card_resumo: "Como comparar a fatia de buscas internas com a fatia de compras de cada categoria, o que a pesquisa sobre excesso de opções diz de verdade e o que mudar na página quando o interesse não vira venda."

@@ -12,6 +12,7 @@ rascunho: false
 breadcrumb: Aparecer no ChatGPT
 secao: E-commerce
 card_kicker: "IA · Busca com IA"
+tema: conversao
 card_destaque: "Reddit: de 3,8% para 0,5% das citações do ChatGPT em poucos dias"
 card_titulo: "Como aparecer no ChatGPT com a sua loja: seja a fonte dos seus próprios fatos"
 card_resumo: "A partir de uma análise da CXL sobre a queda do Reddit nas citações do ChatGPT e de dados do Brasil, mostramos o que a loja controla, o que não controla e como medir."

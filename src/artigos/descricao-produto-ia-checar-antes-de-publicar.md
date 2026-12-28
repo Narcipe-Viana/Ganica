@@ -12,6 +12,7 @@ rascunho: false
 breadcrumb: Descrição de produto com IA
 secao: E-commerce
 card_kicker: "IA · Conteúdo de produto"
+tema: conversao
 card_destaque: "O cadastro é a fonte da verdade"
 card_titulo: "Descrição de produto feita com IA: como checar antes de publicar na sua loja."
 card_resumo: "O método de checagem de texto de IA proposto pela CXL, o que ele não cobre no e-commerce, o que o Código de Defesa do Consumidor exige da oferta e os passos para conferir cada descrição contra o cadastro do produto."

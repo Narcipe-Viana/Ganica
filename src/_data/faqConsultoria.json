@@ -1,6 +1,10 @@
 {
   "perguntas": [
     {
+      "pergunta": "Qual a diferença entre consultoria de CRO e consultoria de e-commerce?",
+      "resposta": "A consultoria de e-commerce pode cuidar de qualquer parte do negócio, como abertura da loja, logística, parte fiscal ou mídia. A consultoria de CRO é uma especialidade dentro dela: parte das visitas que a loja já recebe, descobre onde a compra se perde e define o que corrigir primeiro. A Ganica trabalha com essa especialidade, com um [Diagnóstico de Conversão](/#diagnostico) como ponto de entrada."
+    },
+    {
       "pergunta": "Quanto custa uma consultoria de e-commerce?",
       "resposta": "O preço depende do escopo do trabalho e do tamanho da operação, por isso não existe uma tabela única no mercado. Na Ganica, o projeto tem escopo e prazo fechados, e o investimento é dimensionado pela receita mensal da loja. O valor é enviado depois de uma conversa inicial, sem mensalidade e sem cobrança por hora."
     },

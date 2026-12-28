@@ -287,6 +287,8 @@ def checar_estrutura(foco=None):
                         headline = item.get("headline")
             except Exception:
                 pass
+        if fm.get("tema") not in ("checkout", "mensuracao", "conversao"):
+            aviso(url, "sem tema (checkout, mensuracao ou conversao): o fim do estudo fica sem a trilha")
         if headline and ex.h1 and " ".join(headline.split()) != ex.h1[0]:
             erro(url, "headline do schema diferente do H1")
 

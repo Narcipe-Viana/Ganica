@@ -12,6 +12,7 @@ rascunho: false
 breadcrumb: Desconto de Black Friday
 secao: E-commerce
 card_kicker: "Tendência · Black Friday"
+tema: conversao
 card_destaque: "Procon-SP recomendou em 2025: desconto sobre o menor preço de 60 dias"
 card_titulo: "Como mostrar o desconto de Black Friday para o cliente acreditar."
 card_resumo: "O consumidor chega à página de produto já desconfiado e com o preço pesquisado. Mostramos de onde deve vir o preço anterior, o que os Procons orientam e como medir se o desconto convence."

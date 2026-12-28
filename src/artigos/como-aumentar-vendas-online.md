@@ -12,6 +12,7 @@ rascunho: false
 breadcrumb: Como aumentar as vendas online
 secao: E-commerce
 card_kicker: "Guia · Vendas online"
+tema: conversao
 card_destaque: "4 alavancas, 1 conta"
 card_titulo: "Como aumentar as vendas online? Descubra primeiro onde a sua loja perde venda."
 card_resumo: "Toda venda online é a multiplicação de quatro números: visitas, conversão, ticket médio e recompra. O guia mostra como achar o mais fraco na sua loja e o que fazer primeiro, do checkout ao WhatsApp."

@@ -12,6 +12,7 @@ rascunho: false
 breadcrumb: Rodapé de e-commerce
 secao: E-commerce
 card_kicker: "CRO · Confiança"
+tema: conversao
 card_destaque: "51% citam site pouco confiável ao desistir de pagar"
 card_titulo: "O que o rodapé de um e-commerce precisa ter? É ali que o cliente desconfiado confere a loja."
 card_resumo: "O rodapé não convence ninguém a comprar, mas é onde o visitante cético confere a loja. Reunimos o que a lei exige, o que a pesquisa mostra e o que muda em nichos como saúde."

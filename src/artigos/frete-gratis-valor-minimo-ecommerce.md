@@ -12,6 +12,7 @@ rascunho: false
 breadcrumb: Frete grátis com valor mínimo
 secao: E-commerce
 card_kicker: "CRO · Frete"
+tema: checkout
 card_destaque: "A régua é decisão de preço"
 card_titulo: "Frete grátis com valor mínimo: como definir a régua sem perder margem nem venda."
 card_resumo: "Por que o frete grátis sem valor mínimo ganhou buscas, o que as pesquisas brasileiras mostram sobre frete e desistência, e a conta para definir a régua da sua loja e medir se ela funciona."

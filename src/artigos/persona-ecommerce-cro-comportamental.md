@@ -10,6 +10,7 @@ updated: 2026-11-04
 breadcrumb: Persona comportamental
 secao: E-commerce
 card_kicker: CRO · Método
+tema: conversao
 card_destaque: Uma linha por persona no backlog
 card_titulo: Persona não é um avatar com nome e foto. É o mapa de quem trava em cada etapa do funil.
 card_resumo: A persona que serve para CRO não descreve gostos. Ela diz quem chega, o que precisa sentir para comprar e onde desiste, e por isso ordena o backlog.

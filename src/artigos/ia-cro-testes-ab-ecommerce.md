@@ -12,6 +12,7 @@ rascunho: false
 breadcrumb: IA no CRO
 secao: E-commerce
 card_kicker: "IA · Testes A/B"
+tema: conversao
 card_destaque: "Quatro versões no teste pelo menos dobram o tempo para chegar a uma resposta"
 card_titulo: "IA no CRO: a sua loja tem tráfego para testar tudo o que a IA cria?"
 card_resumo: "Partimos de uma análise da CXL sobre IA e CRO, fizemos a conta do tráfego que um teste exige e confrontamos com dados do Brasil para mostrar onde a IA rende mais numa loja virtual."

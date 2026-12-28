@@ -12,6 +12,7 @@ rascunho: false
 breadcrumb: Campos calculados no Looker Studio
 secao: E-commerce
 card_kicker: "Técnico · Looker Studio"
+tema: mensuracao
 card_destaque: "Região e faixa de horário em 2 campos"
 card_titulo: "Looker Studio para CRO: campos calculados que mostram o que o relatório do GA4 esconde."
 card_resumo: "Como transformar a lista de estados e as 24 horas do GA4 em região e faixa de horário com campos calculados, e como calcular a taxa de conversão sem somar o que não se soma."

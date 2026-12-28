@@ -1,19 +1,20 @@
 ---
-title: "Scripts de terceiros no GTM: como auditar o que roda na sua loja e quanto isso pesa"
-seo_title: "Auditoria do GTM: scripts de terceiros que pesam na sua loja"
-og_title: "Scripts de terceiros no GTM: o inventário que mostra o que a sua loja carrega"
-description: "Auditoria do GTM e de scripts de terceiros no e-commerce: como listar cada tag, medir o peso na velocidade e decidir o que manter, adiar ou remover."
+title: "Auditoria de GTM: como revisar as tags e os scripts de terceiros da sua loja"
+seo_title: "Auditoria de GTM: como revisar tags e scripts da sua loja"
+og_title: "Auditoria de GTM: o inventário que mostra o que a sua loja carrega"
+description: "Auditoria de GTM no e-commerce: como listar cada tag, conferir consentimento, acessos e versões, medir o peso dos scripts e decidir o que remover."
 twitter_description: "Tags se acumulam no Tag Manager e quase ninguém sabe o que cada uma faz. O método para auditar scripts de terceiros na loja, medir o custo em velocidade e decidir com dono e finalidade, conferido na documentação oficial em dezembro de 2026."
 slug: auditoria-scripts-terceiros-gtm-ecommerce
 date: '2026-12-08'
 hora: "06:57"
-updated: '2026-12-08'
+updated: '2026-12-28'
 rascunho: false
 breadcrumb: Scripts de terceiros no GTM
 secao: E-commerce
 card_kicker: "Técnico · Tag Manager"
+tema: mensuracao
 card_destaque: "Cada tag com dono, finalidade e custo"
-card_titulo: "Scripts de terceiros no GTM: como auditar o que roda na sua loja e quanto isso pesa."
+card_titulo: "Auditoria de GTM: como revisar as tags e os scripts de terceiros da sua loja."
 card_resumo: "Como montar o inventário das tags do Google Tag Manager, medir quanto cada script de terceiros pesa na velocidade da loja e decidir o que manter, adiar ou remover, com cada passo conferido na documentação oficial."
 tags_artigo:
   - Google Tag Manager
@@ -22,6 +23,8 @@ tags_artigo:
   - Core Web Vitals
   - LGPD
 keywords:
+  - auditoria GTM
+  - auditoria Google Tag Manager
   - auditoria GTM scripts de terceiros
   - tags GTM performance
   - tag HTML personalizado GTM
@@ -33,7 +36,7 @@ sobre:
   - Core Web Vitals
   - Otimização de conversão (CRO)
 imagem_og: ''
-resposta_curta: "Para auditar os scripts de terceiros no GTM, liste cada tag com dono, finalidade e momento de disparo, meça o peso de cada script bloqueando a solicitação no Chrome DevTools e comparando a página com e sem ele, e confira os dados de usuários reais no PageSpeed Insights. Tag sem dono ou sem uso é pausada e depois removida; a que fica deve disparar o mais tarde possível."
+resposta_curta: "Uma auditoria de GTM lista cada tag com dono, finalidade e momento de disparo, confere consentimento, acessos e versões do contêiner e mede o peso dos scripts de terceiros bloqueando um de cada vez no Chrome DevTools. Tag sem dono ou sem uso é pausada e depois removida; a que fica deve disparar o mais tarde possível."
 deck: "O Google Tag Manager facilita colocar código de terceiros na loja, e é justamente por isso que as tags se acumulam sem que ninguém saiba o que cada uma faz. Este guia mostra o método que a Ganica recomenda para listar, medir e decidir o destino de cada script, com cada comportamento das ferramentas conferido na documentação oficial em dezembro de 2026."
 resumo:
   - "Segundo o Web Almanac 2025, do HTTP Archive, **cerca de 9 em cada 10 páginas** da web carregam algum recurso de terceiros, com mediana de **79 solicitações de terceiros** por página no celular."
@@ -50,8 +53,11 @@ faq:
     resposta: "Sim. O Google documenta listas de permissão e de bloqueio que o código do site envia para a camada de dados antes de qualquer tag disparar, um ajuste feito pelo desenvolvedor e não no painel do GTM. Bloquear a classe `customScripts` impede tags que rodam código livre, inclusive a tag HTML personalizada, e o bloqueio prevalece sobre a permissão."
   - pergunta: "De quanto em quanto tempo devo revisar as tags da loja?"
     resposta: "Depende do ritmo de mudanças da loja. O web.dev, do Google, recomenda auditar e limpar rotineiramente os scripts de terceiros redundantes, sem fixar um prazo. A recomendação da Ganica é revisar o inventário a cada troca de agência, de ferramenta ou de tema da loja, antes de qualquer data de pico de vendas e, fora disso, pelo menos uma vez por trimestre."
-fontes: "Experiência da Ganica em projeto de e-commerce com tags HTML personalizadas de plataformas de dados de terceiros no Google Tag Manager (sem identificação da empresa, da plataforma da loja ou da plataforma de dados). Documentação oficial consultada em dezembro de 2026: Central de Ajuda do Google Tag Manager (Custom tags; Pause tags; Get started with Tag Manager), guia para desenvolvedores do Tag Manager (Restrict tag deployment), web.dev (Best practices for tags and tag managers, 2021; Efficiently load third-party JavaScript; Third-party JavaScript performance; Identify slow third-party JavaScript; Web Vitals), Chrome for Developers (Request conditions no DevTools; Lighthouse is moving to performance insight audits, abril de 2025; Lighthouse 13.0, outubro de 2025), documentação do PageSpeed Insights (About PageSpeed Insights). HTTP Archive, Web Almanac 2025, capítulo Third Parties (publicado em janeiro de 2026). Estudo Milliseconds Make Millions (Deloitte e 55, encomendado pelo Google, dados do fim de 2019), na página de casos do web.dev. Lei 13.709/2018 (LGPD), arts. 5º, 6º e 7º, no portal do Planalto. O método de inventário e a tabela de decisão são da Ganica. Ferramentas mudam com frequência; confira as páginas oficiais antes de aplicar."
+fontes: "Central de Ajuda do Google Tag Manager sobre visão geral de consentimento, usuários e permissões, e versões, consultada em 28 de dezembro de 2026. Experiência da Ganica em projeto de e-commerce com tags HTML personalizadas de plataformas de dados de terceiros no Google Tag Manager (sem identificação da empresa, da plataforma da loja ou da plataforma de dados). Documentação oficial consultada em dezembro de 2026: Central de Ajuda do Google Tag Manager (Custom tags; Pause tags; Get started with Tag Manager), guia para desenvolvedores do Tag Manager (Restrict tag deployment), web.dev (Best practices for tags and tag managers, 2021; Efficiently load third-party JavaScript; Third-party JavaScript performance; Identify slow third-party JavaScript; Web Vitals), Chrome for Developers (Request conditions no DevTools; Lighthouse is moving to performance insight audits, abril de 2025; Lighthouse 13.0, outubro de 2025), documentação do PageSpeed Insights (About PageSpeed Insights). HTTP Archive, Web Almanac 2025, capítulo Third Parties (publicado em janeiro de 2026). Estudo Milliseconds Make Millions (Deloitte e 55, encomendado pelo Google, dados do fim de 2019), na página de casos do web.dev. Lei 13.709/2018 (LGPD), arts. 5º, 6º e 7º, no portal do Planalto. O método de inventário e a tabela de decisão são da Ganica. Ferramentas mudam com frequência; confira as páginas oficiais antes de aplicar."
 fontes_urls:
+  - "Consent mode support e Consent Overview, Central de Ajuda do Google Tag Manager | https://support.google.com/tagmanager/answer/10718549?hl=en"
+  - "Managing users and permissions, Central de Ajuda do Google Tag Manager | https://support.google.com/tagmanager/answer/6107011?hl=en-GB"
+  - "Publishing, versions, and approvals, Central de Ajuda do Google Tag Manager | https://support.google.com/tagmanager/answer/6107163?hl=en"
   - "Third Parties, Web Almanac 2025 (HTTP Archive) | https://almanac.httparchive.org/en/2025/third-parties"
   - "Custom tags, Central de Ajuda do Google Tag Manager | https://support.google.com/tagmanager/answer/6107167?hl=en"
   - "Pause tags, Central de Ajuda do Google Tag Manager | https://support.google.com/tagmanager/answer/7679308?hl=en"
@@ -75,11 +81,41 @@ autor_texto: "Sou consultor de CRO focado em e-commerce, com trabalho direto em 
 
 ## Por que os scripts de terceiros no GTM pesam na sua loja?
 
-Os scripts de terceiros pesam na loja porque cada um é código de outra empresa que o navegador do cliente precisa baixar e executar, além do próprio site. O Google Tag Manager (GTM), a ferramenta que concentra as tags da loja num só lugar, torna esse acréscimo fácil: basta colar o código numa tag e publicar. Por isso uma auditoria do GTM e dos scripts de terceiros é, antes de tudo, um inventário do que a loja carrega sem que ninguém tenha decidido de novo se ainda vale a pena.
+Os scripts de terceiros pesam na loja porque cada um é código de outra empresa que o navegador do cliente precisa baixar e executar, além do próprio site. O Google Tag Manager (GTM), a ferramenta que concentra as tags da loja num só lugar, torna esse acréscimo fácil: basta colar o código numa tag e publicar. Por isso uma auditoria de GTM é, antes de tudo, um inventário do que a loja carrega sem que ninguém tenha decidido de novo se ainda vale a pena.
 
 Esse acúmulo não é exceção. Segundo o [Web Almanac 2025, do HTTP Archive](https://almanac.httparchive.org/en/2025/third-parties), cerca de 9 em cada 10 páginas da web incluem algum recurso de terceiros, e a mediana é de 79 solicitações de terceiros por página no celular e 83 no computador. O mesmo relatório aponta publicidade, análise de dados e redes de distribuição de conteúdo como as categorias mais comuns. São medidas da web inteira, não só de lojas virtuais.
 
 O [guia de boas práticas de tags do web.dev](https://web.dev/articles/tag-best-practices), publicado pelo Google, resume o problema numa observação simples: as tags tendem a se acumular com o tempo. Campanhas acabam, ferramentas mudam e o pixel antigo continua lá, sem dono. É esse acúmulo que a auditoria resolve.
+
+## O que uma auditoria de GTM verifica?
+
+Uma auditoria de GTM verifica o que está no contêiner (o pacote onde ficam todas as tags da loja), quem pode mexer nele e o que ele faz com a página e com os dados do cliente. Na recomendação da Ganica, são cinco frentes:
+
+| Frente | Pergunta que a auditoria responde |
+|---|---|
+| Tags, acionadores e variáveis | O que dispara, quando, e o que está repetido ou sem uso? |
+| Scripts de terceiros | Quanto cada um pesa na velocidade da loja? |
+| Consentimento | Cada tag respeita a escolha do visitante sobre cookies? |
+| Acessos | Quem pode editar e publicar o contêiner hoje? |
+| Versões | O que mudou, quando e por quem? |
+
+*Tabela: roteiro da Ganica.*
+
+O próprio Tag Manager ajuda em três delas. A [visão geral de consentimento](https://support.google.com/tagmanager/answer/10718549?hl=en) mostra num só lugar a configuração de consentimento das tags, depois de ativada nas configurações do contêiner. A [gestão de usuários](https://support.google.com/tagmanager/answer/6107011?hl=en-GB) define quem pode ver, editar e publicar, e vale retirar o acesso de quem saiu da equipe ou de uma agência anterior. E cada publicação fica guardada como uma [versão do contêiner](https://support.google.com/tagmanager/answer/6107163?hl=en), com data e autor, e dá para voltar a uma versão anterior.
+
+A auditoria do contêiner não confere sozinha se os números estão certos. Para evento duplicado, compra que não aparece ou receita diferente da do sistema de pedidos, o caminho é a [auditoria de rastreamento do GA4](/auditoria-rastreamento-ga4-gtm-ecommerce.html).
+
+## Como fazer uma auditoria de GTM em 7 passos?
+
+A auditoria de GTM segue a ordem do barato para o caro: primeiro listar e perguntar, depois medir, por último mexer no contêiner. O método que a Ganica recomenda é este:
+
+1. **Liste todas as tags do contêiner.** Para cada tag, anote o tipo (modelo pronto ou HTML personalizada), o acionador (a regra que diz quando ela dispara) e a data da última alteração.
+2. **Dê um dono e uma finalidade para cada tag.** Quem pediu, que decisão o dado apoia e onde esse dado é usado hoje. Tag sem resposta vai para a lista de pausa.
+3. **Veja o que dispara em cada página.** Com o modo de visualização do GTM, percorra produto, carrinho e checkout e anote quais tags disparam em cada etapa. O estudo de [auditoria de rastreamento do GA4](/auditoria-rastreamento-ga4-gtm-ecommerce.html) detalha esse uso do modo de visualização.
+4. **Meça o peso de cada script no laboratório.** No painel Network do Chrome DevTools, clique com o botão direito na solicitação do script e escolha bloquear. Segundo a [documentação do DevTools](https://developer.chrome.com/docs/devtools/network-request-blocking), a regra aparece na gaveta Request conditions e aceita padrões com asterisco, como `*://exemplo.com`, para bloquear um domínio inteiro. Compare a página com e sem o script.
+5. **Repita a medição.** O artigo do web.dev sobre [como identificar JavaScript de terceiros lento](https://web.dev/articles/identify-slow-third-party-javascript?hl=pt-br) recomenda fazer três ou mais medições e olhar a mediana, porque uma rodada só oscila demais.
+6. **Confira o efeito em usuários reais.** Depois de cada mudança, acompanhe os dados de campo do PageSpeed Insights, explicados mais abaixo, na parte sobre velocidade.
+7. **Pause antes de remover.** Segundo a [Central de Ajuda do Tag Manager](https://support.google.com/tagmanager/answer/7679308?hl=en), a pausa fica no menu de três pontos da tag e só vale depois de salvar e publicar. Acompanhe alguns dias e, se nada que a loja usa parou de funcionar, remova a tag de vez: segundo o guia do web.dev, a tag pausada ainda conta no tamanho do contêiner.
 
 ## O que é uma tag HTML personalizada e por que ela pede mais cuidado?
 
@@ -96,18 +132,6 @@ Tags de plataformas de dados de terceiros pedem atenção porque juntam código 
 Esse tipo de tag reúne os dois riscos da auditoria. O primeiro é de velocidade: é código de terceiros, rodando com a liberdade de uma tag HTML personalizada, e o peso dele cresce quanto mais cedo a tag dispara. O segundo é de privacidade. A [Lei Geral de Proteção de Dados](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm) define dado pessoal como informação relacionada a pessoa natural identificada ou identificável (art. 5º), exige finalidade informada e tratamento limitado ao mínimo necessário (art. 6º) e lista as hipóteses em que o tratamento é permitido, como o consentimento e o legítimo interesse (art. 7º). Uma tag que coleta identificadores de navegação para publicidade precisa caber nessas regras.
 
 A leitura da Ganica é que a pergunta de LGPD e a pergunta de velocidade têm a mesma resposta: se ninguém na loja sabe dizer a finalidade da tag, ela não deveria estar rodando. Este guia não é orientação jurídica; a base legal de cada ferramenta deve ser validada com quem cuida da privacidade da loja. O estudo sobre [gravação de sessão e LGPD](/gravacao-de-sessao-lgpd-ecommerce.html) aprofunda esse cuidado para ferramentas de comportamento.
-
-## Como fazer a auditoria do GTM em 7 passos?
-
-A auditoria do GTM segue a ordem do barato para o caro: primeiro listar e perguntar, depois medir, por último mexer no contêiner. O método que a Ganica recomenda é este:
-
-1. **Liste todas as tags do contêiner.** Para cada tag, anote o tipo (modelo pronto ou HTML personalizada), o acionador (a regra que diz quando ela dispara) e a data da última alteração.
-2. **Dê um dono e uma finalidade para cada tag.** Quem pediu, que decisão o dado apoia e onde esse dado é usado hoje. Tag sem resposta vai para a lista de pausa.
-3. **Veja o que dispara em cada página.** Com o modo de visualização do GTM, percorra produto, carrinho e checkout e anote quais tags disparam em cada etapa. O estudo de [auditoria de rastreamento do GA4](/auditoria-rastreamento-ga4-gtm-ecommerce.html) detalha esse uso do modo de visualização.
-4. **Meça o peso de cada script no laboratório.** No painel Network do Chrome DevTools, clique com o botão direito na solicitação do script e escolha bloquear. Segundo a [documentação do DevTools](https://developer.chrome.com/docs/devtools/network-request-blocking), a regra aparece na gaveta Request conditions e aceita padrões com asterisco, como `*://exemplo.com`, para bloquear um domínio inteiro. Compare a página com e sem o script.
-5. **Repita a medição.** O artigo do web.dev sobre [como identificar JavaScript de terceiros lento](https://web.dev/articles/identify-slow-third-party-javascript?hl=pt-br) recomenda fazer três ou mais medições e olhar a mediana, porque uma rodada só oscila demais.
-6. **Confira o efeito em usuários reais.** Depois de cada mudança, acompanhe os dados de campo do PageSpeed Insights, explicados na seção seguinte.
-7. **Pause antes de remover.** Segundo a [Central de Ajuda do Tag Manager](https://support.google.com/tagmanager/answer/7679308?hl=en), a pausa fica no menu de três pontos da tag e só vale depois de salvar e publicar. Acompanhe alguns dias e, se nada que a loja usa parou de funcionar, remova a tag de vez: segundo o guia do web.dev, a tag pausada ainda conta no tamanho do contêiner.
 
 ## Como saber quanto cada script custa em velocidade?
 

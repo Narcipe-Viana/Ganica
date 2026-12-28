@@ -154,6 +154,21 @@ export default function (eleventyConfig) {
     return partes.filter(Boolean).join("\n\n").replace(/\]\(\//g, `](${site.url}/`) + "\n";
   });
 
+  // Trilha do tema no fim de cada estudo. No guia do tema entram todos os estudos do tema;
+  // nos demais, o guia e os três seguintes em ordem de publicação (em roda), para que
+  // todo estudo receba links e não só os mais recentes.
+  eleventyConfig.addFilter("trilhaDoTema", (estudos, slug, tema, slugGuia) => {
+    const doTema = (estudos || []).filter((e) => e.data.tema === tema && e.url);
+    const guia = doTema.find((e) => e.data.slug === slugGuia) || null;
+    const ehGuia = slug === slugGuia;
+    if (ehGuia) return { guia, ehGuia, itens: doTema.filter((e) => e !== guia) };
+    const resto = doTema.filter((e) => e !== guia);
+    const i = resto.findIndex((e) => e.data.slug === slug);
+    const itens = [];
+    for (let n = 1; n <= Math.min(3, resto.length - 1); n++) itens.push(resto[(i + n) % resto.length]);
+    return { guia, ehGuia, itens };
+  });
+
   // Coleção de estudos publicados, do mais recente para o mais antigo
   eleventyConfig.addCollection("estudos", (api) =>
     api.getFilteredByGlob("src/artigos/*.md")

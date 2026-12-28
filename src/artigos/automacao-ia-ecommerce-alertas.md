@@ -12,6 +12,7 @@ rascunho: false
 breadcrumb: Automação com IA no e-commerce
 secao: E-commerce
 card_kicker: "IA · Automação"
+tema: mensuracao
 card_destaque: "68% das empresas brasileiras que usam IA a aplicam em automação"
 card_titulo: "Automação com IA no e-commerce: comece pelo alerta que avisa quando a loja para de vender."
 card_resumo: "Partimos de uma série da CXL sobre automação de marketing com IA e de dados do Brasil para propor uma ordem: primeiro o alerta que vigia vendas e pagamento, depois os agentes que produzem conteúdo."

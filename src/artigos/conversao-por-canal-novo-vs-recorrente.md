@@ -13,6 +13,7 @@ usa_dado_cliente: true
 breadcrumb: Conversão por canal
 secao: E-commerce
 card_kicker: "CRO · Aquisição"
+tema: conversao
 card_destaque: "O canal campeão costuma ter mais cliente antigo"
 card_titulo: "A taxa de conversão por canal engana quem decide verba."
 card_resumo: "A média de um canal soma quem nunca esteve na loja e quem já é cliente. Em análise da Ganica de um e-commerce brasileiro, o ranking de canais mudou ao separar os dois. Veja como fazer esse corte no GA4."

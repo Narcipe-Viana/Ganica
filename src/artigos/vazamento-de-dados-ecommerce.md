@@ -12,6 +12,7 @@ rascunho: false
 breadcrumb: Vazamento de dados no e-commerce
 secao: E-commerce
 card_kicker: "Tendência · Confiança"
+tema: conversao
 card_destaque: "Pela regra da ANPD, a loja tem três dias úteis para avisar um incidente relevante"
 card_titulo: "Vazamento de dados: o que a sua loja precisa ter pronto antes do boato."
 card_resumo: "Quando circula um boato de vazamento, o cliente pode desconfiar na hora de pagar. Mostramos o que a LGPD exige, o que a loja pode afirmar com segurança e como medir se a confiança caiu."

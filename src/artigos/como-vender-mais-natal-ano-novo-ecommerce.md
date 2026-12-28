@@ -12,6 +12,7 @@ rascunho: false
 breadcrumb: Vender mais no Natal e no Ano Novo
 secao: E-commerce
 card_kicker: "Guia · Natal e Ano Novo"
+tema: conversao
 card_destaque: "Pós-Natal 2025: R$ 4,8 bi em 6 dias"
 card_titulo: "Como vender mais no Natal e no Ano Novo? O guia de 2026 para e-commerce e marketplace."
 card_resumo: "Metade dos compradores de presentes pretendia começar na Black Friday, segundo o Google com a Offerwise, e o pós-Natal vende quase tanto por dia quanto a semana do Natal. Um método para preparar as duas temporadas de dezembro."

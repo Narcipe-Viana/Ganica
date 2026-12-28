@@ -1,0 +1,24 @@
+{#- Trilha do tema: liga cada estudo ao guia do tema, a estudos vizinhos e à consultoria.
+    O tema vem do campo "tema" do estudo; os guias ficam em _data/temas.json. -#}
+{%- set t = temas[tema] if tema else null -%}
+{%- set trilha = collections.estudos | trilhaDoTema(slug, tema, t.guia) if t else null -%}
+<section class="trilha" aria-labelledby="trilha-titulo">
+  <div class="wrap">
+    <div class="trilha-caixa">
+      {%- if trilha and trilha.itens.length %}
+      <h2 id="trilha-titulo">{{ "Todos os estudos" if trilha.ehGuia else "Continue" }} em {{ t.nome | lower }}</h2>
+      <ul>
+        {%- if trilha.guia and not trilha.ehGuia %}
+        <li class="trilha-guia"><span>Guia do tema</span><a href="{{ trilha.guia.url }}">{{ trilha.guia.data.title }}</a></li>
+        {%- endif %}
+        {%- for e in trilha.itens %}
+        <li><a href="{{ e.url }}">{{ e.data.title }}</a></li>
+        {%- endfor %}
+      </ul>
+      {%- else %}
+      <h2 id="trilha-titulo">Para aplicar na sua loja</h2>
+      {%- endif %}
+      <p class="trilha-consultoria">Quer alguém olhando a sua loja com esse método? Veja como funciona a <a href="/consultoria-de-ecommerce/">consultoria de <span class="nw">e-commerce</span> e CRO</a>.</p>
+    </div>
+  </div>
+</section>

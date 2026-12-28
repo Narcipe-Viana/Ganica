@@ -12,6 +12,7 @@ rascunho: false
 breadcrumb: Formulário de checkout
 secao: E-commerce
 card_kicker: "CRO · Checkout"
+tema: checkout
 card_destaque: "Cada campo precisa de um motivo"
 card_titulo: "Formulário de checkout no Brasil: quais campos pedir e como poupar digitação no celular."
 card_resumo: "O que as boas práticas de formulário da CXL acertam, o que elas não cobrem no Brasil (CEP, CPF, LGPD e o peso do celular) e um roteiro para cortar digitação e medir em que campo o cliente desiste."

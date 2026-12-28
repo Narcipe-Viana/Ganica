@@ -12,6 +12,7 @@ rascunho: false
 breadcrumb: Estrutura da página de produto
 secao: E-commerce
 card_kicker: "CRO · Página de produto"
+tema: conversao
 card_destaque: "3 leitores, 1 página"
 card_titulo: "Página de produto que vende: o que ela precisa ter para o cliente, o Google e a IA."
 card_resumo: "A página de produto tem três leitores: o cliente, o Google e a IA. O estudo mostra o que cada um procura, em que ordem montar os blocos e como conferir a sua página, com dados do Baymard, do Brasil e conceitos do Marketing 6.0."

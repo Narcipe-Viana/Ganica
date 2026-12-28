@@ -12,6 +12,7 @@ rascunho: false
 breadcrumb: Prova social no e-commerce
 secao: E-commerce
 card_kicker: "Marketing 3.0 · Prova social"
+tema: conversao
 card_destaque: "Confiança vem do outro cliente"
 card_titulo: "Prova social no e-commerce: por que a avaliação do cliente pesa mais que a marca."
 card_resumo: "A ideia de confiança horizontal do Marketing 3.0 aplicada à loja: o que os dados dizem sobre avaliações, por que a marca nova sofre mais sem elas, onde mostrá-las e como medir se ajudam a vender."

@@ -219,6 +219,18 @@
   .article-links a:hover{ color:var(--ink); }
   .article-links-dominio{ display:block; font-size:0.75rem; color:var(--muted); margin-top:2px; }
 
+  /* ---------- Trilha do tema ---------- */
+  .trilha{ padding-block:0 28px; }
+  .trilha-caixa{ background:var(--white); border-radius:18px; box-shadow:var(--sombra-card); padding:32px; }
+  .trilha h2{ font-size:clamp(1.3rem,2.4vw,1.6rem); line-height:1.2; margin-bottom:14px; }
+  .trilha li{ border-top:1px solid var(--line-soft); padding:13px 0; line-height:1.45; }
+  .trilha li a{ color:var(--teal); text-decoration:underline; text-underline-offset:3px; }
+  .trilha li a:hover{ color:var(--ink); }
+  .trilha-guia span{ display:block; font-size:.75rem; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); font-weight:600; margin-bottom:3px; }
+  .trilha-consultoria{ margin-top:16px; color:var(--body); }
+  .trilha-consultoria a{ color:var(--teal); text-decoration:underline; text-underline-offset:3px; }
+  @media (max-width:640px){ .trilha-caixa{ padding:24px 20px; } }
+
   /* ---------- Sobre (autor) ---------- */
   .autor{ padding-block:0 56px; }
   .sobre-card{

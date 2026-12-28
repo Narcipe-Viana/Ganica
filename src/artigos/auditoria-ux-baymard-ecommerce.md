@@ -14,6 +14,7 @@ usa_dado_cliente: false
 breadcrumb: Auditoria de UX da Baymard
 secao: E-commerce
 card_kicker: "CRO · Auditoria de UX"
+tema: conversao
 card_destaque: "Diretrizes testadas fora do Brasil: frete e parcelamento ficam com a loja"
 card_titulo: "Auditoria de UX da Baymard: como funciona e quando vale."
 card_resumo: "O que o serviço de auditoria da Baymard entrega, com que método e em quanto tempo, e o que uma loja brasileira precisa acrescentar: frete, parcelamento e os próprios dados de funil."

@@ -12,6 +12,7 @@ rascunho: false
 breadcrumb: Quando começa a Black Friday
 secao: E-commerce
 card_kicker: "Tendência · Black Friday"
+tema: conversao
 card_destaque: "50% buscam ofertas mais de 1 mês antes"
 card_titulo: "Quando começa a Black Friday 2026? Para quem vende, antes de 27 de novembro."
 card_resumo: "As buscas pela data dispararam no Google. Cruzamos vendas de novembro, pesquisas com consumidores e reclamações para mostrar o calendário real de uma loja e o que ainda dá para fazer."

@@ -12,6 +12,7 @@ rascunho: false
 breadcrumb: Campo de cupom no checkout
 secao: E-commerce
 card_kicker: "Tendência · Checkout"
+tema: checkout
 card_destaque: "73% já desistiram de compra sem cupom válido (Serasa)"
 card_titulo: "Campo de cupom no checkout: por que ele pode tirar o cliente da loja."
 card_resumo: "As buscas por cupom de desconto estão em alta perto da Black Friday. Mostramos por que o campo de cupom à mostra pode levar o cliente para fora do checkout e como medir isso."

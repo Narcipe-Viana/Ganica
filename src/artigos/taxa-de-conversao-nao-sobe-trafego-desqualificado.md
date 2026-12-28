@@ -13,6 +13,7 @@ usa_dado_cliente: true
 breadcrumb: Taxa de conversão e mídia paga
 secao: E-commerce
 card_kicker: "Case · Mídia e CRO"
+tema: conversao
 card_destaque: "Mais visitas sem intenção de compra derrubam a taxa média"
 card_titulo: "A taxa de conversão só caía, e o problema não era o site."
 card_resumo: "Num diagnóstico da Ganica em um e-commerce brasileiro, as mudanças no site não seguravam a conversão. A causa estava nas campanhas de engajamento e de leads. Mostramos como separar o tráfego no GA4 antes de mexer na página."

@@ -12,6 +12,7 @@ rascunho: false
 breadcrumb: Ver carrinho maior que adicionar
 secao: E-commerce
 card_kicker: "CRO · Dados"
+tema: mensuracao
 card_destaque: "Configuração antes de código"
 card_titulo: "GA4 com mais \"ver carrinho\" que \"adicionar ao carrinho\" nem sempre é bug."
 card_resumo: "Por que o funil do GA4 pode mostrar mais gente vendo o carrinho do que colocando produtos nele, e a ordem barata de investigação: primeiro o que o relatório conta, depois os cookies, por último o código."

@@ -12,6 +12,7 @@ rascunho: false
 breadcrumb: Taxa de conversão do e-commerce
 secao: E-commerce
 card_kicker: "Guia · CRO"
+tema: conversao
 card_destaque: "Exemplo: +0,5 ponto de conversão, +25% de receita"
 card_titulo: "Taxa de conversão do e-commerce: como identificar gargalos e transformar tráfego em mais receita."
 card_resumo: "Antes de comprar mais tráfego, descubra se a loja aproveita a demanda que já tem. O método completo para diagnosticar o funil, investigar a causa, priorizar em reais, testar com segurança e medir o resultado financeiro."

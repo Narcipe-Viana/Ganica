@@ -10,6 +10,7 @@ updated: '2026-11-02'
 breadcrumb: Crescimento do e-commerce brasileiro
 secao: E-commerce
 card_kicker: E-commerce · Dado de mercado
+tema: conversao
 card_destaque: +86,2% de crescimento em 5 anos
 card_titulo: O mercado cresceu 86% em 5 anos. Mas não do jeito que a maioria pensa.
 resposta_curta: "O crescimento do e-commerce brasileiro vem principalmente de quem já compra: entre 2020 e 2025, o faturamento subiu 86,2% e o número de compradores só 22,4%, segundo a Abiacom. A receita por comprador cresceu 52,2%, mais que o dobro da base, o que favorece investir em conversão e ticket médio antes de comprar mais tráfego."

@@ -12,6 +12,7 @@ rascunho: false
 breadcrumb: Modo IA do Google
 secao: E-commerce
 card_kicker: "IA · Busca com IA"
+tema: conversao
 card_destaque: "32% dos internautas brasileiros já usam IA generativa"
 card_titulo: "Como aparecer no Modo IA do Google com a sua loja? O que o guia oficial muda no e-commerce."
 card_resumo: "Partimos de uma análise da CXL sobre o guia do Google para busca com IA e de dados do Brasil para mostrar o que a loja precisa fazer, o que pode dispensar e como medir."

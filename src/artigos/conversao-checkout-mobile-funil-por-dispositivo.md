@@ -11,6 +11,7 @@ usa_dado_cliente: true
 breadcrumb: Conversão no checkout mobile
 secao: E-commerce
 card_kicker: "CRO · Checkout mobile"
+tema: checkout
 card_destaque: "Fechamento quase 3 vezes maior no desktop"
 card_titulo: "Por que o celular converte menos? Em muitas lojas, a quebra está em uma etapa só."
 card_resumo: "A conversão geral por dispositivo esconde onde o celular perde. Mostramos como abrir o funil por etapa no GA4, o que uma quebra localizada descarta e o que conferir antes de mexer no site."
