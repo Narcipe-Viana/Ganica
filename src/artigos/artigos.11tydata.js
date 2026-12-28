@@ -13,7 +13,7 @@ export default {
     permalink: (data) => (fora(data) ? false : `/${data.slug}.html`),
     // Imagens do corpo (Markdown) para o schema do artigo
     imagens_corpo: (data) =>
-      [...String(data.page?.rawInput || "").matchAll(/!\[([^\]]*)\]\((\/[^\s)]+)/g)].map((m) => m[2]),
+      [...String(data.page?.rawInput || "").matchAll(/!\[([^\]]*)\]\((\/[^\s)]+)/g)].map((m) => ({ alt: m[1], src: m[2] })),
     eleventyExcludeFromCollections: (data) => fora(data),
   },
 };

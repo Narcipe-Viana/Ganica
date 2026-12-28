@@ -37,7 +37,7 @@ eleventyExcludeFromCollections: true
     <priority>0.8</priority>
     <image:image><image:loc>{{ site.url }}{{ e.data.imagem_og or ("/assets/og/" + e.data.slug + ".png") }}</image:loc></image:image>
     {%- for im in e.data.imagens_corpo %}
-    <image:image><image:loc>{{ site.url }}{{ im }}</image:loc></image:image>
+    <image:image><image:loc>{{ site.url }}{{ im.src }}</image:loc></image:image>
     {%- endfor %}
   </url>
   {%- endfor %}

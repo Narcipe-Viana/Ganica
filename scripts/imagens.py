@@ -6,6 +6,9 @@ Uso:
   python3 scripts/imagens.py SLUG [SLUG ...]   # gera o que falta e insere no estudo
   python3 scripts/imagens.py --refazer SLUG    # gera de novo as imagens do estudo
 
+Toda imagem segue o mesmo padrão: nasce sobre o fundo da marca (editorial/imagens/fundo.jpg), no
+estilo de identidade.txt, e recebe a logo (logo-clara.png) por cima, sem passar pela IA.
+
 Antes de salvar, um modelo de texto lê a imagem pronta. Ela só é aceita se tiver exatamente os
 textos que estão entre aspas no prompt; se não tiver, é gerada de novo, até TENTATIVAS vezes.
 
@@ -26,9 +29,10 @@ FILA = RAIZ / "editorial" / "imagens" / "fila"
 MODELO = os.environ.get("MODELO_IMAGEM") or "gemini-nano-banana-2.1"
 MODELO_LEITURA = os.environ.get("MODELO_LEITURA") or "gemini-3.8-flash"
 TENTATIVAS = 3
-MAX_POR_ESTUDO = 6          # trava de custo
+MAX_POR_ESTUDO = 1
+ALT = (60, 140)             # tamanho do texto alternativo, em caracteres
 LARGURA_MAX = 1400
-PROPORCOES = {"1:1", "4:5", "3:4", "4:3", "3:2", "16:9"}
+PROPORCAO = "4:5"           # a mesma do fundo; boa para ler no celular
 
 
 def ler_fila(slug):
@@ -44,18 +48,18 @@ def ler_fila(slug):
     pasta = str(dados.get("pasta") or "")
     if not re.fullmatch(r"[a-z0-9-]+", pasta):
         erros.append("'pasta' deve ter só minúsculas, números e hífens")
-    if not 1 <= len(itens) <= MAX_POR_ESTUDO:
-        erros.append(f"a fila deve ter de 1 a {MAX_POR_ESTUDO} imagens")
+    if len(itens) != MAX_POR_ESTUDO:
+        erros.append(f"a fila deve ter {MAX_POR_ESTUDO} imagem")
     _, corpo = separar(estudo.read_text(encoding="utf-8"))
     for n, it in enumerate(itens, 1):
-        faltam = [c for c in ("arquivo", "proporcao", "depois_de", "alt", "legenda", "prompt") if not it.get(c)]
+        faltam = [c for c in ("arquivo", "depois_de", "alt", "legenda", "prompt") if not it.get(c)]
         if faltam:
             erros.append(f"imagem {n}: falta {', '.join(faltam)}")
             continue
         if not re.fullmatch(r"[a-z0-9-]+\.webp", it["arquivo"]):
             erros.append(f"imagem {n}: nome de arquivo inválido ({it['arquivo']})")
-        if it["proporcao"] not in PROPORCOES:
-            erros.append(f"imagem {n}: proporção inválida ({it['proporcao']})")
+        if not ALT[0] <= len(it["alt"]) <= ALT[1]:
+            erros.append(f"imagem {n}: o alt tem {len(it['alt'])} caracteres (use de {ALT[0]} a {ALT[1]})")
         if re.search(r'["\[\]\n]', it["alt"] + it["legenda"]):
             erros.append(f"imagem {n}: alt e legenda não podem ter aspas duplas, colchetes ou quebra de linha")
         vezes = corpo.count(it["depois_de"])
@@ -75,13 +79,13 @@ def separar(texto):
 
 
 def inserir(texto, it):
-    """Insere a imagem depois do bloco que contém o trecho. Não duplica."""
+    """Insere a imagem depois do bloco que contém o trecho. Se ela já está lá, atualiza alt e legenda."""
+    figura = f'![{it["alt"]}]({it["src"]} "{it["legenda"]}")'
     if it["src"] in texto:
-        return texto
+        return re.sub(rf'!\[[^\]]*\]\({re.escape(it["src"])}[^)\n]*?(?:"[^"\n]*")?\)', lambda m: figura, texto)
     cabeca, corpo = separar(texto)
     fim = corpo.find("\n\n", corpo.index(it["depois_de"]))
     fim = len(corpo.rstrip("\n")) if fim < 0 else fim
-    figura = f'![{it["alt"]}]({it["src"]} "{it["legenda"]}")'
     return cabeca + corpo[:fim] + "\n\n" + figura + corpo[fim:]
 
 
@@ -114,15 +118,34 @@ def ler_texto(cliente, dados):
     return r.output_text or ""
 
 
+def aplicar_logo(img):
+    """Põe a logo clara na faixa inferior. Devolve False se a faixa não estiver livre."""
+    from PIL import Image
+    logo = Image.open(RAIZ / "editorial" / "imagens" / "logo-clara.png")
+    largura = round(img.width * 0.17)
+    logo = logo.resize((largura, round(logo.height * largura / logo.width)), Image.LANCZOS)
+    x, y = (img.width - logo.width) // 2, round(img.height * 0.945) - logo.height // 2
+    folga = logo.height // 3
+    area = img.crop((x - folga, y - folga, x + logo.width + folga, y + logo.height + folga)).convert("L")
+    if area.getextrema()[1] > 150:   # algo claro (texto, cartão) invadiu a faixa reservada
+        return False
+    img.paste(logo, (x, y), logo)
+    return True
+
+
 def gerar(cliente, it):
     from PIL import Image
+    fundo = base64.b64encode((RAIZ / "editorial" / "imagens" / "fundo.jpg").read_bytes()).decode()
     estilo = (RAIZ / "editorial" / "imagens" / "identidade.txt").read_text(encoding="utf-8").strip()
     for tentativa in range(1, TENTATIVAS + 1):
         r = cliente.interactions.create(
             model=MODELO,
-            input=f"{it['prompt'].strip()}\n\n{estilo}",
+            input=[
+                {"type": "text", "text": f"{it['prompt'].strip()}\n\n{estilo}"},
+                {"type": "image", "mime_type": "image/jpeg", "data": fundo},
+            ],
             response_format={"type": "image", "mime_type": "image/jpeg",
-                             "aspect_ratio": it["proporcao"], "image_size": "2K"},
+                             "aspect_ratio": PROPORCAO, "image_size": "2K"},
         )
         if not getattr(r, "output_image", None) or not r.output_image.data:
             raise RuntimeError(f"a API não devolveu imagem para {it['arquivo']}")
@@ -132,7 +155,11 @@ def gerar(cliente, it):
         saida = io.BytesIO()
         img.save(saida, "WEBP", quality=88, method=6)
         problemas = problemas_no_texto(it["prompt"], ler_texto(cliente, saida.getvalue()))
+        if not problemas and not aplicar_logo(img):
+            problemas = ["o espaço da logo não ficou livre"]
         if not problemas:
+            saida = io.BytesIO()
+            img.save(saida, "WEBP", quality=88, method=6)
             it["destino"].parent.mkdir(parents=True, exist_ok=True)
             it["destino"].write_bytes(saida.getvalue())
             return

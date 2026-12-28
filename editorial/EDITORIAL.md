@@ -212,6 +212,11 @@ de `.qa/` do artigo em 390px antes de publicar: tabela legível, títulos sem qu
 processo ou uma comparação do estudo, criar `editorial/imagens/fila/<slug>.yml` no mesmo push do
 estudo, seguindo o modelo de `frete-gratis-valor-minimo-ecommerce.yml`. O workflow "Gerar imagens"
 cria a imagem, confere os textos, insere no estudo e publica. Sem ganho real para o leitor, não criar.
+- Uma imagem por estudo (decisão do Narcipe, 28/12/2026). Todas seguem o mesmo padrão: fundo escuro com
+  a trama da marca, elementos 3D, um destaque em âmbar e a logo discreta embaixo. Isso vem de
+  `editorial/imagens/identidade.txt`; o prompt da fila descreve só o conteúdo.
+- O `alt` tem de 60 a 140 caracteres, descreve o que a imagem mostra e traz a palavra-chave do estudo;
+  o nome do arquivo também traz a palavra-chave. A legenda diz o que é a imagem e termina com "Imagem: Ganica."
 - No prompt, tudo que deve aparecer escrito na imagem vai entre aspas duplas, uma vez cada, e nada
   mais vai entre aspas: a conferência recusa texto que falte, sobre ou esteja diferente.
 - Só usar números que já estão no estudo; exemplo hipotético leva esse aviso na imagem e na legenda.

@@ -6,7 +6,7 @@ name: Gerar imagens
 
 on:
   push:
-    branches: [main]
+    branches: [main, "claude/project-thread-qi1vis"]   # TESTE: tirar o ramo antes do merge
     paths: ["editorial/imagens/fila/*.yml"]
   workflow_dispatch:
     inputs:
