@@ -16,6 +16,8 @@
 #   a próxima execução do mesmo dia da semana.
 #   PRIORIDADE 2: pauta com `status: pronta` e `publicar_em` igual à data de hoje (artigo já escrito
 #   como rascunho).
+#   PRIORIDADE 3: pauta com `status: fila` e o campo `furar_fila` (pedido direto do Narcipe). Vale em
+#   qualquer dia da semana, na ordem do número (1 primeiro). A rotação só volta quando não houver nenhuma.
 # Pauta sem "tipo" é "base".
 #
 # status:
@@ -353,6 +355,7 @@ pautas:
       - "Pesquisa pública e primária sobre motivos de abandono de carrinho (ex.: Baymard Institute). Conferir número e ano na fonte original."
     palavra_chave: "abandono de carrinho causas / frete no checkout"
     slug_sugerido: integridade-marca-promessa-anuncio-checkout
+    observacao: "Não repetir o diagnóstico de abandono por etapa e aparelho (pauta 55); linkar para ele."
 
   - id: 13
     tipo: m30
@@ -421,8 +424,9 @@ pautas:
       - "Os três elementos da cocriação aplicados a uma loja."
       - "Padrão de campo: kits por objetivo."
       - "Como medir: uso do recurso e ticket de quem usa x quem não usa."
-    palavra_chave: "montar kit e-commerce / como aumentar ticket médio"
+    palavra_chave: "montar kit e-commerce"
     slug_sugerido: cocriacao-kits-ecommerce-ticket-medio
+    observacao: "O tema ticket médio em geral é da pauta 58; aqui só cocriação e kit, linkando para ela."
 
   - id: 18
     tipo: m30
@@ -982,3 +986,87 @@ pautas:
     palavra_chave: "descrição de produto com IA / checar texto gerado por IA"
     slug_sugerido: descricao-produto-ia-checar-antes-de-publicar
     links_com: [47]
+
+  - id: 55
+    tipo: base
+    status: fila
+    furar_fila: 1
+    usa_dado_cliente: false
+    origem: "Pedido do Narcipe (28/12/2026), a partir de pesquisa de palavras-chave e do Search Console."
+    titulo_provisorio: "Carrinho abandonado: como descobrir em que etapa e em que aparelho a sua loja perde a venda"
+    tese: >-
+      Antes de gastar com mensagem de recuperação, a loja precisa saber onde a compra para. O funil do GA4
+      aberto por etapa e por aparelho mostra o lugar da perda e muda a ordem do que corrigir.
+    pontos:
+      - "Abandono de carrinho e abandono de checkout: a diferença e como cada um aparece no GA4."
+      - "Passo a passo da exploração de funil, do add_to_cart ao purchase, por aparelho (conferir na documentação oficial)."
+      - "O que verificar em cada queda, escrito como hipótese e não como causa certa."
+      - "Conferir o rastreamento antes de concluir: evento que falta ou duplica muda o funil."
+      - "Recuperação por e-mail e mensagem só depois do diagnóstico, com os cuidados de LGPD."
+    palavra_chave: "carrinho abandonado / abandono de carrinho como analisar"
+    slug_sugerido: carrinho-abandonado-diagnostico-ga4
+    observacao: >-
+      A seção de carrinho abandonado de como-aumentar-vendas-online já existe: ir além dela (diagnóstico) e,
+      ao publicar, acrescentar naquele guia um link para este estudo.
+
+  - id: 56
+    tipo: base
+    status: fila
+    furar_fila: 2
+    usa_dado_cliente: false
+    origem: "Pedido do Narcipe (28/12/2026), a partir de pesquisa de palavras-chave."
+    titulo_provisorio: "Mapa de calor em loja virtual: como ler sem tirar a conclusão errada"
+    tese: >-
+      O mapa de calor mostra onde as pessoas clicam e até onde rolam, mas não mostra por quê. Ele só vira
+      decisão quando separado por aparelho, com amostra suficiente e conferido com gravação e funil.
+    pontos:
+      - "Clique, rolagem e movimento: o que cada mapa responde e o que não responde."
+      - "Armadilhas: celular e computador misturados, poucas visitas, elemento que muda de lugar."
+      - "Do desenho à hipótese, e da hipótese ao teste ou à correção."
+      - "Cuidados de privacidade na coleta."
+    palavra_chave: "mapa de calor site / como analisar mapa de calor"
+    slug_sugerido: mapa-de-calor-loja-virtual
+    observacao: >-
+      Não comparar ferramentas de novo (ga4-posthog-hotjar-clarity-logrocket já faz isso). Linkar para ele e
+      para botao-comprar-listagem-produtos-heatmap.
+
+  - id: 57
+    tipo: base
+    status: fila
+    furar_fila: 3
+    usa_dado_cliente: false
+    origem: "Pedido do Narcipe (28/12/2026), a partir de pesquisa de palavras-chave."
+    titulo_provisorio: "Checkout Pro ou checkout transparente: o que muda para a conversão da sua loja"
+    tese: >-
+      Pagar na página do provedor ou dentro da loja muda onde está o atrito, quem responde pelos dados do
+      cartão e o que dá para medir. Não há vencedor universal; há um critério de escolha e um jeito de conferir.
+    pontos:
+      - "A diferença em linguagem simples, com o que o cliente vê em cada caso."
+      - "Celular, confiança e etapas a mais."
+      - "Responsabilidade com dados de cartão (PCI DSS), conferida na documentação dos provedores."
+      - "Como medir a etapa de pagamento nos dois modelos, inclusive a origem da venda no GA4."
+      - "Como decidir e testar na própria loja."
+    palavra_chave: "checkout pro ou transparente / checkout transparente"
+    slug_sugerido: checkout-pro-ou-transparente
+    observacao: >-
+      A busca é dominada por fornecedores: o ângulo é a decisão do lojista, neutro, sem propaganda de provedor.
+
+  - id: 58
+    tipo: base
+    status: fila
+    furar_fila: 4
+    usa_dado_cliente: false
+    origem: "Pedido do Narcipe (28/12/2026), a partir de pesquisa de palavras-chave."
+    titulo_provisorio: "Ticket médio no e-commerce: como aumentar sem derrubar a conversão"
+    tese: >-
+      Ticket médio maior só é bom quando a receita por visitante também sobe. Cada tática precisa ser medida
+      pelas duas contas, não pelo ticket sozinho.
+    pontos:
+      - "Como calcular, com exemplo declarado como hipotético."
+      - "Receita por visitante como métrica de guarda."
+      - "Táticas no recorte de loja virtual: oferta complementar, versão superior, kit, frete por valor mínimo."
+      - "Como testar e quando desistir de uma tática."
+    palavra_chave: "ticket médio e-commerce / como aumentar ticket médio"
+    slug_sugerido: ticket-medio-ecommerce
+    observacao: >-
+      Linkar para frete-gratis-valor-minimo-ecommerce em vez de repetir o assunto; kit como cocriação é a pauta 19.
