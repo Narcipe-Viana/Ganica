@@ -260,7 +260,10 @@ pautas:
 
   - id: 55
     tipo: tecnico
-    status: fila
+    status: publicada
+    publicado_em: 2026-12-29
+    slug: carrinho-abandonado-diagnostico-ga4
+    revisao: "Publicado em 29/12/2026 após 3 rodadas de revisão independente. Corrigidos: motivos do Baymard completos e sem recálculo de base, efeito do evento em dobro (não muda o funil por usuários; compra é deduplicada pelo transaction_id), nome do relatório em português (Jornada de finalização de compra), funil com tendências, limites do consentimento, base legal da LGPD e ordem real dos eventos no checkout. Link para o estudo acrescentado em como-aumentar-vendas-online."
     furar_fila: 1
     usa_dado_cliente: false
     origem: "Pedido do Narcipe (28/12/2026), a partir de pesquisa de palavras-chave e do Search Console."

@@ -183,7 +183,7 @@ No Brasil, o recado é o mesmo. Na pesquisa E-Consumidor, citada no NuvemCommerc
 4. **Recuperação de carrinho abandonado.** Quem deixou produtos no carrinho e autorizou contato pode receber um lembrete por e-mail ou WhatsApp. Segundo o NuvemCommerce 2026, 35% dos lojistas pesquisados usam esse recurso.
 5. **Nada que distraia no último passo.** Um [campo de cupom](/campo-de-cupom-checkout-ecommerce.html) em destaque, por exemplo, pode mandar o cliente procurar desconto fora da loja.
 
-Para saber se essas correções funcionaram, acompanhe a parte dos carrinhos que vira pedido, separada entre celular e computador. Se essa taxa subir depois das mudanças, o checkout deixou de ser o gargalo, e a próxima alavanca da lista passa a ser a prioridade.
+Para saber se essas correções funcionaram, acompanhe a parte dos carrinhos que vira pedido, separada entre celular e computador. Se essa taxa subir depois das mudanças, o checkout deixou de ser o gargalo, e a próxima alavanca da lista passa a ser a prioridade. Para descobrir em que etapa do carrinho ao pedido a sua loja perde a venda, o estudo sobre [carrinho abandonado](/carrinho-abandonado-diagnostico-ga4.html) mostra o passo a passo no GA4.
 
 ## Como aumentar o ticket médio sem dar desconto?
 

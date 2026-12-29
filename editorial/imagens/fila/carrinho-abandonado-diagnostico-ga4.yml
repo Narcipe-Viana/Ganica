@@ -1,0 +1,21 @@
+# Fila de imagens de um estudo (uma imagem por estudo). O nome do arquivo é o slug do estudo.
+pasta: carrinho-abandonado
+imagens:
+  - arquivo: carrinho-abandonado-queda-por-etapa-funil.webp
+    depois_de: "*Tabela: leitura da Ganica com exemplo hipotético."
+    alt: "Carrinho abandonado por etapa: de 1.000 pessoas no carrinho, 450 iniciam o checkout e 210 compram, com a maior queda antes do checkout"
+    legenda: "Onde o carrinho abandonado se perde, etapa por etapa. Exemplo hipotético. Imagem: Ganica."
+    prompt: >
+      Infográfico vertical de um funil de compra em cinco faixas horizontais empilhadas, cada uma
+      mais estreita que a de cima. Título grande no topo, em duas linhas: "Onde o carrinho se perde".
+      Faixa 1, com um carrinho de compras 3D à esquerda: rótulo "Carrinho" e valor "1.000".
+      Faixa 2, com uma prancheta 3D: rótulo "Checkout" e valor "450".
+      Faixa 3, com um caminhão de entrega 3D: rótulo "Entrega" e valor "380".
+      Faixa 4, com um cartão de pagamento 3D: rótulo "Pagamento" e valor "300".
+      Faixa 5, com uma caixa de presente 3D: rótulo "Compra" e valor "210".
+      Entre as faixas 1 e 2, um selo âmbar maior que os outros com "-55%".
+      Entre as faixas 2 e 3, um selo discreto com "-16%".
+      Entre as faixas 3 e 4, um selo discreto com "-21%".
+      Entre as faixas 4 e 5, um selo discreto com "-30%".
+      Logo abaixo do funil, texto pequeno e discreto: "Exemplo hipotético".
+      Cada texto aparece uma única vez, exatamente como está entre aspas.
