@@ -19,25 +19,43 @@
 }
 
 :root{
-  --ink:#0B3842;
-  --ink-hover:#0F4A57;
-  --paper:#F5F9F9;
-  --panel:#E6F1F3;
+  --azul:#1138DB;
+  --azul-hover:#0B2BB4;
+  --azul-fundo:#1234CC;
+  --menta:#07E4BB;
+  --marinho:#17105E;
+  --ink:#17105E;
+  --ink-hover:#2A2182;
+  --paper:#FFFFFF;
+  --panel:#EEF2FF;
   --white:#FFFFFF;
   --amber:#FAB32B;
   --amber-hover:#F0A312;
-  --teal:#107088;
-  --teal-bright:#1A8BA3;
-  --body:#2C4A53;
-  --muted:#466069;
-  --line:#C9DEE2;
-  --line-soft:#DCE9EC;
-  --line-strong:#6F8A92;
+  --teal:#1138DB;
+  --teal-bright:#2B55FF;
+  --body:#3D3B6B;
+  --muted:#5B5A86;
+  --line:#D3DAF7;
+  --line-soft:#E4E9FC;
+  --line-strong:#7C83B8;
+  --raio:28px;
   --font:'Lexend Deca','Lexend Fallback',Arial,sans-serif;
   --max:1440px;
   --gutter:clamp(20px,5vw,72px);
-  --sombra-card:0 1px 2px rgba(11,56,66,.05),0 14px 32px -22px rgba(11,56,66,.22);
-  --sombra-folha:0 1px 2px rgba(11,56,66,.05),0 28px 64px -28px rgba(11,56,66,.24);
+  --sombra-card:0 1px 2px rgba(23,16,94,.05),0 14px 32px -22px rgba(23,16,94,.24);
+  --sombra-folha:0 1px 2px rgba(23,16,94,.06),0 28px 64px -28px rgba(23,16,94,.32);
+}
+/* Superfície azul: troca as cores de texto e linha de tudo o que estiver dentro.
+   .clara devolve as cores normais a um cartão branco sobre o azul. */
+.azul,.com-trama{
+  --ink:#FFFFFF; --body:#DCE4FF; --muted:#C6D2FF; --teal:#5FF3D6; --teal-bright:#FFFFFF;
+  --line:rgba(255,255,255,.24); --line-strong:rgba(255,255,255,.7);
+  background:var(--azul-fundo); color:var(--ink);
+}
+.clara,.azul .folha,.com-trama .folha{
+  --ink:#17105E; --body:#3D3B6B; --muted:#5B5A86; --teal:#1138DB; --teal-bright:#2B55FF;
+  --line:#D3DAF7; --line-strong:#7C83B8;
+  background:var(--white); color:var(--ink);
 }
 
 *,*::before,*::after{ box-sizing:border-box; margin:0; padding:0; }
@@ -75,31 +93,30 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
 
 /* ---------- Títulos de seção ---------- */
 .rotulo{
-  font-size:.75rem; letter-spacing:.08em; text-transform:uppercase; color:var(--muted);
+  font-size:.9375rem; font-weight:500; color:var(--teal);
 }
 
 /* ---------- Botões ---------- */
 .btn{
   display:inline-flex; align-items:center; justify-content:center; gap:12px;
   min-height:58px; padding:0 22px;
-  border:1px solid transparent; border-radius:12px;
+  border:1px solid transparent; border-radius:999px;
   font-weight:600; font-size:1rem; line-height:1.2; text-decoration:none; text-align:center;
   cursor:pointer;
   transition:background .15s ease,border-color .15s ease;
 }
-.btn-ambar{ background:var(--amber); color:var(--ink); }
+.btn-ambar{ background:var(--amber); color:var(--marinho); }
 .btn-ambar:hover{ background:var(--amber-hover); }
-.btn-leve{ background:var(--white); color:var(--ink); font-weight:500; }
+.btn-leve{ background:var(--white); color:var(--marinho); font-weight:500; }
 .btn-leve:hover{ background:var(--line-soft); }
-.btn-contorno{ background:transparent; border-color:var(--ink); color:var(--ink); border-radius:10px; font-weight:500; }
+.btn-contorno{ background:transparent; border-color:var(--ink); color:var(--ink); font-weight:500; }
 .btn-contorno:hover{ background:var(--panel); }
 .btn-bloco{ display:flex; width:100%; }
 
 /* ---------- Cabeçalho ---------- */
 .site-header{
   position:sticky; top:0; z-index:50;
-  background:rgba(245,249,249,.96);
-  border-bottom:1px solid var(--line);
+  background:rgba(255,255,255,.96);
 }
 .nav{
   display:flex; align-items:center; justify-content:space-between; gap:24px;
@@ -157,19 +174,20 @@ body.menu-open{ overflow:hidden; }
   .menu-toggle,.mobile-menu{ display:none; }
 }
 
-/* ---------- Trama da logo (detalhe de fundo, nunca atrás de texto em peso visual) ---------- */
-.com-trama{ position:relative; overflow:hidden; }
+/* ---------- Trama da logo sobre o azul (abertura das páginas internas) ---------- */
+.com-trama{ position:relative; overflow:hidden; margin:0 12px 12px; border-radius:var(--raio); }
 .com-trama::before{
   content:""; position:absolute; inset:0; pointer-events:none;
   background:url('/assets/img/trama.svg') center/1200px 900px;
-  opacity:.2;
+  filter:brightness(0) invert(1); opacity:.1;
   -webkit-mask-image:linear-gradient(to bottom left,#000,transparent 58%);
   mask-image:linear-gradient(to bottom left,#000,transparent 58%);
 }
 .com-trama > *{ position:relative; }
 @media (min-width:900px){
+  .com-trama{ margin:0 20px 20px; border-radius:36px; }
   .com-trama::before{
-    left:34%; opacity:.26;
+    left:34%; opacity:.14;
     -webkit-mask-image:linear-gradient(to right,transparent,#000 62%);
     mask-image:linear-gradient(to right,transparent,#000 62%);
   }
@@ -179,7 +197,7 @@ body.menu-open{ overflow:hidden; }
 .tag-novo{
   display:inline-flex; align-items:center;
   padding:4px 10px; border-radius:999px;
-  background:var(--amber); color:var(--ink);
+  background:var(--menta); color:var(--marinho);
   font-size:.8125rem; font-weight:600; line-height:1.4;
 }
 
@@ -187,7 +205,7 @@ body.menu-open{ overflow:hidden; }
 .foto-autor{ display:block; width:100%; height:auto; }
 
 /* ---------- Rodapé ---------- */
-.site-footer{ border-top:1px solid var(--line); }
+.site-footer{ --body:#DCE4FF; --muted:#B9BEEA; --ink:#FFFFFF; background:var(--marinho); }
 .site-footer .wrap{ padding-block:36px; display:flex; flex-direction:column; gap:20px; }
 .site-footer img{ height:32px; width:auto; align-self:flex-start; }
 .footer-links{ display:flex; flex-wrap:wrap; gap:0 24px; font-size:.9375rem; }

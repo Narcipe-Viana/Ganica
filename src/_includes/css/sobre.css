@@ -12,13 +12,13 @@
 .sobre-hero-foto{ margin-top:32px; position:relative; }
 .sobre-hero-foto img{
   width:100%; aspect-ratio:1/1; object-fit:cover; object-position:50% 14%;
-  border-radius:18px; box-shadow:var(--sombra-folha);
+  border-radius:24px; box-shadow:var(--sombra-folha);
 }
 .sobre-hero-local{
   position:absolute; left:14px; bottom:14px;
   display:inline-flex; align-items:center; gap:8px;
   padding:8px 12px; border-radius:999px;
-  background:rgba(245,249,249,.94); font-size:.8125rem; color:var(--ink);
+  background:rgba(255,255,255,.94); font-size:.8125rem; color:var(--ink);
 }
 .sobre-hero-local svg{ stroke:var(--teal); flex:0 0 auto; }
 
@@ -26,7 +26,7 @@
 .sobre-fatos{ background:var(--panel); }
 .sobre-fatos .wrap{ padding-block:40px; padding-inline:12px; }
 .fatos-lista{ display:grid; grid-template-columns:minmax(0,1fr); gap:10px; }
-.fato{ padding:20px; background:var(--white); border-radius:16px; box-shadow:var(--sombra-card); }
+.fato{ padding:20px; background:var(--white); border-radius:24px; box-shadow:var(--sombra-card); }
 .fato strong{ display:block; font-size:2rem; font-weight:400; line-height:1.1; letter-spacing:-.015em; color:var(--ink); }
 .fato strong::after{ content:""; display:block; width:28px; height:2px; margin-top:12px; background:var(--amber); }
 .fato > span{ display:block; margin-top:12px; font-size:.9375rem; line-height:1.45; color:var(--body); }
@@ -67,7 +67,7 @@
 
 /* Formação */
 .formacao-grade{ margin-top:32px; display:grid; gap:12px; }
-.formacao-card{ padding:22px 20px; background:var(--white); border-radius:16px; box-shadow:var(--sombra-card); }
+.formacao-card{ padding:22px 20px; background:var(--panel); border-radius:24px; box-shadow:var(--sombra-card); }
 .formacao-card h3{ font-size:.75rem; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); font-weight:400; margin-bottom:14px; }
 .formacao-card li{ padding-block:12px; border-top:1px solid var(--line-soft); }
 .formacao-card li:first-child{ border-top:0; padding-top:0; }
@@ -84,11 +84,11 @@
 }
 
 /* Citação */
-.sobre-citacao{ background:var(--ink); color:var(--paper); }
+.sobre-citacao{ background:var(--azul-fundo); color:var(--paper); }
 .sobre-citacao .wrap{ padding-block:64px; }
 .sobre-citacao .citacao-texto{ font-size:1.5rem; line-height:1.3; letter-spacing:-.01em; max-width:28ch; }
 .sobre-citacao .citacao::before{ content:""; display:block; width:28px; height:2px; margin-bottom:20px; background:var(--amber); }
-.sobre-citacao .citacao-apoio{ margin-top:20px; color:#BFD6DB; max-width:56ch; }
+.sobre-citacao .citacao-apoio{ margin-top:20px; color:#D3DCFF; max-width:56ch; }
 .sobre-citacao a{ color:var(--white); text-underline-offset:4px; }
 
 .cta-final .link-linkedin{

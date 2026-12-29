@@ -37,7 +37,7 @@
 .cons-fecho{ margin-top:32px; padding-top:22px; border-top:1px solid var(--line); }
 
 /* Simulação */
-.conta{ margin-inline:-8px; border-radius:18px; overflow:hidden; background:var(--white); box-shadow:var(--sombra-folha); }
+.conta{ margin-inline:-8px; border-radius:24px; overflow:hidden; background:var(--white); box-shadow:var(--sombra-folha); }
 .conta-campos{ padding:24px 20px; display:flex; flex-direction:column; gap:16px; }
 .conta-campos h3{ font-size:1.375rem; font-weight:500; line-height:1.25; }
 .conta-linha label,.conta-cenario legend{ display:block; margin-bottom:6px; font-size:.875rem; font-weight:500; }
@@ -55,13 +55,13 @@
   display:flex; align-items:center; justify-content:center; min-height:48px;
   border:1px solid var(--line-strong); border-radius:10px; font-size:.9375rem;
 }
-.conta-cenario input:checked + span{ background:var(--ink); border-color:var(--ink); color:var(--white); font-weight:500; }
+.conta-cenario input:checked + span{ background:var(--azul); border-color:var(--azul); color:var(--white); font-weight:500; }
 .conta-cenario input:focus-visible + span{ outline:2px solid var(--teal-bright); outline-offset:2px; }
-.conta-saida{ padding:28px 20px; background:var(--ink); color:var(--white); }
-.conta-rotulo{ font-size:.9375rem; color:#BFD6DB; }
+.conta-saida{ padding:28px 20px; background:var(--azul-fundo); color:var(--white); }
+.conta-rotulo{ font-size:.9375rem; color:#D3DCFF; }
 .conta-valor{ margin:4px 0 14px; font-size:2.75rem; line-height:1.1; letter-spacing:-.02em; color:var(--amber); font-variant-numeric:tabular-nums; overflow-wrap:anywhere; }
 .conta-trafego{ margin-top:14px; padding-top:14px; border-top:1px solid rgba(255,255,255,.2); }
-.conta-nota{ margin-top:18px; font-size:.84375rem; line-height:1.5; color:#BFD6DB; }
+.conta-nota{ margin-top:18px; font-size:.84375rem; line-height:1.5; color:#D3DCFF; }
 
 /* Quando contratar */
 .momento{ display:grid; gap:36px; }
@@ -86,7 +86,7 @@
 .entrega-lista{ display:grid; gap:24px; margin-bottom:48px; }
 .entrega-lista h3{ font-size:1.1875rem; font-weight:500; line-height:1.3; margin-bottom:6px; }
 .entrega-lista p{ color:var(--body); }
-.caso{ margin-inline:-8px; padding:28px 20px; border-radius:18px; background:var(--panel); display:grid; gap:36px; }
+.caso{ margin-inline:-8px; padding:28px 20px; border-radius:24px; background:var(--panel); display:grid; gap:36px; }
 .caso h3{ font-size:1.5rem; line-height:1.2; letter-spacing:-.01em; margin-bottom:12px; }
 .caso-texto p{ color:var(--body); }
 .caso-texto .btn{ margin-top:20px; }
@@ -107,16 +107,16 @@
 .cta-final .hero-ctas .btn-ambar{ justify-content:center; }
 
 /* Ligação com o CRO e com o resto do site */
-.cons-cro{ background:var(--ink); color:var(--white); }
+.cons-cro{ background:var(--azul-fundo); color:var(--white); }
 .cons-cro .wrap{ padding-block:64px; }
 .cons-cro h2{ margin-bottom:20px; }
-.cons-cro-texto p{ color:#D5E5E9; max-width:60ch; }
+.cons-cro-texto p{ color:#DCE4FF; max-width:60ch; }
 .cons-cro-texto p + p{ margin-top:14px; }
 .caminhos{ margin-top:40px; }
 .caminhos li{ border-top:1px solid rgba(255,255,255,.22); }
 .caminhos a{ display:block; padding-block:20px; text-decoration:none; }
 .caminhos strong{ display:block; font-size:1.1875rem; font-weight:500; text-decoration:underline; text-decoration-color:var(--amber); text-decoration-thickness:2px; text-underline-offset:7px; }
-.caminhos a > span{ display:block; margin-top:10px; font-size:.9375rem; color:#BFD6DB; }
+.caminhos a > span{ display:block; margin-top:10px; font-size:.9375rem; color:#D3DCFF; }
 .caminhos a:hover strong{ color:var(--amber); }
 .caminhos a:focus-visible{ outline-color:var(--amber); }
 

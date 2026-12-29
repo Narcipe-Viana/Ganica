@@ -1,0 +1,25 @@
+{
+  "porEstudo": {
+    "carrinho-abandonado-diagnostico-ga4": "carrinho",
+    "busca-interna-termo-mais-buscado-nao-vende": "busca",
+    "descricao-produto-ia-checar-antes-de-publicar": "descricao",
+    "confianca-horizontal-avaliacoes-prova-social-ecommerce": "prova_social",
+    "analisar-site-com-claude-no-chrome": "navegador"
+  },
+  "porTema": {
+    "checkout": "carrinho",
+    "mensuracao": "diagnostico",
+    "conversao": "priorizacao"
+  },
+  "alt": {
+    "diagnostico": "Lupa em 3D destacando uma coluna âmbar entre colunas azuis",
+    "priorizacao": "Blocos azuis em ordem decrescente, com uma esfera âmbar sobre o mais alto",
+    "execucao": "Bloco âmbar chegando ao espaço que falta em uma parede de blocos azuis",
+    "validacao": "Sinal de confirmação verde-água sobre um pedestal azul",
+    "carrinho": "Carrinho de compras branco com uma caixa âmbar deixada no chão",
+    "busca": "Barra de busca em 3D com uma lupa",
+    "descricao": "Ficha de produto em 3D com um brilho âmbar",
+    "prova_social": "Balão de conversa em 3D com cinco estrelas âmbar",
+    "navegador": "Janela de navegador em 3D com um cursor âmbar"
+  }
+}

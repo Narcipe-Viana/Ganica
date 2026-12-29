@@ -1,0 +1,11 @@
+{#- Capa de estudo no carrossel da home. Variáveis: e (item da coleção), loop. A imagem vem de _data/capas.json. -#}
+{%- set img = capas.porEstudo[e.data.slug] or capas.porTema[e.data.tema] or "diagnostico" -%}
+<article class="capa azul">
+  <img class="capa-img" src="/assets/img/azul/{{ img }}.webp" width="840" height="1050" alt="{{ capas.alt[img] }}" loading="lazy" decoding="async">
+  <div class="capa-texto">
+    {%- if e.data.date | ehNovo %}<span class="tag-novo">Novo</span>{% endif %}
+    <h3><a class="capa-titulo js-track-click" href="{{ e.url }}" data-cta-location="estudo_home_{{ loop.index }}">{{ (e.data.card_titulo or e.data.title) | semQuebraHifen | safe }}</a></h3>
+  </div>
+  <p class="capa-pe"><span><time datetime="{{ e.data.date | dataISO }}">{{ e.data.date | dataCurta }}</time> · {{ e.content | leitura }} min</span>
+    <span class="seta" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 10h14M11 4l6 6-6 6"/></svg></span></p>
+</article>

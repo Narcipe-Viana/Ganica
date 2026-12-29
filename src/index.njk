@@ -160,7 +160,11 @@ permalink: /index.html
 
 <main id="conteudo">
 
-<section class="hero com-trama">
+<section class="hero azul">
+  <picture class="hero-img">
+    <source media="(min-width:900px)" srcset="/assets/img/azul/hero_desktop.webp" width="2000" height="1042">
+    <img src="/assets/img/azul/hero_celular.webp" width="960" height="888" alt="Nó de fitas da marca Ganica em 3D, azul e âmbar, sobre fundo azul" fetchpriority="high">
+  </picture>
   <div class="wrap">
     <p class="rotulo">Consultoria de CRO para <span class="nw"><span class="nw">e-commerce</span></span></p>
     <h1>Seu tráfego já foi conquistado. O problema é o que acontece <em>depois do clique.</em></h1>
@@ -201,28 +205,33 @@ permalink: /index.html
     <p class="rotulo">Método</p>
     <h2 class="titulo-secao">Quatro etapas fixas em todo diagnóstico de CRO.</h2>
     <p class="metodo-intro">A mesma estrutura em qualquer projeto, independente do tamanho da operação.</p>
-    <ol class="metodo-etapas">
-      <li>
-        <p class="etapa-num">01</p>
+    <ol class="metodo-etapas trilho" id="trilhoMetodo" tabindex="0" aria-label="As quatro etapas">
+      <li class="capa azul">
+        <img class="capa-img" src="/assets/img/azul/diagnostico.webp" width="840" height="1050" alt="Lupa em 3D destacando uma coluna âmbar entre colunas azuis" loading="lazy" decoding="async">
+        <p class="etapa-num">Etapa 1</p>
         <h3>Diagnóstico</h3>
         <p>Verificação da estrutura de tracking (GTM, GA4) e auditoria de UX e funil para identificar onde a conversão está sendo perdida.</p>
       </li>
-      <li>
-        <p class="etapa-num">02</p>
+      <li class="capa azul">
+        <img class="capa-img" src="/assets/img/azul/priorizacao.webp" width="840" height="1050" alt="Blocos azuis em ordem decrescente, com uma esfera âmbar sobre o mais alto" loading="lazy" decoding="async">
+        <p class="etapa-num">Etapa 2</p>
         <h3>Priorização</h3>
         <p>Cada oportunidade encontrada é ordenada pelo impacto esperado na receita, não pelo volume de tarefas que ela gera.</p>
       </li>
-      <li>
-        <p class="etapa-num">03</p>
+      <li class="capa azul">
+        <img class="capa-img" src="/assets/img/azul/execucao.webp" width="840" height="1050" alt="Bloco âmbar chegando ao espaço que falta em uma parede de blocos azuis" loading="lazy" decoding="async">
+        <p class="etapa-num">Etapa 3</p>
         <h3>Execução</h3>
         <p>Implementação das mudanças de maior impacto dentro do prazo fechado combinado no início do projeto.</p>
       </li>
-      <li>
-        <p class="etapa-num">04</p>
+      <li class="capa azul">
+        <img class="capa-img" src="/assets/img/azul/validacao.webp" width="840" height="1050" alt="Sinal de confirmação verde-água sobre um pedestal azul" loading="lazy" decoding="async">
+        <p class="etapa-num">Etapa 4</p>
         <h3>Validação</h3>
         <p>Leitura dos resultados em cima dos dados reais, com recomendação clara dos próximos passos para o seu time.</p>
       </li>
     </ol>
+    <div class="setas" data-setas="trilhoMetodo"><button type="button" aria-label="Voltar"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M17 10H3M9 4l-6 6 6 6"/></svg></button><button type="button" aria-label="Avançar"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 10h14M11 4l6 6-6 6"/></svg></button></div>
   </div>
 </section>
 
@@ -261,13 +270,14 @@ permalink: /index.html
         <h2 class="titulo-secao">Estudos exclusivos de CRO</h2>
         <p>Conteúdo próprio e gratuito para ler: dado de mercado, heatmap real e comportamento de usuário.</p>
       </div>
-      <a href="/estudos/" class="btn btn-leve biblioteca-acao js-track-click" data-cta-location="estudo_home_todos">Ver todos os {{ total }} estudos →</a>
+      <a href="/estudos/" class="biblioteca-acao js-track-click" data-cta-location="estudo_home_todos">Ver todos os {{ total }} estudos <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 10h14M11 4l6 6-6 6"/></svg></a>
     </div>
-    <div class="biblioteca-lista">
-      {%- for e in collections.estudos.slice(0, 3) %}
-      {% set tag = "h3" %}{% set local = "estudo_home" %}{% include "partials/card-estudo.njk" %}
+    <div class="trilho biblioteca-trilho" id="trilhoEstudos" tabindex="0" role="group" aria-label="Estudos mais recentes">
+      {%- for e in collections.estudos.slice(0, 5) %}
+      {% include "partials/capa-estudo.njk" %}
       {%- endfor %}
     </div>
+    <div class="setas" data-setas="trilhoEstudos"><button type="button" aria-label="Voltar"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M17 10H3M9 4l-6 6 6 6"/></svg></button><button type="button" aria-label="Avançar"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 10h14M11 4l6 6-6 6"/></svg></button></div>
   </div>
 </section>
 
@@ -307,13 +317,13 @@ permalink: /index.html
   </div>
 </section>
 
-<section id="contato" class="contato secao">
+<section id="contato" class="contato azul secao">
   <div class="wrap">
     <div>
       <h2>Pronto pra ver onde sua conversão está travando?</h2>
       <p class="contato-intro">Me conta sobre sua operação e eu digo se faz sentido começarmos por um diagnóstico.</p>
     </div>
-    <div>
+    <div class="contato-cartao clara">
       <form id="diagForm" class="diag-form">
         <input type="hidden" name="access_key" value="8396b81e-8425-4158-b713-f147ddb9eadc">
         <input type="hidden" name="subject" value="Novo pedido de diagnóstico, site Ganica">
@@ -516,6 +526,24 @@ permalink: /index.html
           submitBtn.disabled = false;
           submitBtn.textContent = textoEnviar;
         });
+    });
+  })();
+
+  // Setas dos trilhos horizontais (método e estudos). O trilho rola sozinho com o dedo.
+  (function(){
+    document.querySelectorAll('.setas').forEach(function(s){
+      var trilho = document.getElementById(s.dataset.setas), b = s.querySelectorAll('button');
+      function passo(){ var i = trilho.children; return i.length > 1 ? i[1].offsetLeft - i[0].offsetLeft : trilho.clientWidth; }
+      function estado(){
+        var sobra = trilho.scrollWidth - trilho.clientWidth;
+        s.hidden = sobra < 8;
+        b[0].disabled = trilho.scrollLeft < 8;
+        b[1].disabled = trilho.scrollLeft > sobra - 8;
+      }
+      b[0].addEventListener('click', function(){ trilho.scrollBy({ left:-passo(), behavior:'smooth' }); });
+      b[1].addEventListener('click', function(){ trilho.scrollBy({ left:passo(), behavior:'smooth' }); });
+      trilho.addEventListener('scroll', estado, { passive:true });
+      addEventListener('resize', estado); estado();
     });
   })();
 

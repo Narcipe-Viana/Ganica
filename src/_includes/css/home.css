@@ -49,11 +49,11 @@
 .oferta-texto p:last-child{ margin-top:16px; color:var(--body); }
 .folha{
   padding:24px 20px 20px;
-  background:var(--white); border-radius:18px; box-shadow:var(--sombra-folha);
+  background:var(--white); border-radius:var(--raio); box-shadow:var(--sombra-folha);
 }
 .folha h3{ margin-bottom:16px; font-size:1.25rem; font-weight:500; line-height:1.25; }
 .prazos{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
-.prazo{ padding:14px; background:#F1F7F8; border-radius:12px; }
+.prazo{ padding:14px; background:var(--panel); border-radius:12px; }
 .prazo strong{ display:block; font-size:1.5625rem; font-weight:400; line-height:1.15; }
 .prazo span{ display:block; margin-top:4px; font-size:.84375rem; line-height:1.35; color:var(--body); }
 .folha h4{ margin:24px 0 12px; font-size:.9375rem; font-weight:500; }
@@ -290,3 +290,128 @@
   .diag-campo input,.diag-campo select{ min-height:52px; }
   .diag-acoes .btn{ min-height:54px; }
 }
+
+/* ==========================================================
+   Comunicação azul: cartões grandes, imagem 3D e detalhe em menta
+   ========================================================== */
+.hero{ position:relative; overflow:hidden; margin-inline:12px; border-radius:var(--raio); display:flex; flex-direction:column; }
+.hero .wrap{ position:relative; width:100%; padding:32px 20px 0; }
+.hero-img{ order:2; display:block; margin-top:-28px; }
+.hero-img img{ width:100%; height:auto; -webkit-mask-image:linear-gradient(transparent,#000 26%); mask-image:linear-gradient(transparent,#000 26%); }
+
+/* Trilho horizontal */
+.trilho{
+  display:flex; gap:12px; margin-inline:calc(var(--gutter) * -1); padding-inline:var(--gutter);
+  overflow-x:auto; scroll-snap-type:x mandatory; scroll-padding-inline:var(--gutter); scrollbar-width:none;
+}
+.trilho::-webkit-scrollbar{ display:none; }
+.trilho:focus-visible{ outline:2px solid var(--teal-bright); outline-offset:4px; }
+.setas{ display:flex; gap:8px; margin-top:20px; }
+.setas button{
+  width:48px; height:48px; display:grid; place-items:center; cursor:pointer;
+  background:var(--azul); color:#fff; border:0; border-radius:50%; transition:background .15s ease;
+}
+.setas button:hover{ background:var(--azul-hover); }
+.setas button:disabled{ background:var(--panel); color:var(--muted); cursor:default; }
+
+/* Capa azul */
+.capa{
+  position:relative; isolation:isolate; flex:0 0 min(80vw,310px); min-height:440px; overflow:hidden; scroll-snap-align:start;
+  border-radius:var(--raio); padding:24px 22px; display:flex; flex-direction:column;
+  background:linear-gradient(#1233CD 0,#1233CD 40%,#1B3FE2 100%);
+}
+.capa-img{
+  position:absolute; z-index:-1; inset:auto 0 0; width:100%; height:auto;
+  -webkit-mask-image:linear-gradient(transparent,#000 24%); mask-image:linear-gradient(transparent,#000 24%);
+}
+.capa-texto{ display:flex; flex-direction:column; align-items:flex-start; gap:12px; }
+.capa h3{ font-size:1.25rem; font-weight:500; line-height:1.22; letter-spacing:-.005em; }
+.capa-titulo{ text-decoration:none; }
+.capa-titulo::after{ content:""; position:absolute; inset:0; z-index:1; }
+.capa:has(.capa-titulo:focus-visible){ outline:3px solid var(--menta); outline-offset:2px; }
+.capa-titulo:focus-visible{ outline:none; }
+.capa-pe{ margin-top:auto; display:flex; align-items:center; justify-content:space-between; font-size:.875rem; color:#fff; }
+.seta{ width:44px; height:44px; display:grid; place-items:center; border-radius:50%; background:#fff; color:var(--marinho); transition:background .15s ease; }
+.capa:hover .seta{ background:var(--menta); }
+.biblioteca-trilho .capa{ min-height:480px; padding-bottom:18px; }
+.biblioteca-trilho .capa-img{ bottom:44px; -webkit-mask-image:linear-gradient(transparent,#000 24%,#000 88%,transparent); mask-image:linear-gradient(transparent,#000 24%,#000 88%,transparent); }
+
+/* Método */
+.metodo-etapas{ flex-direction:row; gap:12px; padding-left:var(--gutter); border-left:0; }
+.metodo-etapas .capa{ text-align:center; align-items:center; }
+.metodo-etapas .etapa-num{ margin-bottom:6px; font-size:.875rem; color:var(--teal); }
+.metodo-etapas h3{ margin-bottom:8px; font-size:1.625rem; font-weight:400; }
+.metodo-etapas p:last-child{ font-size:.9375rem; line-height:1.45; }
+
+/* Oferta */
+.oferta{ background:var(--panel); }
+.prazo{ background:var(--azul-fundo); color:#fff; border-radius:18px; }
+.prazo span{ color:#DCE4FF; }
+
+/* Biblioteca */
+.biblioteca{ background:var(--white); }
+.biblioteca .wrap{ padding-inline:var(--gutter); }
+.biblioteca-topo{ padding:0 0 24px; }
+.biblioteca-acao{ display:inline-flex; align-items:center; gap:10px; min-height:44px; padding:0; font-weight:500; text-decoration:none; white-space:nowrap; }
+.biblioteca-acao:hover{ color:var(--azul); }
+
+/* Princípios */
+.principios{ padding-top:0; }
+.principios-lista{ gap:12px; }
+.principio{ padding:26px 22px; background:var(--panel); border-radius:var(--raio); }
+.principio::before{ display:none; }
+.principio h3{ font-size:1.3125rem; line-height:1.22; color:var(--azul); }
+
+/* Sobre */
+.sobre-foto{ margin-inline:12px; border-radius:var(--raio); overflow:hidden; }
+
+/* Contato */
+.contato{ margin-inline:12px; border-radius:var(--raio); background:var(--azul-fundo); padding-block:48px 12px; }
+.contato .wrap{ padding-inline:12px; }
+.contato .wrap > div:first-child{ padding-inline:8px; }
+.contato-cartao{ padding:24px 18px; border-radius:20px; }
+.diag-campo input,.diag-campo select,.diag-campo textarea{ background:var(--white); border-radius:14px; }
+.diag-sucesso{ padding:8px; box-shadow:none; }
+
+@media (min-width:900px){
+  .hero{ margin-inline:20px; border-radius:36px; min-height:min(680px,calc(100vh - 100px)); justify-content:center; background:#1130C4; }
+  .hero-img{ position:absolute; inset:0; margin:0; }
+  .hero-img img{ width:100%; height:100%; object-fit:cover; object-position:100% 60%; -webkit-mask-image:none; mask-image:none; }
+  .hero .wrap{ padding:56px max(var(--gutter),calc((100% - 1240px)/2 + var(--gutter))); max-width:none; }
+  .hero h1{ max-width:11em; font-size:clamp(2.375rem,3.7vw,3.375rem); line-height:1.08; }
+  .hero-baixo{ flex-direction:column; align-items:flex-start; gap:28px; }
+  .hero-sub{ flex:none; max-width:460px; }
+  .hero-nota{ color:var(--body); }
+
+  .trilho{ gap:16px; }
+  .capa{ flex-basis:320px; padding:28px 26px; }
+  .metodo-etapas{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; overflow:visible; margin:0; padding:0; }
+  .metodo-etapas li{ border-top:0; }
+  .metodo-etapas li.capa{ padding:28px 20px; min-height:460px; }
+  .metodo-etapas .etapa-num{ margin-bottom:6px; }
+  .metodo-etapas h3{ font-size:1.625rem; }
+
+  .biblioteca-topo{ flex-wrap:nowrap; }
+  .biblioteca .setas{ margin-top:24px; }
+  .principios-lista{ gap:16px; }
+  .principio{ padding:30px 28px; }
+  .principio h3{ font-size:1.375rem; margin-bottom:10px; }
+
+  .sobre{ padding-inline:var(--gutter); }
+  .sobre-foto{ margin:0; border-radius:36px; }
+  .sobre-texto{ padding-right:0; }
+  .contato{ margin-inline:20px; border-radius:36px; margin-top:clamp(56px,6vw,96px); padding-block:clamp(40px,5vw,72px); }
+  .contato .wrap{ padding-inline:var(--gutter); }
+  .contato .wrap > div:first-child{ padding:0; }
+  .contato-cartao{ padding:32px; border-radius:var(--raio); }
+}
+
+.metodo{ padding-top:0; }
+@media (min-width:900px){
+  .rotulo{ font-size:.9375rem; }
+  .biblioteca{ overflow-x:clip; }
+  .biblioteca-trilho{ --fim:max(var(--gutter),calc((100vw - 1240px)/2 + var(--gutter))); margin-right:calc(var(--fim) * -1); padding-right:var(--fim); }
+}
+@media (min-width:900px){ .hero h1 em{ white-space:nowrap; } }
+@media (min-width:600px) and (max-width:899px){ .hero-img{ margin-top:0; } .hero-img img{ height:580px; object-fit:cover; object-position:50% 100%; -webkit-mask-image:linear-gradient(transparent,#000 9%); mask-image:linear-gradient(transparent,#000 9%); } .capa{ flex-basis:300px; } }
+@media (min-width:900px) and (max-width:1199px){ .hero{ min-height:0; } .hero-sub{ max-width:340px; font-size:1rem; } .hero h1{ font-size:2.25rem; } .hero-ctas{ gap:12px 16px; } .hero-img img{ object-position:100% 50%; } .metodo-etapas li.capa{ padding-inline:16px; min-height:480px; } }
