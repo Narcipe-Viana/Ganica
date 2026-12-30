@@ -1,0 +1,16 @@
+# Fila de imagens de um estudo (uma imagem por estudo). O nome do arquivo é o slug do estudo.
+pasta: promessa-checkout
+imagens:
+  - arquivo: abandono-de-carrinho-promessa-anuncio-checkout.webp
+    depois_de: "*Tabela: leitura da Ganica dos pontos em que a promessa do anúncio é conferida no checkout.*"
+    alt: "Abandono de carrinho por promessa quebrada: preço, frete, prazo e desconto do anúncio conferidos no checkout"
+    legenda: "Quatro dos pontos em que a promessa do anúncio é conferida no checkout. Imagem: Ganica."
+    prompt: >
+      Infográfico vertical com um caminho de compra de cima para baixo, ligado por uma linha
+      tracejada. Título grande no topo, em duas linhas: "Onde o checkout confere o anúncio".
+      No alto, um cartão com um megafone 3D e o rótulo "Anúncio".
+      Abaixo, quatro cartões em sequência, cada um com um ícone 3D à esquerda e um rótulo à direita:
+      etiqueta de preço 3D com "Preço"; caminhão de entrega 3D com "Frete";
+      relógio 3D com "Prazo"; cupom 3D com "Desconto".
+      Na base, um cartão âmbar maior, com um carrinho de compras 3D e o rótulo "Checkout".
+      Cada texto aparece uma única vez, exatamente como está entre aspas.

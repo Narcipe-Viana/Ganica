@@ -425,7 +425,10 @@ pautas:
 
   - id: 14
     tipo: m30
-    status: fila
+    status: publicada
+    publicado_em: 2026-12-30
+    slug: integridade-marca-promessa-anuncio-checkout
+    revisao: "Publicado em 30/12/2026 (quarta sem sinal do Trends que passasse no critério: boato do Pix taxado sem leitura de CRO, demais sinais de marca ou navegação) após 3 rodadas de revisão independente. Corrigidos: tese tratada como hipótese, dado brasileiro da Opinion Box 2026 com a base certa, exemplo de benefícios empilhados declarado hipotético, comportamento do Merchant Center conforme a documentação, art. 35 do CDC completo e leitura do livro restrita ao resumo permitido."
     titulo_provisorio: "Integridade de marca: onde a promessa do anúncio morre no checkout"
     conceito: "Modelo dos 3 Is (identidade, integridade, imagem): posicionamento sem entrega vira promessa vazia; credo 5 (pacote justo a preço justo)."
     campo: [C6, C1]

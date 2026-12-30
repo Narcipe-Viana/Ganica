@@ -134,7 +134,7 @@ A leitura começa pela maior queda, mas sem tratar o número como causa. Num exe
 
 A pesquisa do Baymard ajuda a priorizar as hipóteses. Deixando de lado quem só estava olhando, os motivos mais citados foram custos extras altos, como frete e taxas (40%), entrega lenta (20%), falta de confiança para informar o cartão (19%), a exigência de criar conta (18%), um checkout longo ou complicado (17%) e erros no site (17%). Entre os demais estão não conseguir ver o custo total antes (12%) e cartão recusado (10%).
 
-No exemplo, a maior queda (55%) está antes do checkout. Parte dela é de quem só estava olhando; na parte que depende da loja, a primeira hipótese é o custo do frete calculado no carrinho. Se a resposta for frete grátis, o estudo sobre [frete grátis e valor mínimo](/frete-gratis-valor-minimo-ecommerce.html) mostra como definir a régua sem perder margem. Já a queda de 30% no fim pede, antes, a conferência do rastreamento.
+No exemplo, a maior queda (55%) está antes do checkout. Parte dela é de quem só estava olhando; na parte que depende da loja, a primeira hipótese é o custo do frete calculado no carrinho. Quando o anúncio prometeu um frete ou um preço que o carrinho não confirma, o estudo sobre [a promessa do anúncio no checkout](/integridade-marca-promessa-anuncio-checkout.html) mostra como conferir cada tela. Se a resposta for frete grátis, o estudo sobre [frete grátis e valor mínimo](/frete-gratis-valor-minimo-ecommerce.html) mostra como definir a régua sem perder margem. Já a queda de 30% no fim pede, antes, a conferência do rastreamento.
 
 ## O que conferir no rastreamento antes de concluir?
 
