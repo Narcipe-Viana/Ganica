@@ -131,6 +131,20 @@ def frontmatter(md_path):
     return yaml.safe_load(partes[1]) or {}, partes[2]
 
 
+def checar_imagens_schema(pg, no, campo=""):
+    """Todo ImageObject (menos a logo) leva os campos que o Google pede em Metadados de imagens."""
+    if isinstance(no, list):
+        for x in no:
+            checar_imagens_schema(pg, x, campo)
+    elif isinstance(no, dict):
+        if no.get("@type") == "ImageObject" and campo != "logo":
+            falta = [c for c in ("contentUrl", "creator", "creditText", "copyrightNotice", "license", "acquireLicensePage") if not no.get(c)]
+            if falta:
+                erro(pg, f"ImageObject sem {', '.join(falta)}: {no.get('url')}")
+        for k, v in no.items():
+            checar_imagens_schema(pg, v, k)
+
+
 def checar_estrutura(foco=None):
     hashes = carregar_bloqueio()
     if not SITE.exists():
@@ -197,7 +211,7 @@ def checar_estrutura(foco=None):
         # 3. JSON-LD válido
         for bloco in ex.jsonld:
             try:
-                json.loads(bloco)
+                checar_imagens_schema(pg, json.loads(bloco))
             except json.JSONDecodeError as e:
                 erro(pg, f"JSON-LD inválido: {e}")
 
@@ -371,7 +385,7 @@ def checar_navegador(foco=None):
     porta = srv.server_address[1]
     threading.Thread(target=srv.serve_forever, daemon=True).start()
 
-    paginas = ["/", "/estudos/", "/sobre/", "/consultoria-de-ecommerce/"] + [
+    paginas = ["/", "/estudos/", "/sobre/", "/consultoria-de-ecommerce/", "/uso-de-imagens/"] + [
         "/" + p.name for p in sorted(SITE.glob("*.html")) if p.name != "index.html"
     ]
     if foco:
