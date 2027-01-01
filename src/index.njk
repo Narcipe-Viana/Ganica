@@ -105,7 +105,7 @@ permalink: /index.html
       "about": { "@id": "{{ site.url }}/#organization" },
       "mainEntity": { "@id": "{{ site.url }}/#diagnostico" },
       "hasPart": { "@id": "{{ site.url }}/#perguntas-frequentes" },
-      "primaryImageOfPage": { "@type": "ImageObject", "url": "{{ site.url }}/assets/og/ganica.png", "width": 1200, "height": 630 }{% if ultimo %},
+      "primaryImageOfPage": { "@type": "ImageObject", "url": "{{ site.url }}/assets/og/ganica.png", "contentUrl": "{{ site.url }}/assets/og/ganica.png", {% include "partials/imagem-direitos.njk" %}, "width": 1200, "height": 630 }{% if ultimo %},
       "dateModified": "{{ (ultimo.data.updated or ultimo.data.date) | dataISO }}"{% endif %}
     },
     {
