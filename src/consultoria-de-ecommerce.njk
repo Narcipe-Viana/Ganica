@@ -194,7 +194,7 @@ permalink: /consultoria-de-ecommerce/index.html
         </div>
         <div class="conta-linha">
           <label for="contaTicket">Valor médio do pedido, em reais</label>
-          <input id="contaTicket" type="text" inputmode="numeric" value="200" maxlength="7">
+          <input id="contaTicket" type="text" inputmode="decimal" value="200" maxlength="13">
         </div>
         <fieldset class="conta-cenario">
           <legend>E se a conversão subisse</legend>
@@ -206,11 +206,12 @@ permalink: /consultoria-de-ecommerce/index.html
         </fieldset>
       </form>
       <div class="conta-saida" id="contaSaida" aria-live="polite">
-        <p class="conta-rotulo">A mais por mês, com as mesmas visitas</p>
+        <p class="conta-rotulo">A mais em vendas por mês, com as mesmas visitas</p>
         <p class="conta-valor" id="contaValor">R$ 20.000</p>
         <p id="contaConversao">A conversão iria de 1,00% para 1,20%, com 100 pedidos a mais.</p>
         <p class="conta-trafego" id="contaTrafego">Para chegar ao mesmo valor só com tráfego, a loja precisaria de 10.000 visitas a mais todo mês.</p>
-        <p class="conta-nota">É uma simulação, não uma promessa. Ela supõe que o valor médio do pedido não muda e que as visitas novas comprariam como as atuais.</p>
+        <p class="conta-nota">É uma simulação, não uma promessa. Ela supõe que o valor médio do pedido não muda e que as visitas novas comprariam como as atuais. O valor é de vendas, não de lucro.</p>
+        <a href="/#contato" class="btn btn-ambar btn-bloco conta-cta js-track-click" data-cta-location="consultoria_conta">Ver onde a venda se perde</a>
       </div>
     </div>
   </div>
@@ -375,7 +376,24 @@ permalink: /consultoria-de-ecommerce/index.html
     var taxa = new Intl.NumberFormat('pt-BR', { minimumFractionDigits:2, maximumFractionDigits:2 });
     var usado = false;
 
-    function ler(campo){ return parseInt(campo.value.replace(/\D/g, ''), 10) || 0; }
+    var dinheiro = new Intl.NumberFormat('pt-BR', { minimumFractionDigits:2, maximumFractionDigits:2 });
+
+    // Vírgula ou ponto seguido de 1 ou 2 dígitos no fim são centavos (189,90 ou 189.90);
+    // qualquer outro separador é de milhar (1.250 ou 1.250,00).
+    function lerValor(texto){
+      var partes = texto.trim().match(/^(.*?)(?:[.,](\d{1,2}))?$/);
+      var inteiro = partes[1].replace(/\D/g, '');
+      if(!inteiro && !partes[2]) return 0;
+      return parseFloat((inteiro || '0') + '.' + (partes[2] || '0'));
+    }
+    // Visitas e pedidos são números inteiros: só a vírgula separa casas decimais, que são ignoradas.
+    function lerInteiro(texto){ return parseInt(texto.split(',')[0].replace(/\D/g, ''), 10) || 0; }
+    function ler(campo){ return campo.id === 'contaTicket' ? lerValor(campo.value) : lerInteiro(campo.value); }
+    function formatar(campo){
+      var n = ler(campo);
+      if(!n) return '';
+      return n % 1 ? dinheiro.format(n) : numero.format(n);
+    }
 
     function calcular(){
       var visitas = ler(campos[0]), pedidos = ler(campos[1]), ticket = ler(campos[2]);
@@ -400,7 +418,7 @@ permalink: /consultoria-de-ecommerce/index.html
 
     form.addEventListener('submit', function(e){ e.preventDefault(); });
     campos.forEach(function(campo){
-      campo.addEventListener('blur', function(){ var n = ler(campo); campo.value = n ? numero.format(n) : ''; });
+      campo.addEventListener('blur', function(){ campo.value = formatar(campo); calcular(); });
     });
     form.addEventListener('input', function(){
       calcular();
