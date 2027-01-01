@@ -150,7 +150,7 @@ Três combinados valem mais que o ajuste na plataforma de mídia:
 
 1. **Dois números no relatório, não um.** Conversão do tráfego novo e do recorrente, por canal, sempre juntas, pelo princípio do estudo sobre [tráfego desqualificado](/taxa-de-conversao-nao-sobe-trafego-desqualificado.html): média que mistura públicos não serve para decidir.
 2. **Meta por papel do canal.** Canal de entrada responde por gente nova; canal de base, por recompra.
-3. **Página certa para cada público.** O visitante novo precisa de prova; o cliente antigo, de caminho curto. O estudo sobre [persona comportamental](/persona-ecommerce-cro-comportamental.html) mostra como virar prioridade de página, e o de [taxa de conversão do e-commerce](/taxa-de-conversao-ecommerce.html), onde isso entra na análise geral.
+3. **Página certa para cada público.** O visitante novo precisa de prova; o cliente antigo, de caminho curto. O estudo sobre [persona comportamental](/persona-ecommerce-cro-comportamental.html) mostra como virar prioridade de página, e o de [taxa de conversão do e-commerce](/taxa-de-conversao-ecommerce.html), onde isso entra na análise geral. Para trabalhar a volta do cliente, o guia de [como vender mais no e-commerce](/como-aumentar-vendas-online.html) trata a recompra como uma alavanca própria.
 
 ## O que ainda não sabemos
 

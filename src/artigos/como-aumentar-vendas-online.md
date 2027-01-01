@@ -126,7 +126,7 @@ Comece pela alavanca mais fraca da sua loja, e o caminho para descobrir qual é 
 
 Um exemplo hipotético mostra as três etapas juntas. Uma loja compara novembro com o novembro anterior e vê que as visitas cresceram 20%, o ticket médio ficou parado e a recompra se manteve. A conversão, porém, é de 2% no computador e de 0,8% no celular. A leitura é clara: as visitas estão chegando, e a venda se perde no celular. Por isso, a decisão dessa loja não é comprar mais anúncio, e sim fazer uma compra completa pelo celular, corrigir o que travar e acompanhar a conversão do celular nas semanas seguintes.
 
-Esse exemplo também mostra o erro mais comum nessa ordem. É um padrão que encontramos com frequência em diagnósticos: marcas que cresceram pela busca gratuita do Google e por acesso direto decidem comprar anúncios e pagam para levar visitantes a páginas que ainda não convertem bem. Ao fim das três etapas, você deve conseguir completar uma frase simples: "o número mais fraco da minha loja é este, e vou começar por esta seção". As próximas seções do guia mostram o que fazer em cada caso.
+Esse exemplo também mostra o erro mais comum nessa ordem. É um padrão que encontramos com frequência em diagnósticos: marcas que cresceram pela busca gratuita do Google e por acesso direto decidem comprar anúncios e pagam para levar visitantes a páginas que ainda não convertem bem. O estudo sobre [investir em CRO](/investir-em-cro-ecommerce.html) mostra quanto isso pesa no custo de cada venda. Ao fim das três etapas, você deve conseguir completar uma frase simples: "o número mais fraco da minha loja é este, e vou começar por esta seção". As próximas seções do guia mostram o que fazer em cada caso.
 
 ## Como atrair mais visitantes que compram?
 
@@ -134,12 +134,12 @@ Atrair mais visitantes só ajuda quando eles chegam com vontade de comprar o que
 
 - **Busca do Google (SEO):** SEO é o trabalho de fazer a loja aparecer de graça na busca. Comece pelas páginas de categoria e de produto, com nomes que as pessoas realmente digitam e descrições que respondem às dúvidas de quem vai comprar.
 - **Google Shopping sem pagar:** desde outubro de 2020, segundo o [Blog do Google Brasil](https://blog.google/intl/pt-br/produtos/explore-e-encontre-respostas/google-shopping-agora-varejistas-podem-exibir-produtos-gratuitamente/), lojas brasileiras podem aparecer na aba Shopping sem comprar anúncio. Para isso, os produtos precisam estar cadastrados no Google Merchant Center, a ferramenta gratuita do Google para catálogos de lojas.
-- **Anúncios:** anúncios no Google e nas redes trazem visitas rápido, mas cada clique custa. Comece pelas buscas com intenção clara, como o nome do produto, e meça o custo de cada venda, não só o de cada clique.
+- **Anúncios:** anúncios no Google e nas redes trazem visitas rápido, mas cada clique custa. Comece pelas buscas com intenção clara, como o nome do produto, e meça o custo de cada venda, não só o de cada clique. Se a conversão caiu logo depois de uma campanha nova, veja [como separar o efeito do tráfego do efeito do site](/taxa-de-conversao-nao-sobe-trafego-desqualificado.html).
 - **Marketplaces:** os marketplaces já têm gente procurando produtos, então funcionam como vitrine extra. Em troca, cobram comissão e ficam com o contato do cliente.
 - **Conteúdo e redes sociais:** mostrar o produto em uso e responder dúvidas reais ajuda a marca a ser lembrada. É um caminho mais lento, que soma com o tempo.
 - **Datas comemorativas:** Black Friday, Natal e Dia das Mães concentram procura. Prepare com antecedência, como mostra o [guia de Natal e Ano Novo](/como-vender-mais-natal-ano-novo-ecommerce.html).
 
-Combinar canais funciona melhor do que apostar em um só, desde que cada um seja comparado pelo que vende. Na comparação, separe clientes novos de clientes que voltaram, porque o canal que parece campeão às vezes só recebe quem já comprava; a análise de [conversão por canal](/conversao-por-canal-novo-vs-recorrente.html) mostra como fazer essa separação.
+Combinar canais funciona melhor do que apostar em um só, desde que cada um seja comparado pelo que vende. Na comparação, separe clientes novos de clientes que voltaram, porque o canal que parece campeão às vezes só recebe quem já comprava; a análise de [conversão por canal](/conversao-por-canal-novo-vs-recorrente.html) mostra como fazer essa separação. Essa conta só fecha quando o GA4 sabe de onde veio cada pedido, e por isso vale conferir antes [as vendas que aparecem sem origem](/venda-sem-origem-ga4-direto-not-set.html).
 
 ## Como fazer mais visitantes comprarem?
 
@@ -149,12 +149,13 @@ Mais visitantes compram quando a loja tira as dúvidas e os obstáculos do camin
 
 - **Velocidade:** página lenta faz o cliente desistir. Em um [estudo da Deloitte para o Google](https://web.dev/case-studies/milliseconds-make-millions?hl=pt-br), com sites dos Estados Unidos e da Europa, deixar o site móvel 0,1 segundo mais rápido esteve ligado a 8,4% mais conversão no varejo. No Brasil não há estudo público igual, mas a direção ajuda a priorizar.
 - **Página de produto que responde:** fotos reais de vários ângulos, um vídeo curto do produto em uso, medidas e uma descrição que responde às dúvidas mais comuns. O estudo sobre [estrutura da página de produto](/estrutura-pagina-de-produto-ecommerce.html) mostra a ordem dessas informações.
-- **Avaliações de clientes:** peça avaliação depois da entrega e mostre as notas na página do produto, inclusive as críticas respondidas.
+- **Busca da própria loja:** quem usa a busca interna diz com as próprias palavras o que quer comprar. Compare [o que os clientes procuram com o que eles compram](/busca-interna-termo-mais-buscado-nao-vende.html) para achar categorias com muito interesse e pouca venda.
+- **Avaliações de clientes:** peça avaliação depois da entrega e mostre as notas na página do produto, inclusive as críticas respondidas. O estudo sobre [prova social no e-commerce](/confianca-horizontal-avaliacoes-prova-social-ecommerce.html) mostra onde elas ajudam mais.
 - **Atendimento na hora da dúvida:** um chat ou um WhatsApp que responde rápido tira a dúvida no momento em que o cliente está decidindo. A seção sobre WhatsApp, mais abaixo, mostra como fazer isso sem perder a medição.
 - **Confiança:** CNPJ, endereço, política de troca e atendimento fáceis de achar. Quem desconfia procura esses dados, muitas vezes no [rodapé da loja](/rodape-ecommerce-confianca-saude.html).
 - **Etapa por etapa:** veja em qual passo da compra as pessoas param (produto, carrinho, pagamento). Esse caminho de passos é o que se chama de funil. Às vezes a perda está [numa etapa só do celular](/conversao-checkout-mobile-funil-por-dispositivo.html), e redesenhar o site inteiro ataca o lugar errado.
 
-Com a compra-teste e essa lista em mãos, o próximo passo é transformar as anotações em fila de trabalho. Corrija primeiro o que aparece mais cedo no caminho de compra, porque um problema na página de produto impede o cliente de chegar ao carrinho. Depois de cada correção, acompanhe a conversão do celular por algumas semanas: se ela subir, siga para o próximo item; se não mudar, o problema está em outra etapa.
+Com a compra-teste e essa lista em mãos, o próximo passo é transformar as anotações em fila de trabalho. Corrija primeiro o que aparece mais cedo no caminho de compra, porque um problema na página de produto impede o cliente de chegar ao carrinho. Depois de cada correção, acompanhe a conversão do celular por algumas semanas: se ela subir, siga para o próximo item; se não mudar, o problema está em outra etapa. Para se aprofundar nesse diagnóstico, o guia de [taxa de conversão do e-commerce](/taxa-de-conversao-ecommerce.html) mostra como abrir o número por etapa, canal e aparelho.
 
 ## Por que tanta gente desiste no carrinho e no checkout?
 
@@ -178,10 +179,10 @@ Para separar uma parte da outra, o Baymard perguntou aos compradores dos Estados
 No Brasil, o recado é o mesmo. Na pesquisa E-Consumidor, citada no NuvemCommerce 2026, o frete muito caro aparece como o principal motivo para desistir de uma compra online, com 57% de citações. Por isso, a ordem de correção do checkout costuma ser esta:
 
 1. **Frete à vista desde a página do produto.** Um campo de CEP que mostra valor e data de entrega evita a surpresa no fim. Se for oferecer frete grátis, calcule o valor mínimo sobre a margem do produto, e não por imitação do concorrente.
-2. **Compra sem cadastro obrigatório.** Peça só o que é preciso para entregar e cobrar; a criação de conta pode ser oferecida depois do pedido.
+2. **Compra sem cadastro obrigatório.** Peça só o que é preciso para entregar e cobrar; a criação de conta pode ser oferecida depois do pedido. Veja [quais campos pedir no checkout](/formulario-checkout-campos-ecommerce.html) de uma loja brasileira.
 3. **Os meios de pagamento que o brasileiro usa.** Segundo o [Global Payments Report 2026](https://www.portaltela.com/economia/2026/05/25/pix-atinge-42-dos-pagamentos-online-no-brasil/), o Pix teve 42% do valor pago no e-commerce brasileiro em 2025, e o cartão de crédito, 40%. Nas lojas da Nuvemshop, o Pix ficou com 49% das transações. Pix fácil de copiar e parcelamento claro no cartão cobrem a maior parte das compras, como detalha o estudo sobre [desconto no Pix](/desconto-pix-ecommerce-friccao-checkout.html).
 4. **Recuperação de carrinho abandonado.** Quem deixou produtos no carrinho e autorizou contato pode receber um lembrete por e-mail ou WhatsApp. Segundo o NuvemCommerce 2026, 35% dos lojistas pesquisados usam esse recurso.
-5. **Nada que distraia no último passo.** Um [campo de cupom](/campo-de-cupom-checkout-ecommerce.html) em destaque, por exemplo, pode mandar o cliente procurar desconto fora da loja.
+5. **Nada que distraia no último passo.** Um [campo de cupom](/campo-de-cupom-checkout-ecommerce.html) em destaque, por exemplo, pode mandar o cliente procurar desconto fora da loja. O mesmo vale para preço, prazo ou oferta que mudam no fim: confira se [o checkout cumpre o que o anúncio prometeu](/integridade-marca-promessa-anuncio-checkout.html).
 
 Para saber se essas correções funcionaram, acompanhe a parte dos carrinhos que vira pedido, separada entre celular e computador. Se essa taxa subir depois das mudanças, o checkout deixou de ser o gargalo, e a próxima alavanca da lista passa a ser a prioridade. Para descobrir em que etapa do carrinho ao pedido a sua loja perde a venda, o estudo sobre [carrinho abandonado](/carrinho-abandonado-diagnostico-ga4.html) mostra o passo a passo no GA4.
 

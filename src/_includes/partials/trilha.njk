@@ -3,18 +3,47 @@
     O link para a consultoria fica no texto de cada estudo, com frase própria. -#}
 {%- set t = temas[tema] if tema else null -%}
 {%- set trilha = collections.estudos | trilhaDoTema(slug, tema, t.guia) if t else null -%}
-{%- if trilha and trilha.itens.length %}
+{%- set cluster = clusters | clusterDoEstudo(slug, collections.estudos) -%}
+{%- if cluster and cluster.ehPilar %}
+{#- No guia principal, o mapa do cluster substitui a trilha do tema -#}
+<section class="trilha" aria-labelledby="mapa-titulo">
+  <div class="wrap">
+    <div class="trilha-caixa">
+      <h2 id="mapa-titulo">{{ cluster.titulo | semQuebraHifen | safe }}</h2>
+      <p class="mapa-abertura">{{ cluster.abertura }}</p>
+      <div class="mapa">
+        {%- for g in cluster.grupos %}
+        <div class="mapa-grupo">
+          <h3>{{ g.nome }}</h3>
+          <p>{{ g.pergunta }}</p>
+          <ul>
+            {%- for e in g.estudos %}
+            <li><a href="{{ e.url }}">{{ e.rotulo }}</a></li>
+            {%- endfor %}
+          </ul>
+        </div>
+        {%- endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+{%- elif trilha and trilha.itens.length %}
 <section class="trilha" aria-labelledby="trilha-titulo">
   <div class="wrap">
     <div class="trilha-caixa">
       <h2 id="trilha-titulo">{{ "Todos os estudos" if trilha.ehGuia else "Continue" }} em {{ t.nome | lower }}</h2>
       <ul>
+        {%- if cluster %}
+        <li class="trilha-guia"><span>Guia principal</span><a href="{{ cluster.url }}">{{ cluster.rotuloPilar }}</a></li>
+        {%- endif %}
         {%- if trilha.guia and not trilha.ehGuia %}
         <li class="trilha-guia"><span>Guia do tema</span><a href="{{ trilha.guia.url }}">{{ trilha.guia.data.title }}</a></li>
         {%- endif %}
-        {%- for e in trilha.itens %}
+        {%- set itens = cluster.vizinhos if cluster and cluster.vizinhos.length and not trilha.ehGuia else trilha.itens %}
+        {%- set n = 0 %}
+        {%- for e in itens %}{% if n < 3 and not (trilha.guia and e.url == trilha.guia.url) or trilha.ehGuia %}{% set n = n + 1 %}
         <li><a href="{{ e.url }}">{{ e.data.title }}</a></li>
-        {%- endfor %}
+        {%- endif %}{% endfor %}
       </ul>
     </div>
   </div>

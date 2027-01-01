@@ -1,0 +1,56 @@
+{
+  "aumentar-vendas": {
+    "pilar": "como-aumentar-vendas-online",
+    "titulo": "Aumentar as vendas no e-commerce, alavanca por alavanca",
+    "abertura": "Comece pela alavanca mais fraca da sua loja e abra o estudo que responde à sua dúvida.",
+    "rotuloPilar": "Como aumentar as vendas online: o guia das quatro alavancas",
+    "grupos": [
+      {
+        "nome": "Visitas",
+        "pergunta": "As visitas que chegam querem comprar?",
+        "estudos": [
+          { "slug": "taxa-de-conversao-nao-sobe-trafego-desqualificado", "rotulo": "Quando a queda da conversão vem do tráfego, e não do site" },
+          { "slug": "venda-sem-origem-ga4-direto-not-set", "rotulo": "Como descobrir de que canal veio cada venda" },
+          { "slug": "investir-em-cro-ecommerce", "rotulo": "Investir em mídia ou melhorar a conversão primeiro" }
+        ]
+      },
+      {
+        "nome": "Conversão na loja",
+        "pergunta": "Quem entra encontra o produto e confia?",
+        "estudos": [
+          { "slug": "taxa-de-conversao-ecommerce", "rotulo": "Taxa de conversão: como achar o gargalo" },
+          { "slug": "estrutura-pagina-de-produto-ecommerce", "rotulo": "O que uma página de produto precisa ter para vender" },
+          { "slug": "busca-interna-termo-mais-buscado-nao-vende", "rotulo": "Busca interna: o que procuram e não compram" },
+          { "slug": "confianca-horizontal-avaliacoes-prova-social-ecommerce", "rotulo": "Avaliações de clientes e prova social" },
+          { "slug": "rodape-ecommerce-confianca-saude", "rotulo": "O rodapé que passa confiança" }
+        ]
+      },
+      {
+        "nome": "Conversão no checkout",
+        "pergunta": "Quem põe no carrinho consegue pagar?",
+        "estudos": [
+          { "slug": "carrinho-abandonado-diagnostico-ga4", "rotulo": "Carrinho abandonado: em que etapa a venda se perde" },
+          { "slug": "conversao-checkout-mobile-funil-por-dispositivo", "rotulo": "Por que o celular converte menos" },
+          { "slug": "formulario-checkout-campos-ecommerce", "rotulo": "Quais campos pedir no checkout" },
+          { "slug": "integridade-marca-promessa-anuncio-checkout", "rotulo": "Quando o checkout não cumpre o que o anúncio prometeu" },
+          { "slug": "campo-de-cupom-checkout-ecommerce", "rotulo": "O campo de cupom que tira o cliente da loja" },
+          { "slug": "desconto-pix-ecommerce-friccao-checkout", "rotulo": "Quando o desconto no Pix ajuda a fechar o pedido" }
+        ]
+      },
+      {
+        "nome": "Ticket médio",
+        "pergunta": "Cada pedido poderia valer mais?",
+        "estudos": [
+          { "slug": "frete-gratis-valor-minimo-ecommerce", "rotulo": "Frete grátis: como definir o valor mínimo" }
+        ]
+      },
+      {
+        "nome": "Recompra",
+        "pergunta": "Quem já conhece a loja volta a comprar?",
+        "estudos": [
+          { "slug": "conversao-por-canal-novo-vs-recorrente", "rotulo": "Como separar visitantes novos de recorrentes em cada canal" }
+        ]
+      }
+    ]
+  }
+}

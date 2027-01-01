@@ -312,6 +312,25 @@ def checar_estrutura(foco=None):
         if headline and ex.h1 and " ".join(headline.split()) != ex.h1[0]:
             erro(url, "headline do schema diferente do H1")
 
+    # Topic clusters: o guia principal e cada estudo do cluster se ligam no texto, nos dois sentidos
+    if not foco:
+        corpos = {fm.get("slug"): corpo for fm, corpo, _ in artigos_publicados.values()}
+        clusters = json.loads((RAIZ / "src" / "_data" / "clusters.json").read_text(encoding="utf-8"))
+        for nome_c, c in clusters.items():
+            if c["pilar"] not in corpos:
+                erro("clusters.json", f"{nome_c}: guia principal não publicado: {c['pilar']}")
+                continue
+            for g in c["grupos"]:
+                for e in g["estudos"]:
+                    s = e["slug"]
+                    if s not in corpos:
+                        erro("clusters.json", f"{nome_c}: estudo não publicado: {s}")
+                        continue
+                    if f"(/{s}.html" not in corpos[c["pilar"]]:
+                        erro("clusters.json", f"{nome_c}: o texto do guia principal não cita {s}")
+                    if f"(/{c['pilar']}.html" not in corpos[s]:
+                        erro("clusters.json", f"{nome_c}: o texto de {s} não cita o guia principal")
+
     # 7. Slugs únicos
     slugs = [fm.get("slug") for fm, _, _ in artigos_publicados.values()]
     if len(slugs) != len(set(slugs)):
