@@ -1,0 +1,17 @@
+# Fila de imagens de um estudo (uma imagem por estudo). O nome do arquivo é o slug do estudo.
+pasta: ficha-da-loja-ia
+imagens:
+  - arquivo: ia-no-ecommerce-ficha-da-loja-cinco-blocos.webp
+    depois_de: "*Tabela: estrutura sugerida pela Ganica, adaptada das quatro partes do company brain da CXL, com o catálogo como bloco próprio.*"
+    alt: "IA no e-commerce: os cinco blocos da ficha da loja que a IA consulta, com os fatos da oferta em destaque"
+    legenda: "Os cinco blocos da ficha que a IA consulta antes de escrever pela loja. Imagem: Ganica."
+    prompt: >
+      Infográfico vertical com uma pasta de documentos 3D aberta no centro, de onde saem cinco
+      fichas empilhadas, cada uma com um ícone 3D à esquerda e um rótulo à direita.
+      Título grande no topo, em duas linhas: "A ficha que a IA lê antes de escrever".
+      Ficha 1, âmbar e maior que as outras, com uma caixa de entrega 3D: rótulo "Fatos da oferta".
+      Ficha 2, com uma etiqueta de produto 3D: rótulo "Catálogo".
+      Ficha 3, com um balão de conversa 3D: rótulo "Cliente".
+      Ficha 4, com um megafone 3D: rótulo "Voz".
+      Ficha 5, com um escudo 3D: rótulo "Regras".
+      Cada texto aparece uma única vez, exatamente como está entre aspas.

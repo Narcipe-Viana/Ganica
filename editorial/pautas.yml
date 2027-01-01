@@ -1076,3 +1076,13 @@ pautas:
     palavra_chave: "descrição de produto com IA / checar texto gerado por IA"
     slug_sugerido: descricao-produto-ia-checar-antes-de-publicar
     links_com: [47]
+
+  - id: 59
+    tipo: cxl
+    status: publicada
+    publicado_em: 2027-01-01
+    slug: ia-ecommerce-ficha-da-loja
+    origem: "What is a company brain? A guide for marketing teams (Hesh Fekry, CXL, 30/12/2026) | https://cxl.com/blog/what-is-a-company-brain/"
+    titulo_provisorio: "IA no e-commerce: o que ela precisa saber da sua loja antes de escrever por você"
+    tese: "Numa loja, a parte da base de conhecimento da IA que mais pesa na venda são os fatos da oferta (frete, prazo, troca, preço), com dono e data, e dados de clientes ficam fora pela LGPD."
+    revisao: "Publicado em 01/01/2027 após 3 rodadas de revisão independente. Corrigidos: resumo da CXL (ordem real do método, público, preço do serviço, pesquisa de fornecedor), ideias da CXL creditadas a ela, linhas da tabela e FAQ reescritas para não seguir o original de perto, base dos percentuais do Cetic.br e leitura do CDC marcada como interpretação."
