@@ -343,6 +343,7 @@ permalink: /index.html
             <label for="diagEmail">E-mail</label>
             <input type="email" id="diagEmail" name="email" required autocomplete="email">
           </div>
+          <p class="diag-nota">As próximas perguntas são opcionais. Elas me ajudam a preparar a resposta.</p>
           <div class="diag-campo">
             <label for="diagPlataforma">Plataforma</label>
             <select id="diagPlataforma" name="plataforma">
@@ -359,16 +360,38 @@ permalink: /index.html
             <label for="diagFaturamento">Faturamento mensal</label>
             <select id="diagFaturamento" name="faturamento_mensal">
               <option value="">Selecione</option>
-              <option>Até R$ 50 mil</option>
+              <option>Até R$ 10 mil</option>
+              <option>R$ 10 mil a R$ 50 mil</option>
               <option>R$ 50 mil a R$ 150 mil</option>
               <option>R$ 150 mil a R$ 500 mil</option>
-              <option>Acima de R$ 500 mil</option>
+              <option>R$ 500 mil a R$ 1 milhão</option>
+              <option>Acima de R$ 1 milhão</option>
             </select>
           </div>
           <div class="diag-campo">
-            <label for="diagMensagem">Conte um pouco sobre sua operação (opcional)</label>
+            <label for="diagAnuncios">A loja investe em anúncios hoje?</label>
+            <select id="diagAnuncios" name="investe_em_anuncios">
+              <option value="">Selecione</option>
+              <option>Sim, todo mês</option>
+              <option>Às vezes</option>
+              <option>Não</option>
+            </select>
+          </div>
+          <div class="diag-campo">
+            <label for="diagAlteraSite">Quem altera o site quando é preciso?</label>
+            <select id="diagAlteraSite" name="quem_altera_o_site">
+              <option value="">Selecione</option>
+              <option>Time técnico próprio</option>
+              <option>Agência ou freelancer</option>
+              <option>Eu, pelo painel da plataforma</option>
+              <option>Ninguém no momento</option>
+            </select>
+          </div>
+          <div class="diag-campo">
+            <label for="diagMensagem">Conte um pouco sobre sua operação</label>
             <textarea id="diagMensagem" name="message" rows="3" placeholder="Principal dor hoje, o que já tentou etc."></textarea>
           </div>
+          <p class="diag-erro" id="diagFormError" role="alert" hidden>Não consegui enviar agora, mas o que você preencheu continua aqui. Tente de novo ou escreva para <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
           <div class="diag-acoes">
             <button type="submit" class="btn btn-ambar btn-bloco" id="diagSubmitBtn">Enviar pedido de diagnóstico</button>
             <button type="button" class="diag-voltar diag-so-js" id="diagVoltar">Voltar</button>
@@ -376,12 +399,11 @@ permalink: /index.html
         </fieldset>
 
         <p class="diag-nota">Seus dados são usados só para essa análise. Sem spam.</p>
-        <p class="diag-erro" id="diagFormError" role="alert" hidden></p>
       </form>
 
       <div class="diag-sucesso" id="diagSuccess" tabindex="-1" hidden>
         <h3>Pedido enviado.</h3>
-        <p>Recebi seus dados e volto por e-mail em breve dizendo se faz sentido começarmos por um diagnóstico.</p>
+        <p>Recebi seus dados. Respondo pelo WhatsApp ou por e-mail dizendo se faz sentido começarmos por um diagnóstico.</p>
       </div>
     </div>
   </div>
@@ -445,10 +467,27 @@ permalink: /index.html
       form.classList.toggle('etapa-2', n === 2);
       etapaNum.textContent = 'Etapa ' + n + ' de 2';
       var campo = form.querySelector(n === 2 ? '#diagEmail' : '#diagNome');
-      if(campo) campo.focus();
+      // Rola até o começo da etapa antes do foco: com o teclado aberto, o campo ficava fora da tela
+      etapaNum.scrollIntoView({ block:'start' });
+      if(campo) campo.focus({ preventScroll:true });
     }
 
+    // Confere se dá para responder ao contato antes de avançar
+    var telefone = document.getElementById('diagTelefone');
+    var loja = document.getElementById('diagSite');
+    function conferirEtapa1(){
+      var digitos = telefone.value.replace(/\D/g, '');
+      if(digitos.length > 11 && digitos.indexOf('55') === 0) digitos = digitos.slice(2);
+      telefone.setCustomValidity(!telefone.value || /^[1-9]\d{9,10}$/.test(digitos) ? '' : 'Confira o WhatsApp com DDD. Exemplo: (11) 99999-0000.');
+      var endereco = loja.value.trim();
+      loja.setCustomValidity(!loja.value || /^(https?:\/\/)?[^\s\/.]+(\.[^\s\/.]+)+(\/\S*)?$/i.test(endereco) ? '' : 'Digite o endereço da loja. Exemplo: www.sualoja.com.br.');
+    }
+    [telefone, loja].forEach(function(campo){
+      campo.addEventListener('input', function(){ campo.setCustomValidity(''); });
+    });
+
     continuar.addEventListener('click', function(){
+      conferirEtapa1();
       var campos = etapa1.querySelectorAll('input');
       for(var i = 0; i < campos.length; i++){
         if(!campos[i].reportValidity()) return;
@@ -472,8 +511,8 @@ permalink: /index.html
     });
 
     function falha(motivo){
-      errorEl.textContent = 'Não consegui enviar agora. Tenta de novo ou escreve pra {{ site.email }}.';
       errorEl.hidden = false;
+      errorEl.scrollIntoView({ block:'center' });
       push({ event:'form_error', form_id:'diagnostico', error_reason:motivo });
     }
 
