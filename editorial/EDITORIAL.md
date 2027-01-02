@@ -230,6 +230,15 @@ cria a imagem, confere os textos, insere no estudo e publica. Sem ganho real par
   A exceção é a home (pedido do Narcipe, 23/12/2026): a FAQ geral de CRO fica em `src/_data/faqHome.json`, que gera a
   seção visível e a FAQPage juntas. O Google não exibe mais o resultado expandido de FAQ desde 07/05/2026.
 
+**Topic cluster (01/01/2027, pedido do Narcipe)**
+- O mapa fica em `src/_data/clusters.json`. O primeiro cluster é "aumentar vendas", com
+  `como-aumentar-vendas-online` como guia principal e um grupo por alavanca (visitas, conversão e ticket médio), mais a recompra, que alimenta as visitas e a conversão.
+- Cada estudo do cluster cita o guia principal no texto, e o guia cita cada estudo. O QA bloqueia se
+  faltar um dos dois links. O mapa no fim do guia e o link "Guia principal" nos estudos saem sozinhos.
+- Entra no cluster só o estudo que ajuda o lojista a mexer numa alavanca. Datas sazonais, notícias, temas de
+  consumidor e estudos só de ferramenta ficam fora. O estudo novo não pode disputar a busca do guia
+  principal ("como aumentar as vendas"): ele responde a uma dúvida mais específica.
+
 **Tema e links internos (28/12/2026, pedido do Narcipe)**
 - Todo estudo leva no front matter `tema: checkout`, `tema: mensuracao` ou `tema: conversao`. O fim da
   página monta sozinho os links para o guia do tema e três estudos vizinhos (guias em

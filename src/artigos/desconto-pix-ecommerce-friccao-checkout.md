@@ -162,4 +162,4 @@ Não encontramos estudo público brasileiro que meça quanto um desconto no Pix 
 
 Também não sabemos quanto do aumento de pedidos no Pix vem de clientes que comprariam de qualquer forma e só trocaram de meio. Esse é o maior risco do desconto: pagar a quem já ia comprar. Por isso, este estudo propõe medir antes de mexer no desconto.
 
-Se você quer saber qual meio de pagamento fecha mais pedidos na sua loja, e se o desconto no Pix está compensando, um [diagnóstico da Ganica](/#diagnostico) começa por essa conta. O desconto no Pix é também uma decisão de checkout, uma das etapas analisadas numa [consultoria de CRO para e-commerce](/consultoria-de-ecommerce/).
+Se você quer saber qual meio de pagamento fecha mais pedidos na sua loja, e se o desconto no Pix está compensando, um [diagnóstico da Ganica](/#diagnostico) começa por essa conta. O pagamento é uma das correções de checkout do guia para [vender mais no e-commerce](/como-aumentar-vendas-online.html), que mostra o que conferir antes dele. O desconto no Pix é também uma decisão de checkout, uma das etapas analisadas numa [consultoria de CRO para e-commerce](/consultoria-de-ecommerce/).

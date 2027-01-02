@@ -170,7 +170,7 @@ O melhor ponto de partida é o produto que mais vende, porque qualquer ganho nel
 5. **Pergunte para a IA.** Peça ao ChatGPT e ao Gemini a melhor opção do seu produto para um uso específico e observe quem é citado e que informação os concorrentes oferecem que a sua página não oferece.
 6. **Mude e meça.** Ajuste um bloco por vez e compare a adição ao carrinho e a conversão no celular nas quatro semanas antes e depois. Com tráfego suficiente, um teste A/B dá uma resposta mais segura.
 
-Fazer essa revisão antes de aumentar a verba de anúncios evita pagar para levar mais pessoas a uma página que ainda deixa dúvida, como mostra o [guia das quatro alavancas de vendas online](/como-aumentar-vendas-online.html). E quando a dúvida é qual bloco está segurando a venda na sua loja, com os seus próprios dados, esse é o trabalho de um [diagnóstico de CRO](/#diagnostico). Antes de contratar ajuda, saiba o que esperar de uma [consultoria de e-commerce](/consultoria-de-ecommerce/).
+Fazer essa revisão antes de aumentar a verba de anúncios evita pagar para levar mais pessoas a uma página que ainda deixa dúvida, como mostra o [guia das três alavancas de vendas online](/como-aumentar-vendas-online.html). E quando a dúvida é qual bloco está segurando a venda na sua loja, com os seus próprios dados, esse é o trabalho de um [diagnóstico de CRO](/#diagnostico). Antes de contratar ajuda, saiba o que esperar de uma [consultoria de e-commerce](/consultoria-de-ecommerce/).
 
 ## O que ainda não sabemos
 

@@ -169,6 +169,30 @@ export default function (eleventyConfig) {
     return { guia, ehGuia, itens };
   });
 
+  // Topic cluster: devolve o guia principal (pilar) e a alavanca do estudo; no próprio pilar,
+  // devolve o mapa completo. Os clusters ficam em _data/clusters.json.
+  eleventyConfig.addFilter("clusterDoEstudo", (clusters, slug, estudos) => {
+    const achar = (s) => (estudos || []).find((e) => e.data.slug === s && e.url) || null;
+    for (const c of Object.values(clusters || {})) {
+      const pilar = achar(c.pilar);
+      if (!pilar) continue;
+      if (slug === c.pilar) {
+        const grupos = c.grupos
+          .map((g) => ({ ...g, estudos: g.estudos.map((e) => ({ ...e, url: achar(e.slug)?.url })).filter((e) => e.url) }))
+          .filter((g) => g.estudos.length);
+        return { ...c, ehPilar: true, grupos };
+      }
+      const grupo = c.grupos.find((g) => g.estudos.some((e) => e.slug === slug));
+      if (grupo) {
+        // Vizinhos da mesma alavanca, a partir do estudo atual; sem vizinhos, vale a trilha do tema
+        const i = grupo.estudos.findIndex((e) => e.slug === slug);
+        const vizinhos = [...grupo.estudos.slice(i + 1), ...grupo.estudos.slice(0, i)].map((e) => achar(e.slug)).filter(Boolean);
+        return { ...c, ehPilar: false, url: pilar.url, grupo, vizinhos };
+      }
+    }
+    return null;
+  });
+
   // Coleção de estudos publicados, do mais recente para o mais antigo
   eleventyConfig.addCollection("estudos", (api) =>
     api.getFilteredByGlob("src/artigos/*.md")
