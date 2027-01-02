@@ -1,0 +1,101 @@
+/* Página do contrato modelo. Mobile primeiro. */
+.ct-hero .wrap{ padding-block:28px 56px; }
+.ct-hero .breadcrumb{ margin-bottom:24px; }
+.ct-hero h1{ font-size:2.5rem; line-height:1.05; letter-spacing:-.02em; margin-bottom:20px; }
+.ct-hero h1 em{ font-style:normal; color:var(--teal); }
+.ct-lead{ margin-bottom:28px; font-size:1.0625rem; color:var(--body); max-width:34em; }
+.contrato .hero-ctas .btn-ambar{ justify-content:center; }
+.ct-salvar{
+  min-height:44px; padding:0; background:none; border:0; cursor:pointer;
+  font-weight:500; text-decoration:underline; text-underline-offset:6px; text-decoration-color:var(--line-strong);
+}
+.ct-salvar:hover{ color:var(--teal); }
+.ct-garantias{ margin:36px -8px 0; padding-bottom:8px; }
+.ct-garantias h2{ font-size:1.25rem; font-weight:500; line-height:1.25; margin-bottom:8px; }
+.ct-garantias li + li{ border-top:1px solid var(--line-soft); }
+.ct-garantias a{ display:block; padding-block:14px; text-decoration:none; line-height:1.4; }
+.ct-garantias small{ display:block; margin-top:4px; font-size:.875rem; color:var(--teal); text-decoration:underline; text-underline-offset:4px; text-decoration-color:var(--line); }
+.ct-garantias a:hover small{ text-decoration-color:currentColor; }
+
+.ct-corpo{ background:var(--panel); scroll-margin-top:64px; }
+.ct-corpo .wrap{ padding:12px 12px 56px; }
+
+/* Índice: barra fixa no celular, coluna no computador */
+.ct-indice{ position:sticky; top:76px; z-index:10; margin-bottom:12px; }
+.ct-indice::before{ content:""; position:absolute; inset:-12px 0 50%; background:var(--panel); }
+.ct-indice details{ position:relative; background:var(--white); border-radius:12px; box-shadow:var(--sombra-card); }
+.ct-indice summary{
+  display:flex; align-items:center; justify-content:space-between;
+  min-height:52px; padding-inline:18px; cursor:pointer; list-style:none; font-size:.9375rem; font-weight:500;
+}
+.ct-indice summary::-webkit-details-marker{ display:none; }
+.ct-indice details[open] summary svg{ transform:rotate(180deg); }
+.ct-indice ol{ max-height:60vh; overflow-y:auto; padding:0 18px 12px; }
+.ct-indice a{ display:flex; gap:10px; align-items:center; min-height:44px; text-decoration:none; font-size:.9375rem; line-height:1.3; color:var(--body); }
+.ct-indice a span{ flex:0 0 22px; color:var(--muted); font-variant-numeric:tabular-nums; }
+.ct-indice a:hover{ color:var(--teal); }
+
+/* A folha do contrato */
+.ct-papel{ padding:28px 20px 32px; background:var(--white); border-radius:14px; box-shadow:var(--sombra-folha); }
+.ct-papel-topo{ display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px 24px; padding-bottom:20px; border-bottom:1px solid var(--line); }
+.ct-papel-topo img{ height:28px; width:auto; }
+.ct-papel-topo p{ font-size:.875rem; color:var(--muted); }
+.ct-papel h2{ margin:28px 0 14px; font-size:1.75rem; line-height:1.15; letter-spacing:-.015em; }
+.ct-abertura{ color:var(--body); }
+.campo{
+  padding:1px 5px; border-radius:4px; background:#FEF1D5; color:var(--ink);
+  -webkit-box-decoration-break:clone; box-decoration-break:clone;
+}
+.ct-quadro-titulo{ margin:32px 0 4px; font-size:1.1875rem; font-weight:500; }
+.ct-quadro > div{ padding-block:14px; border-bottom:1px solid var(--line-soft); }
+.ct-quadro dt{ font-size:.875rem; color:var(--muted); margin-bottom:2px; }
+.ct-clausula{ margin-top:44px; scroll-margin-top:148px; }
+.ct-clausula h3{ font-size:1.3125rem; font-weight:500; line-height:1.25; }
+.ct-clausula h3 span{ color:var(--teal); }
+.ct-claro{ margin:14px 0 18px; padding:16px; background:var(--paper); border-radius:12px; line-height:1.5; }
+.ct-claro strong{ display:block; margin-bottom:4px; font-size:.875rem; font-weight:500; color:var(--teal); }
+.ct-clausula ol{ display:grid; gap:14px; }
+.ct-clausula li{ display:grid; grid-template-columns:44px minmax(0,1fr); color:var(--body); }
+.ct-num{ font-size:.875rem; line-height:1.829; color:var(--muted); font-variant-numeric:tabular-nums; }
+.ct-assinaturas{ margin-top:56px; display:grid; gap:44px; }
+.ct-assinaturas > div{ padding-top:12px; border-top:1px solid var(--ink); }
+.ct-assinaturas > div p:first-child{ font-weight:500; }
+.ct-nota{ margin-top:36px; padding-top:18px; border-top:1px solid var(--line); font-size:.875rem; line-height:1.55; color:var(--muted); }
+
+@media (min-width:700px){
+  .ct-papel{ padding:48px; }
+  .ct-quadro > div{ display:grid; grid-template-columns:150px minmax(0,1fr); gap:20px; }
+  .ct-quadro dt{ margin:0; line-height:1.829; }
+  .ct-assinaturas{ grid-template-columns:repeat(2,minmax(0,1fr)); gap:56px 40px; }
+  .ct-assinaturas > p{ grid-column:1 / -1; }
+}
+@media (min-width:1000px){
+  .ct-hero .wrap{ display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr); gap:72px; align-items:center; padding-block:40px 80px; }
+  .ct-hero h1{ font-size:clamp(2.75rem,4.4vw,4rem); }
+  .ct-lead{ font-size:1.125rem; }
+  .ct-garantias{ margin:0; }
+  .ct-corpo .wrap{ display:grid; grid-template-columns:260px minmax(0,800px); justify-content:space-between; gap:56px; align-items:start; padding:72px var(--gutter) 104px; }
+  .ct-indice{ top:104px; margin:0; }
+  .ct-indice::before{ content:none; }
+  .ct-indice details{ background:none; box-shadow:none; }
+  .ct-indice summary{ padding:0; pointer-events:none; }
+  .ct-indice summary svg{ display:none; }
+  .ct-indice ol{ max-height:calc(100vh - 190px); padding:0; }
+  .ct-indice a{ min-height:38px; }
+  .ct-papel{ padding:64px 72px; border-radius:18px; }
+  .ct-papel h2{ font-size:2.25rem; margin-top:40px; }
+  .ct-clausula{ margin-top:56px; scroll-margin-top:104px; }
+}
+
+/* Impressão e PDF: só a folha do contrato */
+@media print{
+  @page{ margin:18mm 16mm; }
+  body,.ct-corpo{ background:#fff; }
+  .pular,.site-header,.site-footer,.ct-hero,.ct-indice,.cta-final{ display:none !important; }
+  .ct-corpo .wrap{ display:block; padding:0; max-width:none; }
+  .ct-papel{ padding:0; box-shadow:none; border-radius:0; font-size:10.5pt; }
+  .ct-clausula{ margin-top:26px; }
+  .ct-clausula h3,.ct-claro{ break-after:avoid; }
+  .ct-clausula li,.ct-claro,.ct-quadro > div,.ct-assinaturas{ break-inside:avoid; }
+  .campo,.ct-claro{ -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+}

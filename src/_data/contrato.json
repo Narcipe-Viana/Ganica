@@ -1,0 +1,156 @@
+{
+  "atualizado": "2027-01-02",
+  "garantias": [
+    { "texto": "O valor é fechado e só muda se você aprovar por escrito.", "clausula": 4 },
+    { "texto": "Eu faço o trabalho do início ao fim, sem repassar a terceiros.", "clausula": 2 },
+    { "texto": "Nada muda na sua loja sem a sua aprovação.", "clausula": 8 },
+    { "texto": "O relatório e as análises ficam com você.", "clausula": 9 },
+    { "texto": "Você pode encerrar antes do fim e paga só pelo que foi feito.", "clausula": 11 }
+  ],
+  "quadro": [
+    { "rotulo": "Cliente", "valor": "[razão social], CNPJ [número], com sede em [cidade e estado]" },
+    { "rotulo": "Ganica", "valor": "[razão social], CNPJ [número], com sede em [cidade e estado], representada por Narcipe Viana" },
+    { "rotulo": "Loja analisada", "valor": "[endereço do site]" },
+    { "rotulo": "Projeto", "valor": "Diagnóstico de Conversão" },
+    { "rotulo": "Ajustes de medição", "valor": "[nenhum, ou a lista do que será ajustado e por quem]" },
+    { "rotulo": "Prazo", "valor": "[14 dias, com a medição já saudável, ou 20 dias, quando ela precisa de ajustes]" },
+    { "rotulo": "Valor total", "valor": "[valor fechado, definido depois da conversa inicial]" },
+    { "rotulo": "Pagamento", "valor": "[forma, datas e condições combinadas]" },
+    { "rotulo": "Responsáveis", "valor": "[nome e e-mail de quem aprova pelo Cliente] e Narcipe Viana, pela Ganica" }
+  ],
+  "clausulas": [
+    {
+      "titulo": "O que será feito",
+      "resumo": "Você sabe o que vai receber antes de assinar. O que não está na lista também fica escrito.",
+      "itens": [
+        "A Ganica fará o Diagnóstico de Conversão da loja indicada no quadro-resumo, para identificar onde a loja perde vendas e o que corrigir primeiro.",
+        "O projeto tem quatro entregas: a) verificação da medição, do Google Tag Manager ao GA4 e ao Looker Studio; b) auditoria da experiência de compra e do funil; c) mapa de oportunidades, ordenado pelo impacto esperado na receita; d) relatório final, com a apresentação dos resultados em reunião.",
+        "Quando a medição da loja precisa de ajustes para que a análise seja confiável, eles fazem parte do projeto e ficam descritos no quadro-resumo.",
+        "Não fazem parte do projeto a programação de mudanças na loja, a gestão de anúncios, a troca de plataforma e qualquer serviço que não esteja descrito neste contrato.",
+        "Se surgir a necessidade de um trabalho novo, a Ganica informa por escrito o que será feito, o prazo e o valor. Ele só começa depois da aprovação do Cliente, também por escrito."
+      ]
+    },
+    {
+      "titulo": "Quem faz o trabalho",
+      "resumo": "Você contrata o Narcipe e é com ele que fala em todas as etapas.",
+      "itens": [
+        "O projeto é conduzido pessoalmente por Narcipe Viana, da análise à apresentação final.",
+        "A Ganica só pode envolver outra pessoa no projeto com autorização do Cliente por escrito. Nesse caso, a Ganica continua responsável pelo trabalho, e essa pessoa assume os mesmos deveres de sigilo.",
+        "Este contrato não cria vínculo de emprego, sociedade ou representação entre as partes."
+      ]
+    },
+    {
+      "titulo": "Prazo",
+      "resumo": "O prazo tem data para começar e para terminar. Atraso tem consequência para os dois lados.",
+      "itens": [
+        "O prazo está no quadro-resumo e é contado em dias corridos, a partir do dia em que a Ganica recebe todos os acessos listados na cláusula 5.",
+        "Se a análise depender de uma informação ou de um acesso que ainda não chegou, a Ganica avisa por escrito no mesmo dia útil em que perceber a falta. O prazo para de correr nesse aviso e volta a correr quando a pendência for resolvida.",
+        "Se a Ganica atrasar a entrega final por responsabilidade própria, o Cliente recebe um desconto de [2%] sobre o valor total. Se o atraso passar de [15 dias], o Cliente também pode encerrar o contrato nas condições da cláusula 11."
+      ]
+    },
+    {
+      "titulo": "Valor e pagamento",
+      "resumo": "O preço é fechado. Não há mensalidade, cobrança por hora nem despesa surpresa.",
+      "itens": [
+        "O valor total e a forma de pagamento são os do quadro-resumo. O valor é fechado e cobre todas as entregas da cláusula 1, seja qual for o número de horas de trabalho.",
+        "Os impostos da Ganica sobre o serviço já estão incluídos no valor. A Ganica emite nota fiscal de cada pagamento.",
+        "Despesas extras, como viagens ou ferramentas pagas, só são cobradas se o Cliente aprovar o custo antes, por escrito.",
+        "Em caso de atraso no pagamento, o Cliente paga multa única de [2%] sobre a parcela vencida, juros pela taxa legal do artigo 406 do Código Civil e correção pelo IPCA."
+      ]
+    },
+    {
+      "titulo": "O que depende de cada lado",
+      "resumo": "A divisão de tarefas fica escrita, para ninguém descobrir no meio do projeto que esperava outra coisa.",
+      "itens": [
+        "Cabe à Ganica fazer a análise, explicar cada recomendação com o dado que a sustenta, avisar de qualquer problema que afete o projeto e tirar as dúvidas do time do Cliente.",
+        "Cabe ao Cliente liberar o acesso às ferramentas de análise e à loja, indicar uma pessoa para responder dúvidas e aprovar decisões, e avisar sobre mudanças na loja que possam alterar os números durante o projeto, como promoções, troca de preço ou atualização do site.",
+        "As correções técnicas recomendadas são feitas pelo time do Cliente ou por quem ele contratar. Mudanças de conteúdo, como textos e descrições de produto, podem ser feitas pela Ganica quando o quadro-resumo disser isso."
+      ]
+    },
+    {
+      "titulo": "Entrega e aprovação",
+      "resumo": "Você tem tempo para ler, questionar e pedir ajustes antes de dar o projeto por encerrado.",
+      "itens": [
+        "A Ganica envia o relatório por escrito e o apresenta em reunião, em data combinada com o Cliente.",
+        "Depois da apresentação, o Cliente tem [10 dias] para enviar dúvidas e pedir ajustes no que foi entregue. Os ajustes que fazem parte das entregas da cláusula 1 não têm custo.",
+        "A entrega é considerada aprovada quando o Cliente confirma por escrito ou quando esse prazo termina sem nenhum pedido. A Ganica lembra o Cliente por escrito [2 dias] antes do fim do prazo."
+      ]
+    },
+    {
+      "titulo": "O que é prometido sobre resultados",
+      "resumo": "Nenhuma consultoria séria garante aumento de vendas. O que dá para garantir é o método, e ele está aqui.",
+      "itens": [
+        "A Ganica se compromete com a qualidade da análise. Cada oportunidade apontada no relatório traz o dado que a comprova, a fonte desse dado e o cálculo do impacto estimado.",
+        "As estimativas de receita são projeções, e não promessas. O resultado depende também de fatores que a Ganica não controla, como a correção ir ao ar, o volume de visitas, o preço, o estoque e a concorrência.",
+        "Quando os dados da loja não forem suficientes para sustentar uma conclusão, o relatório diz isso com clareza."
+      ]
+    },
+    {
+      "titulo": "Acesso à sua loja",
+      "resumo": "A análise olha os dados e não mexe na loja. Quem dá e retira o acesso é você.",
+      "itens": [
+        "O Cliente libera os acessos em nome da Ganica, com a menor permissão que o trabalho exige e, sempre que possível, somente para leitura. Senhas pessoais não devem ser compartilhadas.",
+        "A Ganica não altera a loja, as campanhas nem as configurações de medição sem aprovação do Cliente por escrito.",
+        "O Cliente pode retirar qualquer acesso quando quiser. No fim do projeto, a Ganica avisa quais acessos ainda estão ativos, para que o Cliente os encerre."
+      ]
+    },
+    {
+      "titulo": "De quem é o material",
+      "resumo": "Pagou, é seu. Você pode usar o relatório com qualquer fornecedor, mesmo sem a Ganica por perto.",
+      "itens": [
+        "Com o pagamento do valor total, ou da parte devida se o contrato terminar antes, os direitos de uso, cópia e alteração do relatório e das análises feitas para a loja passam ao Cliente, sem limite de tempo ou de lugar.",
+        "O Cliente pode compartilhar esse material com o seu time, com a agência e com outros fornecedores que trabalhem para a loja.",
+        "O método, os modelos de documento e os roteiros de análise que a Ganica já usava antes do projeto continuam sendo dela. O Cliente pode usar livremente as partes deles que estiverem no relatório.",
+        "Os dados da loja são sempre do Cliente."
+      ]
+    },
+    {
+      "titulo": "Sigilo, dados pessoais e uso do seu nome",
+      "resumo": "Os números da sua loja não saem do projeto. Nem um caso sem identificação é publicado sem o seu sim.",
+      "itens": [
+        "As duas partes mantêm em sigilo as informações que receberem uma da outra por causa do projeto. Esse dever continua por [2 anos] depois do fim do contrato e não vale para informações que já eram públicas ou que a lei obrigue a revelar.",
+        "Se a análise envolver dados pessoais de clientes da loja, o Cliente é o controlador e a Ganica é a operadora, nos termos da Lei Geral de Proteção de Dados (Lei 13.709/2018). A Ganica usa esses dados só para este projeto e conforme as instruções do Cliente.",
+        "Sempre que a análise permitir, a Ganica trabalha com dados agrupados, que não identificam pessoas. Dados pessoais não entram no relatório.",
+        "Se a Ganica souber de um incidente de segurança com dados do projeto, avisa o Cliente em até [1 dia útil] e passa as informações de que ele precisa para cumprir a lei.",
+        "No fim do projeto, a Ganica apaga os dados pessoais a que teve acesso, a não ser os que a lei mandar guardar.",
+        "A Ganica só publica o nome, a marca, os números ou o caso do Cliente, mesmo sem identificação, com uma autorização escrita e separada deste contrato. Recusar não muda nada no projeto."
+      ]
+    },
+    {
+      "titulo": "Encerramento antes do fim",
+      "resumo": "Você não fica preso. Se sair antes, paga pelo que foi feito, recebe esse material e não paga multa.",
+      "itens": [
+        "Qualquer uma das partes pode encerrar o contrato antes do fim, sem precisar justificar, com aviso por escrito de [5 dias].",
+        "Nesse caso, o Cliente paga a parte do valor total que corresponde ao trabalho já feito e recebe esse material. Se já tiver pago mais do que isso, a Ganica devolve a diferença em até [10 dias].",
+        "A Ganica demonstra por escrito o que foi feito e como calculou o valor correspondente.",
+        "Essa regra substitui a indenização prevista no artigo 603 do Código Civil, da qual a Ganica abre mão.",
+        "Se uma das partes descumprir o contrato e não corrigir a falha em até [5 dias] depois de avisada por escrito, a outra pode encerrá-lo de imediato e cobrar os prejuízos que comprovar, dentro do limite da cláusula 12."
+      ]
+    },
+    {
+      "titulo": "Limite de responsabilidade",
+      "resumo": "Os dois lados respondem pelos prejuízos que causarem, com um teto igual para ambos.",
+      "itens": [
+        "Cada parte responde pelos prejuízos diretos que causar à outra, até o valor total deste contrato. O pagamento devido pelo serviço não entra nesse limite.",
+        "O limite não vale para prejuízos causados de propósito ou por culpa grave, para a quebra do sigilo, para o uso indevido de dados pessoais e para os casos em que a lei não permite limitar a responsabilidade."
+      ]
+    },
+    {
+      "titulo": "Mudanças, avisos e assinatura",
+      "resumo": "O que foi combinado só muda por escrito e com o acordo dos dois.",
+      "itens": [
+        "Qualquer mudança neste contrato precisa ser feita por escrito e aceita pelas duas partes.",
+        "Avisos e aprovações podem ser feitos por e-mail, entre os responsáveis indicados no quadro-resumo.",
+        "O contrato pode ser assinado por meio eletrônico, em plataforma que confirme a autoria e a integridade do documento. Ele vale a partir da última assinatura e termina com a aprovação da entrega e o pagamento do valor total. Os deveres de sigilo, de proteção de dados e as regras sobre o material continuam depois disso."
+      ]
+    },
+    {
+      "titulo": "Se houver desacordo",
+      "resumo": "Primeiro, uma conversa. A Justiça fica como último caminho, na cidade da sua empresa.",
+      "itens": [
+        "Antes de qualquer processo, as partes tentam resolver o desacordo em conversa direta, por até [15 dias] a partir do aviso de uma delas. Medidas urgentes podem ser pedidas à Justiça nesse período.",
+        "Este contrato segue as leis do Brasil. Se não houver acordo, o caso será decidido na comarca da sede do Cliente, [cidade e estado]."
+      ]
+    }
+  ]
+}
