@@ -301,7 +301,7 @@ Um programa de CRO funciona como um ciclo que se repete, e não como um projeto 
 
 ![Ciclo contínuo de CRO para e-commerce em oito etapas: diagnosticar, pesquisar, identificar, priorizar, testar ou implementar, analisar, documentar e voltar ao backlog](/assets/img/estudos/taxa-de-conversao/ciclo-cro-continuo-ecommerce.webp "Imagem: Ganica.")
 
-O programa depende de gente de várias áreas trabalhando na mesma lista: marketing, tecnologia, experiência do usuário, analytics, merchandising e operação comercial. A maturidade em CRO não se mede pelo número de testes realizados, mas pela capacidade de transformar evidência em decisões melhores e em resultados que se sustentam. Para quem quer começar pelo básico, o guia de [como aumentar as vendas online](/como-aumentar-vendas-online.html) mostra as quatro alavancas que este processo otimiza.
+O programa depende de gente de várias áreas trabalhando na mesma lista: marketing, tecnologia, experiência do usuário, analytics, merchandising e operação comercial. A maturidade em CRO não se mede pelo número de testes realizados, mas pela capacidade de transformar evidência em decisões melhores e em resultados que se sustentam. Para quem quer começar pelo básico, o guia de [como aumentar as vendas online](/como-aumentar-vendas-online.html) mostra as três alavancas que este processo otimiza.
 
 ### Matriz de diagnóstico para o gestor
 
