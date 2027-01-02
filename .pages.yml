@@ -196,3 +196,36 @@ content:
             label: "Resposta (aceita links em Markdown)"
             type: text
             required: true
+
+  - name: contrato
+    label: "Contrato modelo"
+    type: file
+    path: src/_data/contrato.json
+    format: json
+    fields:
+      - name: atualizado
+        label: "Data da última mudança (AAAA-MM-DD)"
+        type: string
+        required: true
+      - name: garantias
+        label: "O que ele garante a você (confira o número da cláusula)"
+        type: object
+        list: true
+        fields:
+          - { name: texto, label: "Texto", type: string, required: true }
+          - { name: clausula, label: "Número da cláusula", type: number, required: true }
+      - name: quadro
+        label: "Quadro-resumo (use [colchetes] nos campos a preencher)"
+        type: object
+        list: true
+        fields:
+          - { name: rotulo, label: "Rótulo", type: string, required: true }
+          - { name: valor, label: "Valor", type: text, required: true }
+      - name: clausulas
+        label: "Cláusulas"
+        type: object
+        list: true
+        fields:
+          - { name: titulo, label: "Título", type: string, required: true }
+          - { name: resumo, label: "Em outras palavras", type: text, required: true }
+          - { name: itens, label: "Itens (use [colchetes] nos campos a preencher)", type: text, list: true, required: true }

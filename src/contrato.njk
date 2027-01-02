@@ -1,0 +1,187 @@
+---
+permalink: /contrato/index.html
+---
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<script>
+  window.dataLayer = window.dataLayer || [];
+  dataLayer.push({ event: 'page_data', page_type: 'contract', page_language: 'pt-BR', business_unit: 'ganica_cro' });
+</script>
+<!-- TODO: Colar aqui o snippet padrão do Google Tag Manager -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contrato de consultoria de CRO: leia o modelo | Ganica</title>
+<meta name="description" content="Leia o contrato de consultoria da Ganica antes de pedir uma proposta: entregas, prazo, pagamento, sigilo e cancelamento, com cada cláusula explicada.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="{{ site.autor }}">
+<link rel="canonical" href="{{ site.url }}/contrato/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.nome }}">
+<meta property="og:title" content="Contrato de consultoria da Ganica">
+<meta property="og:description" content="Leia o contrato de consultoria da Ganica antes de pedir uma proposta: entregas, prazo, pagamento, sigilo e cancelamento, com cada cláusula explicada.">
+<meta property="og:url" content="{{ site.url }}/contrato/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="{{ site.url }}/assets/og/contrato.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Contrato modelo da consultoria de CRO da Ganica">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Contrato de consultoria da Ganica">
+<meta name="twitter:description" content="Leia o contrato de consultoria da Ganica antes de pedir uma proposta: entregas, prazo, pagamento, sigilo e cancelamento, com cada cláusula explicada.">
+<meta name="twitter:image" content="{{ site.url }}/assets/og/contrato.png">
+{% include "partials/head-comum.njk" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "{{ site.url }}/contrato/#page",
+      "url": "{{ site.url }}/contrato/",
+      "name": "Contrato de consultoria da Ganica",
+      "description": "Leia o contrato de consultoria da Ganica antes de pedir uma proposta: entregas, prazo, pagamento, sigilo e cancelamento, com cada cláusula explicada.",
+      "dateModified": "{{ contrato.atualizado }}",
+      "inLanguage": "pt-BR",
+      "isPartOf": { "@id": "{{ site.url }}/#website" },
+      "publisher": { "@type": "ProfessionalService", "@id": "{{ site.url }}/#organization", "name": "{{ site.nome }}", "url": "{{ site.url }}/" },
+      "breadcrumb": { "@id": "{{ site.url }}/contrato/#breadcrumb" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ site.url }}/contrato/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Início", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Contrato", "item": "{{ site.url }}/contrato/" }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+{% include "css/base.css" %}
+{% include "css/artigo.css" %}
+{% include "css/home.css" %}
+{% include "css/contrato.css" %}
+</style>
+</head>
+<body>
+<!-- TODO: Colar aqui o snippet <noscript> padrão do Google Tag Manager -->
+
+{% set ancora = "/" %}{% set origem = "contrato_" %}
+{% include "partials/header.njk" %}
+
+<main id="conteudo" class="contrato">
+
+<section class="ct-hero com-trama">
+  <div class="wrap">
+    <div>
+      <nav aria-label="Trilha de navegação"><p class="breadcrumb"><a href="/">Início</a><span class="sep">/</span>Contrato</p></nav>
+      <h1>Leia o contrato antes de <em>falar comigo.</em></h1>
+      <p class="ct-lead">Contrato costuma aparecer só na hora de assinar. Aqui você lê o modelo do Diagnóstico de Conversão agora, com calma, e cada cláusula vem com uma explicação em linguagem simples.</p>
+      <div class="hero-ctas">
+        <a href="#contrato" class="btn btn-ambar js-track-click" data-cta-location="contrato_hero">Ler o contrato</a>
+        <button type="button" class="ct-salvar js-salvar" data-local="hero" hidden>Imprimir ou salvar em PDF</button>
+      </div>
+    </div>
+    <div class="folha ct-garantias">
+      <h2>O que ele garante a você</h2>
+      <ul>
+        {%- for g in contrato.garantias %}
+        <li><a href="#clausula-{{ g.clausula }}"><span>{{ g.texto }}</span><small>Cláusula {{ g.clausula }}</small></a></li>
+        {%- endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="contrato" class="ct-corpo">
+  <div class="wrap">
+    <nav class="ct-indice" aria-label="Cláusulas do contrato">
+      <details id="ctIndice">
+        <summary>Ir para uma cláusula<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary>
+        <ol>
+          {%- for c in contrato.clausulas %}
+          <li><a href="#clausula-{{ loop.index }}"><span>{{ loop.index }}</span>{{ c.titulo }}</a></li>
+          {%- endfor %}
+        </ol>
+      </details>
+    </nav>
+
+    <article class="ct-papel" aria-labelledby="ctTitulo">
+      <header class="ct-papel-topo">
+        <img src="/assets/img/logo-ganica.svg" width="787" height="213" alt="Ganica">
+        <p>Modelo, atualizado em {{ contrato.atualizado | dataBR }}</p>
+      </header>
+      <h2 id="ctTitulo">Contrato de prestação de serviços de consultoria em CRO</h2>
+      <p class="ct-abertura">Os campos <span class="campo">marcados assim</span> são preenchidos com o que for combinado em cada projeto. O restante é o texto do modelo.</p>
+
+      <h3 class="ct-quadro-titulo">Quadro-resumo</h3>
+      <dl class="ct-quadro">
+        {%- for q in contrato.quadro %}
+        <div><dt>{{ q.rotulo }}</dt><dd>{{ q.valor | campos | safe }}</dd></div>
+        {%- endfor %}
+      </dl>
+
+      {%- for c in contrato.clausulas %}{% set n = loop.index %}
+      <section class="ct-clausula" id="clausula-{{ n }}" aria-labelledby="ct-t{{ n }}">
+        <h3 id="ct-t{{ n }}"><span>{{ n }}.</span> {{ c.titulo }}</h3>
+        <p class="ct-claro"><strong>Em outras palavras</strong>{{ c.resumo }}</p>
+        <ol>
+          {%- for i in c.itens %}
+          <li><span class="ct-num">{{ n }}.{{ loop.index }}</span><p>{{ i | campos | safe }}</p></li>
+          {%- endfor %}
+        </ol>
+      </section>
+      {%- endfor %}
+
+      <div class="ct-assinaturas">
+        <p><span class="campo">cidade e data</span></p>
+        <div><p>Cliente</p><p><span class="campo">nome de quem assina</span></p></div>
+        <div><p>Ganica</p><p>Narcipe Viana</p></div>
+      </div>
+      <p class="ct-nota">As explicações em “Em outras palavras” ajudam na leitura. O que vale como contrato é o texto das cláusulas, na versão preenchida e assinada pelas duas partes.</p>
+    </article>
+  </div>
+</section>
+
+<section id="contato" class="cta-final">
+  <div class="wrap">
+    <h2>Ficou com dúvida em alguma cláusula?</h2>
+    <p>Mostre ao seu sócio ou ao seu advogado e me escreva. Eu prefiro explicar antes a você descobrir depois de assinar.</p>
+    <div class="hero-ctas">
+      <a href="/#contato" class="btn btn-ambar js-track-click" data-cta-location="contrato_cta_final">Solicitar diagnóstico</a>
+      <a href="mailto:{{ site.email }}?subject=D%C3%BAvida%20sobre%20o%20contrato" class="btn btn-leve js-track-click" data-cta-location="contrato_cta_duvida">Perguntar sobre o contrato</a>
+    </div>
+  </div>
+</section>
+</main>
+
+{% include "partials/footer.njk" %}
+{% include "partials/scripts-artigo.njk" %}
+<script>
+  (function(){
+    window.dataLayer = window.dataLayer || [];
+    // No computador o índice fica sempre aberto ao lado; no celular ele fecha depois da escolha.
+    var indice = document.getElementById('ctIndice');
+    var largo = window.matchMedia('(min-width:1000px)');
+    function ajustar(){ indice.open = largo.matches; }
+    ajustar();
+    largo.addEventListener('change', ajustar);
+    indice.addEventListener('click', function(e){
+      var link = e.target.closest('a');
+      if(!link) return;
+      dataLayer.push({ event:'contract_index_click', contract_clause:link.textContent.trim() });
+      if(!largo.matches) indice.open = false;
+    });
+    document.querySelectorAll('.js-salvar').forEach(function(b){
+      b.hidden = false;
+      b.addEventListener('click', function(){
+        dataLayer.push({ event:'contract_print', cta_location:'contrato_' + b.dataset.local });
+        window.print();
+      });
+    });
+  })();
+</script>
+</body>
+</html>

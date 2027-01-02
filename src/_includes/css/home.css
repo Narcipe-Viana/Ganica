@@ -61,6 +61,7 @@
 .entregas li{ display:flex; gap:10px; align-items:flex-start; }
 .entregas svg{ flex:0 0 20px; margin-top:1px; stroke:var(--teal-bright); }
 .folha-nota{ margin:20px 0; font-size:.84375rem; line-height:1.5; color:var(--muted); }
+.folha-contrato{ margin-top:12px; text-align:center; }
 
 /* Biblioteca */
 .biblioteca{ background:var(--panel); }

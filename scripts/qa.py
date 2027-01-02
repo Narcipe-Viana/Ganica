@@ -404,7 +404,7 @@ def checar_navegador(foco=None):
     porta = srv.server_address[1]
     threading.Thread(target=srv.serve_forever, daemon=True).start()
 
-    paginas = ["/", "/estudos/", "/sobre/", "/consultoria-de-ecommerce/", "/uso-de-imagens/"] + [
+    paginas = ["/", "/estudos/", "/sobre/", "/consultoria-de-ecommerce/", "/contrato/", "/uso-de-imagens/"] + [
         "/" + p.name for p in sorted(SITE.glob("*.html")) if p.name != "index.html"
     ]
     if foco:

@@ -109,6 +109,11 @@ export default function (eleventyConfig) {
     String(s || "")
       .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
       .replace(/([\p{L}\d]+(?:-[\p{L}\d]+)+)/gu, '<span class="nw">$1</span>'));
+  // Contrato modelo: o que está [entre colchetes] vira um campo destacado
+  eleventyConfig.addFilter("campos", (s) =>
+    String(s || "")
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/\[([^\]]+)\]/g, '<span class="campo">$1</span>'));
   // Etiqueta "Novo": estudo publicado há até 7 dias (o site é regerado todo dia pelo workflow)
   const AGORA = Date.now();
   eleventyConfig.addFilter("ehNovo", (d) => (AGORA - toDate(d).getTime()) <= 7 * 24 * 3600 * 1000);
